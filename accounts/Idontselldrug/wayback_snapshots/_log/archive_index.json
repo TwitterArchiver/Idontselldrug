@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-10-20T18:37:41",
+  "last_updated": "2026-10-20T18:38:47",
   "html": {
     "https://web.archive.org/web/20251108012212if_/https://twitter.com/Idontselldrug/status/1986967459153453224": {
       "status": "done",
@@ -29770,27 +29770,27 @@
       "referenced_by": [
         "20251114142025_twitter_com_Idontselldrug_status_1989337627125047391.json"
       ],
-      "last_updated": "2026-09-29T08:36:00",
+      "last_updated": "2026-10-20T18:38:37",
       "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20251114142025/https://video.twimg.com/ext_tw_video/1989291881633878016/pu/vid/avc1/720x1280/hgNzxUxyhyYFJowm.mp4?tag=12",
-      "miss_count": 9
+      "miss_count": 10
     },
     "https://video.twimg.com/ext_tw_video/1989291950898630656/pu/vid/avc1/720x1280/3y3_1qVlwMAl6-In.mp4?tag=12": {
       "status": "failed",
       "referenced_by": [
         "20251114142025_twitter_com_Idontselldrug_status_1989337627125047391.json"
       ],
-      "last_updated": "2026-09-29T08:36:26",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251114142025/https://video.twimg.com/ext_tw_video/1989291950898630656/pu/vid/avc1/720x1280/3y3_1qVlwMAl6-In.mp4?tag=12 (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fad6647b170>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 10
+      "last_updated": "2026-10-20T18:38:45",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251114142025/https://video.twimg.com/ext_tw_video/1989291950898630656/pu/vid/avc1/720x1280/3y3_1qVlwMAl6-In.mp4?tag=12 (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f11d404d9a0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+      "miss_count": 12
     },
     "https://video.twimg.com/ext_tw_video/1989329333903908864/pu/vid/avc1/1280x720/HhhdaCG-HmLPqff3.mp4?tag=12": {
       "status": "failed",
       "referenced_by": [
         "20251114142025_twitter_com_Idontselldrug_status_1989337627125047391.json"
       ],
-      "last_updated": "2026-09-29T08:36:29",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251114142025/https://video.twimg.com/ext_tw_video/1989329333903908864/pu/vid/avc1/1280x720/HhhdaCG-HmLPqff3.mp4?tag=12 (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fad6647ac90>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 10
+      "last_updated": "2026-10-20T18:38:47",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251114142025/https://video.twimg.com/ext_tw_video/1989329333903908864/pu/vid/avc1/1280x720/HhhdaCG-HmLPqff3.mp4?tag=12 (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f11d404d640>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+      "miss_count": 12
     },
     "https://video.twimg.com/tweet_video/G5vpWZ-a8AAGihD.mp4": {
       "status": "done",
@@ -29811,7 +29811,7 @@
       "referenced_by": [
         "20251115225652_twitter_com_Idontselldrug_status_1989829985130221652.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/1988666733788360704/vid/avc1/480x356/p0V7xa5uF_326ieY.mp4": {
       "status": "done",
@@ -29832,25 +29832,25 @@
       "referenced_by": [
         "20251117231803_twitter_com_Idontselldrug_status_1990560090521559170.json"
       ],
-      "last_updated": "2026-09-29T08:35:59",
+      "last_updated": "2026-10-20T18:38:37",
       "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20251117231803/https://video.twimg.com/amplify_video/1990404498943361024/vid/avc1/1280x720/-bf4M5j3jtLRJEm2.mp4",
-      "miss_count": 8
+      "miss_count": 9
     },
     "https://video.twimg.com/amplify_video/1990404500654559232/vid/avc1/1280x720/9x3wJ4vYNhschOjo.mp4": {
       "status": "failed_all",
       "referenced_by": [
         "20251117231803_twitter_com_Idontselldrug_status_1990560090521559170.json"
       ],
-      "last_updated": "2026-09-29T08:36:01",
+      "last_updated": "2026-10-20T18:38:38",
       "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20251117231803/https://video.twimg.com/amplify_video/1990404500654559232/vid/avc1/1280x720/9x3wJ4vYNhschOjo.mp4",
-      "miss_count": 9
+      "miss_count": 10
     },
     "https://video.twimg.com/amplify_video/1990056072103538688/vid/avc1/576x1022/9qbZQHwB-RKvnmlP.mp4": {
       "status": "done",
       "referenced_by": [
         "20251118031042_twitter_com_Idontselldrug_status_1990618638592979203.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/1990373307179536384/vid/avc1/720x1084/LBkmvgDzzbQ4QqkO.mp4": {
       "status": "done",
@@ -29909,13 +29909,13 @@
       "last_updated": "2026-08-01T17:16:19"
     },
     "https://video.twimg.com/amplify_video/1994442194963320833/vid/avc1/1080x1920/_Rv7Aeeezn8VAWj4.mp4": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20251129032317_twitter_com_Idontselldrug_status_1994608072170627090.json"
       ],
-      "last_updated": "2026-09-29T08:36:30",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251129032317/https://video.twimg.com/amplify_video/1994442194963320833/vid/avc1/1080x1920/_Rv7Aeeezn8VAWj4.mp4 (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fad66412780>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:35",
+      "last_reason": "HTTPError: 404 Client Error: Not Found for url: https://web.archive.org/web/20251204000322/https://video.twimg.com/amplify_video/1994442194963320833/vid/avc1/1080x1920/_Rv7Aeeezn8VAWj4.mp4",
+      "miss_count": 10
     },
     "https://video.twimg.com/amplify_video/1995123768717709312/vid/avc1/720x972/L9DpZTwM5BZF22Es.mp4": {
       "status": "done",
@@ -29929,7 +29929,7 @@
       "referenced_by": [
         "20251204020938_twitter_com_Idontselldrug_status_1996401480509862211.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/1997349393914118145/vid/avc1/576x1024/MJpLpNoqAG8e9Gj8.mp4": {
       "status": "done",
@@ -29957,7 +29957,7 @@
       "referenced_by": [
         "20251209045354_twitter_com_Idontselldrug_status_1998254756876173413.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/1998107117580869633/vid/avc1/720x1280/lFU1B7vAORCwIk4z.mp4": {
       "status": "done",
@@ -29992,14 +29992,14 @@
       "referenced_by": [
         "20251215034937_twitter_com_Idontselldrug_status_2000412908514074862.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2000386291377278976/vid/avc1/576x1024/757U8vrws1teKFUK.mp4": {
       "status": "done",
       "referenced_by": [
         "20251215101658_twitter_com_Idontselldrug_status_2000510385301110864.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2000991854809202688/vid/avc1/720x1280/nRR_MYwxQ3tQDvfo.mp4": {
       "status": "done",
@@ -30071,7 +30071,7 @@
       "referenced_by": [
         "20251222192910_twitter_com_Idontselldrug_status_2003186067181285414.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2003259152420790272/vid/avc1/576x576/wbhNUFKgwIfLmdQ2.mp4": {
       "status": "done",
@@ -30085,7 +30085,7 @@
       "referenced_by": [
         "20251223191653_twitter_com_Idontselldrug_status_2003545365308719579.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2002932815189700609/vid/avc1/576x720/73jJwdE7gVZY02f7.mp4": {
       "status": "done",
@@ -30258,7 +30258,7 @@
       "referenced_by": [
         "20260108232824_twitter_com_Idontselldrug_status_2009406867219599833.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/ext_tw_video/2009683188365570048/pu/vid/avc1/720x1280/oolzKStyIUdsDo6Z.mp4?tag=12": {
       "status": "done",
@@ -30272,7 +30272,7 @@
       "referenced_by": [
         "20260110043411_twitter_com_Idontselldrug_status_2009846208878301240.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/ext_tw_video/2010481708026761216/pu/vid/avc1/720x1280/kq1lasy-ckQygvdZ.mp4?tag=12": {
       "status": "failed_all",
@@ -30295,7 +30295,7 @@
       "referenced_by": [
         "20260112061506_twitter_com_Idontselldrug_status_2010596378872098884.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2010356921627213825/vid/avc1/720x1280/CigFfi3wmA4MCCfW.mp4": {
       "status": "done",
@@ -30323,7 +30323,7 @@
       "referenced_by": [
         "20260115050631_twitter_com_Idontselldrug_status_2011666284577243467.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/tweet_video/HBXYQtGbcAEwzij.mp4": {
       "status": "done",
@@ -30414,7 +30414,7 @@
       "referenced_by": [
         "20260316184624_twitter_com_Idontselldrug_status_2033615885093466247.json"
       ],
-      "last_updated": "2026-09-29T08:35:58",
+      "last_updated": "2026-10-20T18:38:32",
       "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260316184624/https://video.twimg.com/amplify_video/2033536321994838016/vid/avc1/368x640/YxIm4QbLYuDj_cnJ.mp4 (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fdaef6732f0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
       "miss_count": 1
     },
@@ -30458,7 +30458,7 @@
       "referenced_by": [
         "20260321235700_twitter_com_Idontselldrug_status_2035505989882138743.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/tweet_video/HD_U_B2bYAAPgkv.mp4": {
       "status": "done",
@@ -30605,7 +30605,7 @@
       "referenced_by": [
         "20260414051351_twitter_com_Idontselldrug_status_2043920648679108839.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2043958534078115840/vid/avc1/1280x720/f9wjY-onYaqo5DAJ.mp4": {
       "status": "done",
@@ -30703,7 +30703,7 @@
       "referenced_by": [
         "20260425181223_twitter_com_Idontselldrug_status_2048102838493229163.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/tweet_video/HGxUAYabEAAOE2r.mp4": {
       "status": "done",
@@ -30838,7 +30838,7 @@
       "referenced_by": [
         "20260524030305_twitter_com_Idontselldrug_status_2058383254730981685.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2058567833521475584/vid/avc1/848x560/63ym6bg_Fx0e5sQK.mp4": {
       "status": "done",
@@ -30859,7 +30859,7 @@
       "referenced_by": [
         "20260525171836_twitter_com_Idontselldrug_status_2058960938720755992.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/tweet_video/HJiSH22bcAAEpyk.mp4": {
       "status": "done",
@@ -31184,7 +31184,7 @@
       "referenced_by": [
         "20260823200200_twitter_com_Idontselldrug_status_2091616969569304647.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2091732993476042753/vid/avc1/356x634/iMFdGtSGVHcx9qtD.mp4": {
       "status": "done",
@@ -31256,14 +31256,14 @@
       "referenced_by": [
         "20260830020204_twitter_com_Idontselldrug_status_2093881909546000734.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2092791223748902912/vid/avc1/720x1280/6DLnSL6zjDjTijHf.mp4": {
       "status": "done",
       "referenced_by": [
         "20260830020453_twitter_com_Idontselldrug_status_2093882618395963768.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2093885251206471680/vid/avc1/320x240/_3PgM-tOaBLQ0eX_.mp4": {
       "status": "done",
@@ -31466,7 +31466,7 @@
       "referenced_by": [
         "20260908222117_twitter_com_Idontselldrug_status_2097450227070632245.json"
       ],
-      "last_updated": "2026-09-29T08:35:58"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2097629026684952576/vid/avc1/1280x720/3EL3I_0_aRMhKkB4.mp4": {
       "status": "done",
@@ -31701,220 +31701,260 @@
       "last_updated": "2026-09-29T08:35:59"
     },
     "https://video.twimg.com/amplify_video/2097380151218647040/vid/avc1/1206x710/IEFpBZlGbYRBbqbb.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260908222624_twitter_com_Idontselldrug_status_2097451513690095763.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/tweet_video/HSEfHkqaoAAagqb.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260913043212_twitter_com_Idontselldrug_status_2098993124093878433.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/tweet_video/HS2pH5VW8AAoXql.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260923020134_twitter_com_Idontselldrug_status_2102579093204275242.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/2103783270890782720/vid/avc1/464x640/zcT6lIFWEowhB6dQ.mp4?tag=25": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260927072707_twitter_com_Idontselldrug_status_2104110572946030890.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2104746509782958080/vid/avc1/720x1280/WWtuqwhuaUpihlmH.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260929050531_twitter_com_Idontselldrug_status_2104799711848993153.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/tweet_video/HTcNvr-aUAAT5GL.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260930052253_twitter_com_Idontselldrug_status_2105166472775614948.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:32"
     },
     "https://video.twimg.com/amplify_video/1804315821776187392/vid/avc1/720x1280/DCPvki35K1W83Tin.mp4?tag=16": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20260930182403_twitter_com_Idontselldrug_status_2105363058227032100.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2105366407693357057/vid/avc1/720x720/ygjgJDnV8fu-Am58.mp4?tag=14": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261001025944_twitter_com_Idontselldrug_status_2105492832614236665.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/ext_tw_video/2105402337405624320/pu/vid/avc1/360x640/Rcl-g7NFqR5aPfuS.mp4?tag=12": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261001035859_twitter_com_Idontselldrug_status_2105507743679558103.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/tweet_video/HThg9QNbsAAdb9b.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261001060455_twitter_com_Idontselldrug_status_2105539438793379876.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2105564561872986112/vid/avc1/812x720/2hxH2989aNOg21of.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261001182325_twitter_com_Idontselldrug_status_2105725288198050201.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2106005696886067203/vid/avc1/720x862/LJEDyHFjZx0-Ct4q.mp4?tag=14": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261003175150_twitter_com_Idontselldrug_status_2106442116339827153.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2106491533629251584/vid/avc1/1024x576/t_UK_x87Dmr8VhpP.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261004164500_twitter_com_Idontselldrug_status_2106787680990429671.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:34"
     },
     "https://video.twimg.com/amplify_video/2032886815213105152/vid/avc1/720x1280/F7GrHf1cbb4HBYCt.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261004174037_twitter_com_Idontselldrug_status_2106801679500988616.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2106895705780502528/vid/avc1/1080x1080/7SE-nTYppyei797T.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261005031751_twitter_com_Idontselldrug_status_2106946943121522971.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2106851109457534976/vid/avc1/2134x2560/JWnFgkuGc_boY-t9.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261005050809_twitter_com_Idontselldrug_status_2106974703818789114.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:34"
     },
     "https://video.twimg.com/amplify_video/2105479819379068928/vid/avc1/368x448/Om4w8exaziKomVY3.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261005054927_twitter_com_Idontselldrug_status_2106985098214293900.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2106846300310237184/vid/avc1/1024x576/1lMBN_HY2mMMdiow.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261005055511_twitter_com_Idontselldrug_status_2106986539616215043.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2107435237265305600/vid/avc1/1080x1350/4ChqK2AVXZnViGkm.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261006173353_twitter_com_Idontselldrug_status_2107524758749511732.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2107571976529223680/vid/avc1/1280x720/vG3latNTo5cLOEos.mp4": {
-      "status": "unknown",
+      "status": "failed_all",
       "referenced_by": [
         "20261006231017_twitter_com_Idontselldrug_status_2107609420293451920.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:38",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20261006231017/https://video.twimg.com/amplify_video/2107571976529223680/vid/avc1/1280x720/vG3latNTo5cLOEos.mp4",
+      "miss_count": 1
     },
     "https://video.twimg.com/amplify_video/2107383883834818560/vid/avc1/1080x1920/o91Ht7MoA7u8hqkh.mp4": {
-      "status": "unknown",
+      "status": "failed_all",
       "referenced_by": [
         "20261007010044_twitter_com_Idontselldrug_status_2107637213785960941.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:34",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20261007010044/https://video.twimg.com/amplify_video/2107383883834818560/vid/avc1/1080x1920/o91Ht7MoA7u8hqkh.mp4",
+      "miss_count": 1
     },
     "https://video.twimg.com/amplify_video/2107791062198628352/vid/avc1/1206x670/li0kkyfYCjUGhQxW.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261007152937_twitter_com_Idontselldrug_status_2107855877650911590.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2107935637357670400/vid/avc1/1498x972/DzXfiMGo1OMoQRiL.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261007225035_twitter_com_Idontselldrug_status_2107966849875161561.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2108128346890498048/vid/avc1/1080x1920/uwG5CwdZR2ByHZaG.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261008170229_twitter_com_Idontselldrug_status_2108241634257506473.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2107737176121257984/vid/avc1/720x1280/5ke0tF_Js42nFghE.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261008171820_twitter_com_Idontselldrug_status_2108245622512054749.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/tweet_video/HUIA2M9bIAAZ872.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261008172949_twitter_com_Idontselldrug_status_2108248514723799386.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/tweet_video/HUSYiLWaQAEo-V8.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261010174931_twitter_com_Idontselldrug_status_2108978246767493478.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2108367915087015936/vid/avc1/2728x2160/CpkjPMocVvRR1XvG.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261011044942_twitter_com_Idontselldrug_status_2109144385934004323.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:34"
     },
     "https://video.twimg.com/amplify_video/2109208378660823040/vid/avc1/2160x3840/NFcBV1YSeIRrpv0O.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261011090417_twitter_com_Idontselldrug_status_2109208456229970306.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:39"
     },
     "https://video.twimg.com/amplify_video/2109532130929999872/vid/avc1/2160x3840/r-P3eXkhzjzSnV5k.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261012063044_twitter_com_Idontselldrug_status_2109532202547712175.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:37"
     },
     "https://video.twimg.com/amplify_video/2109916763257208832/vid/avc1/320x344/SCryJ_ruOyJyHMfO.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261014025615_twitter_com_Idontselldrug_status_2110202999763251584.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2110697717622009857/vid/avc1/1280x720/XgoP8UEscRRYA3gs.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261015201023_twitter_com_Idontselldrug_status_2110825636218741026.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/tweet_video/HUs8cx5XMAAohx8.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261016010633_twitter_com_Idontselldrug_status_2110900167851549086.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2109669197638664192/vid/avc1/720x1280/4bScxacZ2XP8zVu7.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261016062050_twitter_com_Idontselldrug_status_2110979261305950516.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2110816609635835904/vid/avc1/576x528/J8Iq8AVnFAzZ9EG7.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261016064027_twitter_com_Idontselldrug_status_2110984196160442470.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     },
     "https://video.twimg.com/amplify_video/2110839414872035329/vid/avc1/1920x1080/FCYLLAY0afhmBCPq.mp4": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261016064256_twitter_com_Idontselldrug_status_2110984821312995803.json"
-      ]
+      ],
+      "last_updated": "2026-10-20T18:38:33"
     }
   },
   "avatars": {
@@ -47359,8 +47399,8 @@
           "https://pbs.twimg.com/profile_images/1988023257128464386/WtEo5t6w_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251111063748_twitter_com_Idontselldrug_status_1988134042492170346.json": {
       "status": "failed",
@@ -47372,8 +47412,8 @@
           "https://pbs.twimg.com/profile_images/1984554766538850306/Mi5oh7EU_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251111064049_twitter_com_Idontselldrug_status_1988134802323894780.json": {
       "status": "done",
@@ -47397,8 +47437,8 @@
           "https://pbs.twimg.com/profile_images/1984554766538850306/Mi5oh7EU_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251111065039_twitter_com_Idontselldrug_status_1988137277286215918.json": {
       "status": "done",
@@ -47646,8 +47686,8 @@
           "https://pbs.twimg.com/profile_images/1984481263642906624/YeeZFpbK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251112091055_twitter_com_Idontselldrug_status_1988534966846915008.json": {
       "status": "done",
@@ -47672,8 +47712,8 @@
           "https://pbs.twimg.com/profile_images/1987168233389174784/Upc4Shy__normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251112190752_twitter_com_Idontselldrug_status_1988685192341701110.json": {
       "status": "failed",
@@ -47687,8 +47727,8 @@
           "https://pbs.twimg.com/profile_images/1987168233389174784/Upc4Shy__normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251112191652_twitter_com_Idontselldrug_status_1988687456770879547.json": {
       "status": "done",
@@ -47728,8 +47768,8 @@
           "https://pbs.twimg.com/profile_images/1987354227291611136/1o8oX4pg_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251112201934_twitter_com_Idontselldrug_status_1988703237462237479.json": {
       "status": "done",
@@ -48109,8 +48149,8 @@
           "https://pbs.twimg.com/profile_images/1984910597394505728/ts_obaKh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251113214320_twitter_com_Idontselldrug_status_1989086706159735163.json": {
       "status": "failed",
@@ -48124,8 +48164,8 @@
           "https://pbs.twimg.com/profile_images/1876888478941630464/7e-QNYgb_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251113215326_twitter_com_Idontselldrug_status_1989089247375311359.json": {
       "status": "done",
@@ -48352,8 +48392,8 @@
           "https://pbs.twimg.com/profile_images/1808847077809795075/4ZvswKEB_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251114060832_twitter_com_Idontselldrug_status_1989213841654444459.json": {
       "status": "done",
@@ -48503,8 +48543,8 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:42",
+      "miss_count": 10
     },
     "20251114171146_twitter_com_Idontselldrug_status_1989380748940546545.json": {
       "status": "done",
@@ -48544,8 +48584,8 @@
           "https://pbs.twimg.com/profile_images/1989330355237654528/chtqwxz-_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251114175421_twitter_com_Idontselldrug_status_1989391467371270451.json": {
       "status": "done",
@@ -48898,8 +48938,8 @@
           "https://pbs.twimg.com/profile_images/1985502269228662785/w-q-OkEZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251115102928_twitter_com_Idontselldrug_status_1989641895237304452.json": {
       "status": "done",
@@ -48922,8 +48962,8 @@
           "https://pbs.twimg.com/profile_images/1971806574881452033/X2qyNddc_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251115105302_twitter_com_Idontselldrug_status_1989647828432658856.json": {
       "status": "done",
@@ -49002,8 +49042,8 @@
           "https://pbs.twimg.com/profile_images/1977404177132175360/DVxV8NWm_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251115225652_twitter_com_Idontselldrug_status_1989829985130221652.json": {
       "status": "failed",
@@ -49017,8 +49057,8 @@
           "https://pbs.twimg.com/profile_images/1975967797684428801/EHqcQXVl_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251116001652_twitter_com_Idontselldrug_status_1989850116493336910.json": {
       "status": "done",
@@ -49339,8 +49379,8 @@
           "https://pbs.twimg.com/profile_images/1344676520447496194/CA9B_Q7t_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:38",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251116205231_twitter_com_Idontselldrug_status_1990161080384200820.json": {
       "status": "done",
@@ -49379,8 +49419,8 @@
           "https://pbs.twimg.com/profile_images/1990085814865293313/Dohdst5i_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251116234550_twitter_com_Idontselldrug_status_1990204694774640683.json": {
       "status": "done",
@@ -49414,8 +49454,8 @@
           "https://pbs.twimg.com/profile_images/1987379058368520195/Vqe9GDIL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251117012135_twitter_com_Idontselldrug_status_1990228792183603364.json": {
       "status": "failed",
@@ -49427,8 +49467,8 @@
           "https://pbs.twimg.com/profile_images/1987379058368520195/Vqe9GDIL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251117013901_twitter_com_Idontselldrug_status_1990233181585568049.json": {
       "status": "done",
@@ -49476,8 +49516,8 @@
           "https://pbs.twimg.com/profile_images/1988415215474552832/j7VFCHJM_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251117040225_twitter_com_Idontselldrug_status_1990269267384922533.json": {
       "status": "done",
@@ -49635,8 +49675,8 @@
           "https://pbs.twimg.com/profile_images/1990391766185582592/ue7-K5if_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251117205623_twitter_com_Idontselldrug_status_1990524442200641542.json": {
       "status": "done",
@@ -49745,8 +49785,8 @@
           "https://pbs.twimg.com/profile_images/1986442978005577728/Urv75X8n_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:38",
+      "miss_count": 10
     },
     "20251117234058_twitter_com_Idontselldrug_status_1990565857622437898.json": {
       "status": "failed",
@@ -49758,8 +49798,8 @@
           "https://pbs.twimg.com/profile_images/1990411408278769665/oacKXbmW_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251117234117_twitter_com_Idontselldrug_status_1990565940564799733.json": {
       "status": "done",
@@ -49824,8 +49864,8 @@
           "https://pbs.twimg.com/profile_images/1989506207435145216/BNHt4XVp_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251118010231_twitter_com_Idontselldrug_status_1990586383740907850.json": {
       "status": "done",
@@ -49947,8 +49987,8 @@
           "https://pbs.twimg.com/profile_images/1979203148360167425/sQ4z7wIa_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251118045302_twitter_com_Idontselldrug_status_1990644391703425158.json": {
       "status": "done",
@@ -50092,8 +50132,8 @@
           "https://pbs.twimg.com/profile_images/1984553337262653442/phttdV1C_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251118085824_twitter_com_Idontselldrug_status_1990706140938973359.json": {
       "status": "done",
@@ -50263,8 +50303,8 @@
           "https://pbs.twimg.com/profile_images/1988123432157114368/v5c6Wjqz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251118193733_twitter_com_Idontselldrug_status_1990866989921776047.json": {
       "status": "done",
@@ -50844,8 +50884,8 @@
           "https://pbs.twimg.com/profile_images/1988123432157114368/v5c6Wjqz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251120221701_twitter_com_Idontselldrug_status_1991631897471119849.json": {
       "status": "done",
@@ -50884,8 +50924,8 @@
           "https://pbs.twimg.com/profile_images/1991615063816376320/tpNAW6le_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251120223033_twitter_com_Idontselldrug_status_1991635303359303915.json": {
       "status": "done",
@@ -50933,8 +50973,8 @@
           "https://pbs.twimg.com/profile_images/1987509011487522816/0SX0qMZG_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251120230719_twitter_com_Idontselldrug_status_1991644555863814262.json": {
       "status": "done",
@@ -50981,8 +51021,8 @@
           "https://pbs.twimg.com/profile_images/1988123432157114368/v5c6Wjqz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251121001145_twitter_com_Idontselldrug_status_1991660771701583920.json": {
       "status": "done",
@@ -51043,8 +51083,8 @@
           "https://pbs.twimg.com/profile_images/1988123432157114368/v5c6Wjqz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251121033526_twitter_com_Idontselldrug_status_1991712030546620669.json": {
       "status": "done",
@@ -51070,8 +51110,8 @@
           "https://pbs.twimg.com/profile_images/1988123432157114368/v5c6Wjqz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251121091825_twitter_com_Idontselldrug_status_1991798341232120254.json": {
       "status": "failed",
@@ -51084,8 +51124,8 @@
           "https://pbs.twimg.com/profile_images/1988123432157114368/v5c6Wjqz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251121091841_twitter_com_Idontselldrug_status_1991798409196617751.json": {
       "status": "failed",
@@ -51098,8 +51138,8 @@
           "https://pbs.twimg.com/profile_images/1988123432157114368/v5c6Wjqz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251121102321_twitter_com_Idontselldrug_status_1991814683633078354.json": {
       "status": "done",
@@ -51172,8 +51212,8 @@
           "https://pbs.twimg.com/profile_images/1984526675133280256/FEBTrBQd_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251121192028_twitter_com_Idontselldrug_status_1991949854365659633.json": {
       "status": "done",
@@ -51312,8 +51352,8 @@
           "https://pbs.twimg.com/profile_images/1990819154975141895/LJBqkQ4C_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251122151919_twitter_com_Idontselldrug_status_1992251552992772571.json": {
       "status": "done",
@@ -51393,8 +51433,8 @@
           "https://pbs.twimg.com/profile_images/1983934052429393920/i5HjKjxO_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251122203441_twitter_com_Idontselldrug_status_1992330917566902381.json": {
       "status": "done",
@@ -51465,8 +51505,8 @@
           "https://pbs.twimg.com/profile_images/1954889379438338049/FJHo0RVP_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251122235302_twitter_com_Idontselldrug_status_1992380833882390852.json": {
       "status": "done",
@@ -51526,8 +51566,8 @@
           "https://pbs.twimg.com/profile_images/1984124060889182211/M1-auBvi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251123080833_twitter_com_Idontselldrug_status_1992505534378070082.json": {
       "status": "done",
@@ -51554,8 +51594,8 @@
           "https://pbs.twimg.com/profile_images/1985352940517810176/U5hFAjvw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251124093916_twitter_com_Idontselldrug_status_1992890752742084736.json": {
       "status": "failed",
@@ -51568,8 +51608,8 @@
           "https://pbs.twimg.com/profile_images/1984317319691243521/rbczbPan_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251124213453_twitter_com_Idontselldrug_status_1993070845573710242.json": {
       "status": "done",
@@ -51594,8 +51634,8 @@
           "https://pbs.twimg.com/profile_images/1985352940517810176/U5hFAjvw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251125010704_twitter_com_Idontselldrug_status_1993124242335187408.json": {
       "status": "done",
@@ -51634,8 +51674,8 @@
           "https://pbs.twimg.com/profile_images/1985352940517810176/U5hFAjvw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251125041124_twitter_com_Idontselldrug_status_1993170632339865956.json": {
       "status": "failed",
@@ -51649,8 +51689,8 @@
           "https://pbs.twimg.com/profile_images/1985352940517810176/U5hFAjvw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251125042726_twitter_com_Idontselldrug_status_1993174668392776162.json": {
       "status": "done",
@@ -51732,8 +51772,8 @@
           "https://pbs.twimg.com/profile_images/1956881227119755264/amZt5xe0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251125061911_twitter_com_Idontselldrug_status_1993202790869745851.json": {
       "status": "done",
@@ -51761,8 +51801,8 @@
           "https://pbs.twimg.com/profile_images/1982420317394919424/9M35fjWl_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251125062825_twitter_com_Idontselldrug_status_1993205111926276474.json": {
       "status": "done",
@@ -51925,8 +51965,8 @@
           "https://pbs.twimg.com/profile_images/1836467833401937920/1OZ_D_Qp_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251125172421_twitter_com_Idontselldrug_status_1993370184648958182.json": {
       "status": "done",
@@ -51963,8 +52003,8 @@
           "https://pbs.twimg.com/profile_images/1985352940517810176/U5hFAjvw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251125174837_twitter_com_Idontselldrug_status_1993376292344152246.json": {
       "status": "done",
@@ -52281,8 +52321,8 @@
           "https://pbs.twimg.com/profile_images/1984355934207148033/6lxcDXt4_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251127063852_twitter_com_Idontselldrug_status_1993932518282940508.json": {
       "status": "done",
@@ -52399,8 +52439,8 @@
           "https://pbs.twimg.com/profile_images/1993461578092453888/_dOEfpd0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251128074923_twitter_com_Idontselldrug_status_1994312653376766078.json": {
       "status": "done",
@@ -52449,8 +52489,8 @@
           "https://pbs.twimg.com/profile_images/1993025294274539520/bb6rF6pp_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251128084606_twitter_com_Idontselldrug_status_1994326926484557903.json": {
       "status": "done",
@@ -52597,8 +52637,8 @@
           "https://pbs.twimg.com/profile_images/1949421120823705600/CkATfvoQ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:35",
+      "miss_count": 10
     },
     "20251129044017_twitter_com_Idontselldrug_status_1994627452262649989.json": {
       "status": "done",
@@ -52958,8 +52998,8 @@
           "https://pbs.twimg.com/profile_images/1984497236387221504/uwdNfvx4_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251201111801_twitter_com_Idontselldrug_status_1995452318670557356.json": {
       "status": "done",
@@ -53081,8 +53121,8 @@
           "https://pbs.twimg.com/profile_images/1984830293103046656/fgZKegRL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251202023822_twitter_com_Idontselldrug_status_1995683932390781263.json": {
       "status": "done",
@@ -53109,8 +53149,8 @@
           "https://pbs.twimg.com/profile_images/1973021841665986560/63J0tKrz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251202032407_twitter_com_Idontselldrug_status_1995695445226721561.json": {
       "status": "failed",
@@ -53125,8 +53165,8 @@
           "https://pbs.twimg.com/profile_images/1984830293103046656/fgZKegRL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251202033450_twitter_com_Idontselldrug_status_1995698143267328106.json": {
       "status": "done",
@@ -53316,8 +53356,8 @@
           "https://pbs.twimg.com/profile_images/1805458993076195328/ietzrnMo_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251204021947_twitter_com_Idontselldrug_status_1996404032714535360.json": {
       "status": "failed",
@@ -53331,8 +53371,8 @@
           "https://pbs.twimg.com/profile_images/1996071120634560512/LQa9-nG1_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251204031221_twitter_com_Idontselldrug_status_1996417259884216755.json": {
       "status": "done",
@@ -53431,8 +53471,8 @@
           "https://pbs.twimg.com/profile_images/1996357006060642305/t-MFOF1x_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251204195225_twitter_com_Idontselldrug_status_1996668937443201494.json": {
       "status": "done",
@@ -53470,8 +53510,8 @@
           "https://pbs.twimg.com/profile_images/1967811697231663107/DHntjXVL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251204203933_twitter_com_Idontselldrug_status_1996680800105009646.json": {
       "status": "done",
@@ -53511,8 +53551,8 @@
           "https://pbs.twimg.com/profile_images/1942107708976488448/ijqrPhOz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251204222813_twitter_com_Idontselldrug_status_1996708145176236470.json": {
       "status": "done",
@@ -53843,8 +53883,8 @@
           "https://pbs.twimg.com/profile_images/1988971482501033984/3RyMzGth_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251206054231_twitter_com_Idontselldrug_status_1997179828173185079.json": {
       "status": "done",
@@ -53882,8 +53922,8 @@
           "https://pbs.twimg.com/profile_images/1994454700624928768/48DA8PMu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251206072240_twitter_com_Idontselldrug_status_1997205033721499894.json": {
       "status": "done",
@@ -53911,8 +53951,8 @@
           "https://pbs.twimg.com/profile_images/1994454700624928768/48DA8PMu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251207001133_twitter_com_Idontselldrug_status_1997458924598075448.json": {
       "status": "done",
@@ -54034,8 +54074,8 @@
           "https://pbs.twimg.com/profile_images/1997544150250737664/4u0VOUo7_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251208083109_twitter_com_Idontselldrug_status_1997947041318875333.json": {
       "status": "done",
@@ -54113,8 +54153,8 @@
           "https://pbs.twimg.com/profile_images/1989307794369970177/RtYFOw7L_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251208220232_twitter_com_Idontselldrug_status_1998151233396179112.json": {
       "status": "done",
@@ -54178,8 +54218,8 @@
           "https://pbs.twimg.com/profile_images/1706688223626571776/-gbz4qZ9_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251209045505_twitter_com_Idontselldrug_status_1998255056177811813.json": {
       "status": "done",
@@ -54476,8 +54516,8 @@
           "https://pbs.twimg.com/profile_images/1918996244657233920/oarwy7fz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251210093446_twitter_com_Idontselldrug_status_1998687826238378223.json": {
       "status": "done",
@@ -54568,8 +54608,8 @@
           "https://pbs.twimg.com/profile_images/1994454700624928768/48DA8PMu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251210203521_twitter_com_Idontselldrug_status_1998854068576596185.json": {
       "status": "done",
@@ -54617,8 +54657,8 @@
           "https://pbs.twimg.com/profile_images/1893219113717342208/Vgg2hEPa_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251211064219_twitter_com_Idontselldrug_status_1999006817847034291.json": {
       "status": "failed",
@@ -54630,8 +54670,8 @@
           "https://pbs.twimg.com/profile_images/1985499739178049537/9S7tfJhu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251211075520_twitter_com_Idontselldrug_status_1999025192895701386.json": {
       "status": "done",
@@ -54836,8 +54876,8 @@
           "https://pbs.twimg.com/profile_images/1795105742023999488/nC557f7O_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251213190330_twitter_com_Idontselldrug_status_1999918118290980920.json": {
       "status": "done",
@@ -54975,8 +55015,8 @@
           "https://pbs.twimg.com/profile_images/1999968173546754050/tyBG7Tus_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251214205118_twitter_com_Idontselldrug_status_2000307632784175514.json": {
       "status": "done",
@@ -55065,8 +55105,8 @@
           "https://pbs.twimg.com/profile_images/1937087218704625664/U7kY1Ply_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251215035825_twitter_com_Idontselldrug_status_2000415120678383843.json": {
       "status": "done",
@@ -55116,8 +55156,8 @@
           "https://pbs.twimg.com/profile_images/1999154150693797888/7aGBwxD0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251215054347_twitter_com_Idontselldrug_status_2000441637932007590.json": {
       "status": "done",
@@ -55219,8 +55259,8 @@
           "https://pbs.twimg.com/profile_images/1998354180180963328/zr1GIo6a_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251215102314_twitter_com_Idontselldrug_status_2000511962678284430.json": {
       "status": "done",
@@ -55451,8 +55491,8 @@
           "https://pbs.twimg.com/profile_images/1759049361043165185/JL_AC3BK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251217031129_twitter_com_Idontselldrug_status_2001128086822133997.json": {
       "status": "done",
@@ -55817,8 +55857,8 @@
           "https://pbs.twimg.com/profile_images/1844274598487195648/t5tpey8f_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251218220853_twitter_com_Idontselldrug_status_2001776708458774803.json": {
       "status": "done",
@@ -55943,8 +55983,8 @@
           "https://pbs.twimg.com/profile_images/1997541003629375488/3iSPFaP0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251219060120_twitter_com_Idontselldrug_status_2001895605854261461.json": {
       "status": "done",
@@ -56047,8 +56087,8 @@
           "https://pbs.twimg.com/profile_images/2001512100611358720/4aIg1WWM_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251219090130_twitter_com_Idontselldrug_status_2001940945097629815.json": {
       "status": "done",
@@ -56077,8 +56117,8 @@
           "https://pbs.twimg.com/profile_images/1995759583470780416/Q97o0bSt_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251219205218_twitter_com_Idontselldrug_status_2002119822856134954.json": {
       "status": "done",
@@ -56344,8 +56384,8 @@
           "https://pbs.twimg.com/profile_images/1999600955755581446/b6QzbIth_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:26",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251221135428_twitter_com_Idontselldrug_status_2002739450271703271.json": {
       "status": "done",
@@ -56490,8 +56530,8 @@
           "https://pbs.twimg.com/profile_images/1999154150693797888/7aGBwxD0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251222024653_twitter_com_Idontselldrug_status_2002933835613581577.json": {
       "status": "done",
@@ -56516,8 +56556,8 @@
           "https://pbs.twimg.com/profile_images/1996595366100361216/GWBNbt7G_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251222041155_twitter_com_Idontselldrug_status_2002955233060848005.json": {
       "status": "done",
@@ -56609,8 +56649,8 @@
           "https://pbs.twimg.com/profile_images/1978128305518690304/hX9Nz5EL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251222063451_twitter_com_Idontselldrug_status_2002991202367680784.json": {
       "status": "done",
@@ -56677,8 +56717,8 @@
           "https://pbs.twimg.com/profile_images/2001711038719496192/qTlefE2a_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251222221136_twitter_com_Idontselldrug_status_2003226946793275844.json": {
       "status": "done",
@@ -56984,8 +57024,8 @@
           "https://pbs.twimg.com/profile_images/1904004291586658304/k9sxxICE_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251223211230_twitter_com_Idontselldrug_status_2003574458968334649.json": {
       "status": "done",
@@ -57564,8 +57604,8 @@
           "https://pbs.twimg.com/profile_images/1344676520447496194/CA9B_Q7t_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251227034838_twitter_com_Idontselldrug_status_2004761313982222483.json": {
       "status": "done",
@@ -57667,8 +57707,8 @@
           "https://pbs.twimg.com/profile_images/1932707072468217856/Yd5nKEM7_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251227093338_twitter_com_Idontselldrug_status_2004848134799974453.json": {
       "status": "failed",
@@ -57680,8 +57720,8 @@
           "https://pbs.twimg.com/profile_images/1932126499705860096/hti7l3qs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251227100120_twitter_com_Idontselldrug_status_2004855105921913175.json": {
       "status": "done",
@@ -58040,8 +58080,8 @@
           "https://pbs.twimg.com/profile_images/1994454700624928768/48DA8PMu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251228180903_twitter_com_Idontselldrug_status_2005340230447165656.json": {
       "status": "done",
@@ -58152,8 +58192,8 @@
           "https://pbs.twimg.com/profile_images/1994454700624928768/48DA8PMu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:27",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251229205151_twitter_com_Idontselldrug_status_2005743589653954644.json": {
       "status": "done",
@@ -58195,8 +58235,8 @@
           "https://pbs.twimg.com/profile_images/1709080494498054145/b4FIrcBS_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251230032234_twitter_com_Idontselldrug_status_2005841918115098954.json": {
       "status": "done",
@@ -58225,8 +58265,8 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251230034828_twitter_com_Idontselldrug_status_2005848436902338730.json": {
       "status": "failed",
@@ -58245,8 +58285,8 @@
           "https://pbs.twimg.com/profile_images/1932126499705860096/hti7l3qs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:28",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251230051807_twitter_com_Idontselldrug_status_2005870997023424948.json": {
       "status": "done",
@@ -58698,8 +58738,8 @@
           "https://pbs.twimg.com/profile_images/1928284741125410816/sg2I6KMI_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251231045900_twitter_com_Idontselldrug_status_2006228573972037951.json": {
       "status": "failed",
@@ -58713,8 +58753,8 @@
           "https://pbs.twimg.com/profile_images/1928284741125410816/sg2I6KMI_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251231053144_twitter_com_Idontselldrug_status_2006236810846888053.json": {
       "status": "done",
@@ -58862,8 +58902,8 @@
           "https://pbs.twimg.com/profile_images/1997869953601712128/tL9oqeh2_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20251231134639_twitter_com_Idontselldrug_status_2006361360427520076.json": {
       "status": "done",
@@ -59430,8 +59470,8 @@
           "https://pbs.twimg.com/profile_images/2001415198649769984/UlEwpWo5_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260102215446_twitter_com_Idontselldrug_status_2007208975985717352.json": {
       "status": "done",
@@ -59658,8 +59698,8 @@
           "https://pbs.twimg.com/profile_images/1982163138096074752/TaZp26FV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 8
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 9
     },
     "20260103235330_twitter_com_Idontselldrug_status_2007601245390045518.json": {
       "status": "done",
@@ -59957,8 +59997,8 @@
           "https://pbs.twimg.com/profile_images/2006819690505711618/AtpZuUzL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260104071626_twitter_com_Idontselldrug_status_2007712712617558339.json": {
       "status": "done",
@@ -60011,8 +60051,8 @@
           "https://pbs.twimg.com/profile_images/2006317223414255617/jGT_GZyG_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260104094648_twitter_com_Idontselldrug_status_2007750551459815916.json": {
       "status": "done",
@@ -60337,8 +60377,8 @@
           "https://pbs.twimg.com/profile_images/1984623073275125760/eoadOp59_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260105074452_twitter_com_Idontselldrug_status_2008082254078328925.json": {
       "status": "done",
@@ -60376,8 +60416,8 @@
           "https://pbs.twimg.com/profile_images/1994454700624928768/48DA8PMu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260105084824_twitter_com_Idontselldrug_status_2008098244929495041.json": {
       "status": "done",
@@ -60642,8 +60682,8 @@
           "https://pbs.twimg.com/profile_images/1994454700624928768/48DA8PMu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260106044051_twitter_com_Idontselldrug_status_2008398334336372919.json": {
       "status": "failed",
@@ -60655,8 +60695,8 @@
           "https://pbs.twimg.com/profile_images/1994454700624928768/48DA8PMu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260106044522_twitter_com_Idontselldrug_status_2008399470577545386.json": {
       "status": "done",
@@ -60774,8 +60814,8 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260106061710_twitter_com_Idontselldrug_status_2008422573554782621.json": {
       "status": "done",
@@ -60845,8 +60885,8 @@
           "https://pbs.twimg.com/profile_images/1994454700624928768/48DA8PMu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:31",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260106073447_twitter_com_Idontselldrug_status_2008442106852110668.json": {
       "status": "done",
@@ -61140,8 +61180,8 @@
           "https://pbs.twimg.com/profile_images/2006317223414255617/jGT_GZyG_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260107164547_twitter_com_Idontselldrug_status_2008943154645586061.json": {
       "status": "done",
@@ -61195,8 +61235,8 @@
           "https://pbs.twimg.com/profile_images/1970416869896265733/EPXCdoOg_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260107215403_twitter_com_Idontselldrug_status_2009020733595201608.json": {
       "status": "done",
@@ -61516,8 +61556,8 @@
           "https://pbs.twimg.com/profile_images/2009227260839002112/PcgVwkJ2_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260108174647_twitter_com_Idontselldrug_status_2009320894842487201.json": {
       "status": "done",
@@ -61596,8 +61636,8 @@
           "https://pbs.twimg.com/profile_images/2005215280771878912/0OZeE0Jp_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260108233319_twitter_com_Idontselldrug_status_2009408103377478124.json": {
       "status": "done",
@@ -61633,8 +61673,8 @@
           "https://pbs.twimg.com/profile_images/1999106399805083650/DrI6Ej65_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260109022451_twitter_com_Idontselldrug_status_2009451271766638944.json": {
       "status": "failed",
@@ -61646,8 +61686,8 @@
           "https://pbs.twimg.com/profile_images/1984325613352538112/-fZhgABW_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260109023214_twitter_com_Idontselldrug_status_2009453130384330929.json": {
       "status": "done",
@@ -61732,8 +61772,8 @@
           "https://pbs.twimg.com/profile_images/2006436884323704832/TAphZFtN_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260109064948_twitter_com_Idontselldrug_status_2009517947077750954.json": {
       "status": "done",
@@ -61784,8 +61824,8 @@
           "https://pbs.twimg.com/profile_images/2007741363388121088/9Nm0AvLK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260109181612_twitter_com_Idontselldrug_status_2009690687017775590.json": {
       "status": "failed",
@@ -61797,8 +61837,8 @@
           "https://pbs.twimg.com/profile_images/2004637874386579456/4na2n77A_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260109181622_twitter_com_Idontselldrug_status_2009690726586888304.json": {
       "status": "failed",
@@ -61810,8 +61850,8 @@
           "https://pbs.twimg.com/profile_images/2004637874386579456/4na2n77A_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260109203126_twitter_com_Idontselldrug_status_2009724719977902198.json": {
       "status": "done",
@@ -61910,8 +61950,8 @@
           "https://pbs.twimg.com/profile_images/2008107333285519360/3ny4oomv_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260110041558_twitter_com_Idontselldrug_status_2009841622075486309.json": {
       "status": "done",
@@ -61954,8 +61994,8 @@
           "https://pbs.twimg.com/profile_images/1872521892218945536/q0XLdRN1_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260110045829_twitter_com_Idontselldrug_status_2009852324068635012.json": {
       "status": "done",
@@ -62216,8 +62256,8 @@
           "https://pbs.twimg.com/profile_images/1976573097991184384/QHlonboo_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260111223942_twitter_com_Idontselldrug_status_2010481772514173261.json": {
       "status": "done",
@@ -62312,8 +62352,8 @@
           "https://pbs.twimg.com/profile_images/1966346503322324992/sKVBBE0e_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260112064349_twitter_com_Idontselldrug_status_2010603606412845157.json": {
       "status": "done",
@@ -62417,8 +62457,8 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260112112326_twitter_com_Idontselldrug_status_2010673973986746398.json": {
       "status": "done",
@@ -62474,8 +62514,8 @@
           "https://pbs.twimg.com/profile_images/2003934742388060160/VD72oGDP_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260113045113_twitter_com_Idontselldrug_status_2010937656029728816.json": {
       "status": "done",
@@ -62642,8 +62682,8 @@
           "https://pbs.twimg.com/profile_images/2007174276693311488/V4j00BbX_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260114063148_twitter_com_Idontselldrug_status_2011325358256373980.json": {
       "status": "failed",
@@ -62655,8 +62695,8 @@
           "https://pbs.twimg.com/profile_images/2007174276693311488/V4j00BbX_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260114064140_twitter_com_Idontselldrug_status_2011327839635980672.json": {
       "status": "done",
@@ -62805,8 +62845,8 @@
           "https://pbs.twimg.com/profile_images/1965121428501438464/dfNGHEYY_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260115050753_twitter_com_Idontselldrug_status_2011666625226031484.json": {
       "status": "done",
@@ -62881,8 +62921,8 @@
           "https://pbs.twimg.com/profile_images/2004701740151529472/PTGJDVMI_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260213040723_twitter_com_Idontselldrug_status_2022160648973824500.json": {
       "status": "done",
@@ -62933,8 +62973,8 @@
           "https://pbs.twimg.com/profile_images/1958073368038842368/coD82w4U_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260214042728_twitter_com_Idontselldrug_status_2022528091021848935.json": {
       "status": "done",
@@ -63136,8 +63176,8 @@
           "https://pbs.twimg.com/profile_images/2006317223414255617/jGT_GZyG_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:39",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260216105858_twitter_com_Idontselldrug_status_2023351390379385332.json": {
       "status": "done",
@@ -63543,8 +63583,8 @@
           "https://pbs.twimg.com/profile_images/2017216810953945088/bXezlZcD_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260220154250_twitter_com_Idontselldrug_status_2024872382603895090.json": {
       "status": "done",
@@ -63723,8 +63763,8 @@
           "https://pbs.twimg.com/profile_images/2023980914729254912/9d2mun2U_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260222001826_twitter_com_Idontselldrug_status_2025364522119393655.json": {
       "status": "done",
@@ -63987,8 +64027,8 @@
           "https://pbs.twimg.com/profile_images/2002750100087644160/F5Sb3-8a_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260224005826_twitter_com_Idontselldrug_status_2026099366088646835.json": {
       "status": "failed",
@@ -64000,8 +64040,8 @@
           "https://pbs.twimg.com/profile_images/2002750100087644160/F5Sb3-8a_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260224162304_twitter_com_Idontselldrug_status_2026332055198748900.json": {
       "status": "failed",
@@ -64013,8 +64053,8 @@
           "https://pbs.twimg.com/profile_images/2025031934556897280/0zkFM-9y_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260224173416_twitter_com_Idontselldrug_status_2026349975156961789.json": {
       "status": "done",
@@ -64051,8 +64091,8 @@
           "https://pbs.twimg.com/profile_images/2016229315986247681/OoUHBInh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260224180923_twitter_com_Idontselldrug_status_2026358813012668867.json": {
       "status": "done",
@@ -64077,8 +64117,8 @@
           "https://pbs.twimg.com/profile_images/1973304245592924160/UP3ohXl3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260224230313_twitter_com_Idontselldrug_status_2026432757791076665.json": {
       "status": "done",
@@ -64265,8 +64305,8 @@
           "https://pbs.twimg.com/profile_images/2005700346501541888/ZlDuFrWQ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260226071135_twitter_com_Idontselldrug_status_2026918046640779770.json": {
       "status": "done",
@@ -64366,8 +64406,8 @@
           "https://pbs.twimg.com/profile_images/2016934483623395328/-DAVEPMX_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260227154517_twitter_com_Idontselldrug_status_2027409713244393852.json": {
       "status": "done",
@@ -64490,8 +64530,8 @@
           "https://pbs.twimg.com/profile_images/2025178903308832768/t2f0Nelb_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260227211055_twitter_com_Idontselldrug_status_2027491659219669349.json": {
       "status": "done",
@@ -64716,8 +64756,8 @@
           "https://pbs.twimg.com/profile_images/1754947740730261504/Kn_eaqef_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260301042502_twitter_com_Idontselldrug_status_2027963296599708070.json": {
       "status": "done",
@@ -64892,8 +64932,8 @@
           "https://pbs.twimg.com/profile_images/2026206544426311681/HKGJS6sK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260301203331_twitter_com_Idontselldrug_status_2028207022316109903.json": {
       "status": "done",
@@ -65131,8 +65171,8 @@
           "https://pbs.twimg.com/profile_images/2028332246638497792/HI97qQiV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260304155425_twitter_com_Idontselldrug_status_2029223951067648374.json": {
       "status": "done",
@@ -65520,8 +65560,8 @@
           "https://pbs.twimg.com/profile_images/2031052984260464640/RwqZK14D_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260309212147_twitter_com_Idontselldrug_status_2031118272301772966.json": {
       "status": "done",
@@ -66210,8 +66250,8 @@
           "https://pbs.twimg.com/profile_images/2019485521920036865/oxVPwUmD_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260312173936_twitter_com_Idontselldrug_status_2032149524656124156.json": {
       "status": "done",
@@ -66237,8 +66277,8 @@
           "https://pbs.twimg.com/profile_images/2016070899900792832/F55dDUpk_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260312175140_twitter_com_Idontselldrug_status_2032152561470652897.json": {
       "status": "done",
@@ -66588,8 +66628,8 @@
           "https://pbs.twimg.com/profile_images/1982143622985203712/1SWz7c2b_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260315014922_twitter_com_Idontselldrug_status_2032997554636611738.json": {
       "status": "done",
@@ -66636,8 +66676,8 @@
           "https://pbs.twimg.com/profile_images/1989237781797957632/AT73mqqv_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260315061737_twitter_com_Idontselldrug_status_2033065062026588294.json": {
       "status": "done",
@@ -67041,8 +67081,8 @@
           "https://pbs.twimg.com/profile_images/2033095323103670275/N5qrG-cg_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260316184734_twitter_com_Idontselldrug_status_2033616179101585499.json": {
       "status": "done",
@@ -67090,8 +67130,8 @@
           "https://pbs.twimg.com/profile_images/2030171547676332036/mrTSo8cT_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260317034554_twitter_com_Idontselldrug_status_2033751656345788422.json": {
       "status": "done",
@@ -67141,8 +67181,8 @@
           "https://pbs.twimg.com/profile_images/2029801605617369088/Nv5QeHX9_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260317064529_twitter_com_Idontselldrug_status_2033796850508316727.json": {
       "status": "done",
@@ -67244,8 +67284,8 @@
           "https://pbs.twimg.com/profile_images/2028852691821273088/K_HUP-sS_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:32",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260317220253_twitter_com_Idontselldrug_status_2034027718686507067.json": {
       "status": "done",
@@ -67303,8 +67343,8 @@
           "https://pbs.twimg.com/profile_images/2034069727010820100/jGWr_IA1_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:34",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260318011953_twitter_com_Idontselldrug_status_2034077297314292193.json": {
       "status": "done",
@@ -67395,8 +67435,8 @@
           "https://pbs.twimg.com/profile_images/2017326974948024321/BtsvAYM3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260318062444_twitter_com_Idontselldrug_status_2034154016180162619.json": {
       "status": "done",
@@ -67484,8 +67524,8 @@
           "https://pbs.twimg.com/profile_images/2013632331496509441/hvLc9ZIa_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:37",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260318202343_twitter_com_Idontselldrug_status_2034365152838234263.json": {
       "status": "done",
@@ -67606,8 +67646,8 @@
           "https://pbs.twimg.com/profile_images/1863233320856764416/5DGdXcx5_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260318233954_twitter_com_Idontselldrug_status_2034414523218583717.json": {
       "status": "done",
@@ -67675,8 +67715,8 @@
           "https://pbs.twimg.com/profile_images/2034337196723843072/4xMkUUs9_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260319021018_twitter_com_Idontselldrug_status_2034452372681077093.json": {
       "status": "done",
@@ -67703,8 +67743,8 @@
           "https://pbs.twimg.com/profile_images/2006152830395244545/iz0dS4_B_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:44",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260319052954_twitter_com_Idontselldrug_status_2034502604286497001.json": {
       "status": "done",
@@ -67766,8 +67806,8 @@
           "https://pbs.twimg.com/profile_images/2031071538989117441/4RRnH1q2_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260319074258_twitter_com_Idontselldrug_status_2034536092305907786.json": {
       "status": "done",
@@ -67790,8 +67830,8 @@
           "https://pbs.twimg.com/profile_images/2022750231763521538/ecNjpZsR_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260319094821_twitter_com_Idontselldrug_status_2034567645199237553.json": {
       "status": "done",
@@ -68283,8 +68323,8 @@
           "https://pbs.twimg.com/profile_images/2034676727314784256/fnOZrjWt_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260321062815_twitter_com_Idontselldrug_status_2035242064515145757.json": {
       "status": "done",
@@ -68324,8 +68364,8 @@
           "https://pbs.twimg.com/profile_images/2034501459618742272/yu1R4dma_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:33",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260321100816_twitter_com_Idontselldrug_status_2035297434017165701.json": {
       "status": "done",
@@ -68413,8 +68453,8 @@
           "https://pbs.twimg.com/profile_images/2011710429840752640/TVZQw9bs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260321235700_twitter_com_Idontselldrug_status_2035505989882138743.json": {
       "status": "failed",
@@ -68430,8 +68470,8 @@
           "https://pbs.twimg.com/profile_images/2028229328115470336/89ju2FsY_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:37",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260322001203_twitter_com_Idontselldrug_status_2035509778655715679.json": {
       "status": "done",
@@ -68689,8 +68729,8 @@
           "https://pbs.twimg.com/profile_images/2035743318232182784/HbHL3fZz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:44",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260323010740_twitter_com_Idontselldrug_status_2035886162573975615.json": {
       "status": "done",
@@ -68728,8 +68768,8 @@
           "https://pbs.twimg.com/profile_images/2034266177770573824/FpXHYE0r_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260323050218_twitter_com_Idontselldrug_status_2035945207238410387.json": {
       "status": "done",
@@ -68831,8 +68871,8 @@
           "https://pbs.twimg.com/profile_images/2034266177770573824/FpXHYE0r_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260323085125_twitter_com_Idontselldrug_status_2036002867631518107.json": {
       "status": "failed",
@@ -68844,8 +68884,8 @@
           "https://pbs.twimg.com/profile_images/2034266177770573824/FpXHYE0r_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260323171248_twitter_com_Idontselldrug_status_2036129046371901854.json": {
       "status": "done",
@@ -68985,8 +69025,8 @@
           "https://pbs.twimg.com/profile_images/2010361552382095360/64WheYS8_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260324061004_twitter_com_Idontselldrug_status_2036324648758190214.json": {
       "status": "done",
@@ -69542,8 +69582,8 @@
           "https://pbs.twimg.com/profile_images/2021889802199871489/nIWfUR8o_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260327075944_twitter_com_Idontselldrug_status_2037439411827462372.json": {
       "status": "done",
@@ -69764,8 +69804,8 @@
           "https://pbs.twimg.com/profile_images/2018210632508862465/W90CaM8r_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:42",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260329010445_twitter_com_Idontselldrug_status_2038059753927303403.json": {
       "status": "done",
@@ -69881,8 +69921,8 @@
           "https://pbs.twimg.com/profile_images/2025214553026387968/r-8XAbBH_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260330215948_twitter_com_Idontselldrug_status_2038737985622204736.json": {
       "status": "done",
@@ -70200,8 +70240,8 @@
           "https://pbs.twimg.com/profile_images/2008420049841758208/IBa3jDBm_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260402040344_twitter_com_Idontselldrug_status_2039554350876709330.json": {
       "status": "done",
@@ -70289,8 +70329,8 @@
           "https://pbs.twimg.com/profile_images/2033949396233072641/zRZ6XmJ3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:39",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260402075911_twitter_com_Idontselldrug_status_2039613603389792692.json": {
       "status": "failed",
@@ -70305,8 +70345,8 @@
           "https://pbs.twimg.com/profile_images/2033949396233072641/zRZ6XmJ3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:39",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260402193019_twitter_com_Idontselldrug_status_2039787530628026689.json": {
       "status": "done",
@@ -70420,8 +70460,8 @@
           "https://pbs.twimg.com/profile_images/2035818373410615296/XXHSfyJz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260403072200_twitter_com_Idontselldrug_status_2039966632785907751.json": {
       "status": "failed",
@@ -70433,8 +70473,8 @@
           "https://pbs.twimg.com/profile_images/2036973494710489088/QFdYDKsc_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:35",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260403080000_twitter_com_Idontselldrug_status_2039976195144429769.json": {
       "status": "done",
@@ -70579,8 +70619,8 @@
           "https://pbs.twimg.com/profile_images/1405413278386319364/lezjCuAR_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260404004259_twitter_com_Idontselldrug_status_2040228605935120599.json": {
       "status": "done",
@@ -70851,8 +70891,8 @@
           "https://pbs.twimg.com/profile_images/1830266005408358400/M-UFHqIe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260406003118_twitter_com_Idontselldrug_status_2040950440897253839.json": {
       "status": "done",
@@ -71139,8 +71179,8 @@
           "https://pbs.twimg.com/profile_images/2009536370885165056/0mWVclNf_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260408055356_twitter_com_Idontselldrug_status_2041756409201828074.json": {
       "status": "failed",
@@ -71152,8 +71192,8 @@
           "https://pbs.twimg.com/profile_images/2009536370885165056/0mWVclNf_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260408063100_twitter_com_Idontselldrug_status_2041765736310583805.json": {
       "status": "done",
@@ -71214,8 +71254,8 @@
           "https://pbs.twimg.com/profile_images/2012012510728380416/iDJleVjz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260408200724_twitter_com_Idontselldrug_status_2041971189393060197.json": {
       "status": "done",
@@ -71288,8 +71328,8 @@
           "https://pbs.twimg.com/profile_images/1992665824210161664/knKCy6UD_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260409045104_twitter_com_Idontselldrug_status_2042102976916156885.json": {
       "status": "done",
@@ -71317,8 +71357,8 @@
           "https://pbs.twimg.com/profile_images/2035262095277862912/s0vuE8mi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260409050648_twitter_com_Idontselldrug_status_2042106933147267141.json": {
       "status": "done",
@@ -71370,8 +71410,8 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260409090426_twitter_com_Idontselldrug_status_2042166738843005378.json": {
       "status": "done",
@@ -71520,8 +71560,8 @@
           "https://pbs.twimg.com/profile_images/2031695581567909888/I7LyVuP1_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260410204958_twitter_com_Idontselldrug_status_2042706680312664368.json": {
       "status": "done",
@@ -71572,8 +71612,8 @@
           "https://pbs.twimg.com/profile_images/2041319321914507264/3HgVk0ft_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260410213218_twitter_com_Idontselldrug_status_2042717331953193147.json": {
       "status": "done",
@@ -71597,8 +71637,8 @@
           "https://pbs.twimg.com/profile_images/2042274662130839552/kU3WESzJ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260410213622_twitter_com_Idontselldrug_status_2042718357196279822.json": {
       "status": "done",
@@ -71636,8 +71676,8 @@
           "https://pbs.twimg.com/profile_images/2041319321914507264/3HgVk0ft_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260410232211_twitter_com_Idontselldrug_status_2042744987092410481.json": {
       "status": "done",
@@ -71764,8 +71804,8 @@
           "https://pbs.twimg.com/profile_images/2027507628935450624/v5on7vlD_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260411072034_twitter_com_Idontselldrug_status_2042865374077816965.json": {
       "status": "done",
@@ -71978,8 +72018,8 @@
           "https://pbs.twimg.com/profile_images/1823042513701158912/FTK8QRC3_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260412033813_twitter_com_Idontselldrug_status_2043171805779931634.json": {
       "status": "done",
@@ -72298,8 +72338,8 @@
           "https://pbs.twimg.com/profile_images/2041518920130039808/bWG30ZPp_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260414012056_twitter_com_Idontselldrug_status_2043862032987136028.json": {
       "status": "done",
@@ -72377,8 +72417,8 @@
           "https://pbs.twimg.com/profile_images/2026742822448279553/L_GQtSvN_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260414051510_twitter_com_Idontselldrug_status_2043920981950116312.json": {
       "status": "done",
@@ -72534,8 +72574,8 @@
           "https://pbs.twimg.com/profile_images/2009536370885165056/0mWVclNf_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260415012103_twitter_com_Idontselldrug_status_2044224449961177295.json": {
       "status": "failed",
@@ -72547,8 +72587,8 @@
           "https://pbs.twimg.com/profile_images/2009536370885165056/0mWVclNf_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260415013936_twitter_com_Idontselldrug_status_2044229116912910470.json": {
       "status": "failed",
@@ -72560,8 +72600,8 @@
           "https://pbs.twimg.com/profile_images/2009536370885165056/0mWVclNf_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260415024428_twitter_com_Idontselldrug_status_2044245441521561687.json": {
       "status": "failed",
@@ -72577,8 +72617,8 @@
           "https://pbs.twimg.com/profile_images/2041814931683848192/zcl-cu0Y_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260415030041_twitter_com_Idontselldrug_status_2044249525167239440.json": {
       "status": "failed",
@@ -72590,8 +72630,8 @@
           "https://pbs.twimg.com/profile_images/2041814931683848192/zcl-cu0Y_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260415030924_twitter_com_Idontselldrug_status_2044251716787564781.json": {
       "status": "done",
@@ -72616,8 +72656,8 @@
           "https://pbs.twimg.com/profile_images/2036726953869549568/CsU2778i_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260415031259_twitter_com_Idontselldrug_status_2044252618374128063.json": {
       "status": "done",
@@ -72666,8 +72706,8 @@
           "https://pbs.twimg.com/profile_images/2038188235340283904/meF_OowH_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:37",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260415060921_twitter_com_Idontselldrug_status_2044297004956954855.json": {
       "status": "done",
@@ -72875,8 +72915,8 @@
           "https://pbs.twimg.com/profile_images/2041319321914507264/3HgVk0ft_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260416015014_twitter_com_Idontselldrug_status_2044594182413775083.json": {
       "status": "done",
@@ -73121,8 +73161,8 @@
           "https://pbs.twimg.com/profile_images/2022843815997116418/ebQkW6uv_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260416160827_twitter_com_Idontselldrug_status_2044810158040391817.json": {
       "status": "done",
@@ -73199,8 +73239,8 @@
           "https://pbs.twimg.com/profile_images/1739460199323435008/cSDInbKL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260417071039_twitter_com_Idontselldrug_status_2045037204972667062.json": {
       "status": "failed",
@@ -73217,8 +73257,8 @@
           "https://pbs.twimg.com/profile_images/2043509775703715840/ZUhNV6-6_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260417080326_twitter_com_Idontselldrug_status_2045050487423303945.json": {
       "status": "done",
@@ -73270,8 +73310,8 @@
           "https://pbs.twimg.com/profile_images/2041319321914507264/3HgVk0ft_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:36",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260417172907_twitter_com_Idontselldrug_status_2045192849898238338.json": {
       "status": "failed",
@@ -73285,8 +73325,8 @@
           "https://pbs.twimg.com/profile_images/1917862637607718912/s4EWT3Mw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260417173257_twitter_com_Idontselldrug_status_2045193811048153336.json": {
       "status": "failed",
@@ -73300,8 +73340,8 @@
           "https://pbs.twimg.com/profile_images/2042630733886558212/PjNOs5t0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260417222806_twitter_com_Idontselldrug_status_2045268090691477993.json": {
       "status": "done",
@@ -73679,8 +73719,8 @@
           "https://pbs.twimg.com/profile_images/1817245083672145920/_Mn08Zha_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260421233327_twitter_com_Idontselldrug_status_2046734088204386717.json": {
       "status": "done",
@@ -74087,8 +74127,8 @@
           "https://pbs.twimg.com/profile_images/1888277831052046336/0jZUnA1B_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 8
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 9
     },
     "20260423234047_twitter_com_Idontselldrug_status_2047460707751653802.json": {
       "status": "done",
@@ -74179,8 +74219,8 @@
           "https://pbs.twimg.com/profile_images/2045697198890119168/n-jopRK7_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:37",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260424060441_twitter_com_Idontselldrug_status_2047557318443929697.json": {
       "status": "done",
@@ -74207,8 +74247,8 @@
           "https://pbs.twimg.com/profile_images/2046606935378767872/Ux18SO6T_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260424081840_twitter_com_Idontselldrug_status_2047591036651020758.json": {
       "status": "done",
@@ -74691,8 +74731,8 @@
           "https://pbs.twimg.com/profile_images/2034491183356059648/QYnwDQiJ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:38",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260425181345_twitter_com_Idontselldrug_status_2048103184623968301.json": {
       "status": "done",
@@ -74988,8 +75028,8 @@
           "https://pbs.twimg.com/profile_images/1917862637607718912/s4EWT3Mw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:42",
-      "miss_count": 8
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 9
     },
     "20260426195830_twitter_com_Idontselldrug_status_2048491932410847378.json": {
       "status": "failed",
@@ -75004,8 +75044,8 @@
           "https://pbs.twimg.com/profile_images/1917862637607718912/s4EWT3Mw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260426195847_twitter_com_Idontselldrug_status_2048492002455826489.json": {
       "status": "done",
@@ -75161,8 +75201,8 @@
           "https://pbs.twimg.com/profile_images/2047478798829174784/ZU5Wy57e_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260428030055_twitter_com_Idontselldrug_status_2048960623648845985.json": {
       "status": "done",
@@ -75830,8 +75870,8 @@
           "https://pbs.twimg.com/profile_images/2048615408048164864/bHtcl-MQ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:39",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260502050219_twitter_com_Idontselldrug_status_2050440729403789533.json": {
       "status": "failed",
@@ -75843,8 +75883,8 @@
           "https://pbs.twimg.com/profile_images/2048615408048164864/bHtcl-MQ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:39",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260502055641_twitter_com_Idontselldrug_status_2050454407737909538.json": {
       "status": "done",
@@ -76123,8 +76163,8 @@
           "https://pbs.twimg.com/profile_images/2040964718878433280/anUmYhbX_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:39",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260504114135_twitter_com_Idontselldrug_status_2051265983856382300.json": {
       "status": "done",
@@ -76167,8 +76207,8 @@
           "https://pbs.twimg.com/profile_images/1979709468096053248/NP6_6sIl_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260504130148_twitter_com_Idontselldrug_status_2051286169388998826.json": {
       "status": "done",
@@ -76284,8 +76324,8 @@
           "https://pbs.twimg.com/profile_images/2046150580238946304/KuhEOFBo_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260504220502_twitter_com_Idontselldrug_status_2051422879011778789.json": {
       "status": "done",
@@ -76324,8 +76364,8 @@
           "https://pbs.twimg.com/profile_images/2044042598147637248/E-uusaG6_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260504222637_twitter_com_Idontselldrug_status_2051428308391457042.json": {
       "status": "done",
@@ -76538,8 +76578,8 @@
           "https://pbs.twimg.com/profile_images/1967293490179842048/YB_KR_u__normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260506021402_twitter_com_Idontselldrug_status_2051847928264921125.json": {
       "status": "done",
@@ -76638,8 +76678,8 @@
           "https://pbs.twimg.com/profile_images/2020130181927809024/qxKqTVZe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260506075344_twitter_com_Idontselldrug_status_2051933418431316336.json": {
       "status": "done",
@@ -76775,8 +76815,8 @@
           "https://pbs.twimg.com/profile_images/2047525381545349120/HO-tdnCu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260507042325_twitter_com_Idontselldrug_status_2052242875816284495.json": {
       "status": "done",
@@ -76814,8 +76854,8 @@
           "https://pbs.twimg.com/profile_images/2020130181927809024/qxKqTVZe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260507100929_twitter_com_Idontselldrug_status_2052329967749640493.json": {
       "status": "done",
@@ -77024,8 +77064,8 @@
           "https://pbs.twimg.com/profile_images/2052235062964633600/F1ECdq2-_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260508083107_twitter_com_Idontselldrug_status_2052667599637659815.json": {
       "status": "done",
@@ -77184,8 +77224,8 @@
           "https://pbs.twimg.com/profile_images/2026426801812099072/so34tpdt_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260509084618_twitter_com_Idontselldrug_status_2053033810024141281.json": {
       "status": "done",
@@ -77305,8 +77345,8 @@
           "https://pbs.twimg.com/profile_images/2007694794781536261/KNNfHO38_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260510024845_twitter_com_Idontselldrug_status_2053306215506301384.json": {
       "status": "done",
@@ -77838,8 +77878,8 @@
           "https://pbs.twimg.com/profile_images/2052275519425486852/wlKDFWz4_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260516055230_twitter_com_Idontselldrug_status_2055526786273071149.json": {
       "status": "done",
@@ -77999,8 +78039,8 @@
           "https://pbs.twimg.com/profile_images/2004973554375282688/u0pXDveM_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:44",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260519062858_twitter_com_Idontselldrug_status_2056623128621834299.json": {
       "status": "done",
@@ -78025,8 +78065,8 @@
           "https://pbs.twimg.com/profile_images/2053620064235012096/B-zeUXNJ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260519102205_twitter_com_Idontselldrug_status_2056681791952752805.json": {
       "status": "done",
@@ -78053,8 +78093,8 @@
           "https://pbs.twimg.com/profile_images/2042862844606312448/skmkLiUg_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:44",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260519122050_twitter_com_Idontselldrug_status_2056711676997804514.json": {
       "status": "done",
@@ -78078,8 +78118,8 @@
           "https://pbs.twimg.com/profile_images/2054816025255071744/mJmEBR6i_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260520042559_twitter_com_Idontselldrug_status_2056954566655303897.json": {
       "status": "done",
@@ -78134,8 +78174,8 @@
           "https://pbs.twimg.com/profile_images/1978770764196089856/ns4DEIPB_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:44",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260520063107_twitter_com_Idontselldrug_status_2056986058668245344.json": {
       "status": "done",
@@ -78174,8 +78214,8 @@
           "https://pbs.twimg.com/profile_images/2047131412747444224/nLWdoqbB_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:40",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260520132714_twitter_com_Idontselldrug_status_2057090774966448593.json": {
       "status": "done",
@@ -78409,8 +78449,8 @@
           "https://pbs.twimg.com/profile_images/2057705138144288768/RTm4pxnP_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260524030305_twitter_com_Idontselldrug_status_2058383254730981685.json": {
       "status": "failed",
@@ -78424,8 +78464,8 @@
           "https://pbs.twimg.com/profile_images/2055374660884475904/syeKEyX2_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260524032154_twitter_com_Idontselldrug_status_2058387989538164944.json": {
       "status": "failed",
@@ -78439,8 +78479,8 @@
           "https://pbs.twimg.com/profile_images/2046663732911370240/Xy3J4G70_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:44",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260524042007_twitter_com_Idontselldrug_status_2058402639977840657.json": {
       "status": "done",
@@ -78668,8 +78708,8 @@
           "https://pbs.twimg.com/profile_images/2052516870712860673/XYAn1wmn_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260525183034_twitter_com_Idontselldrug_status_2058979051919061073.json": {
       "status": "done",
@@ -78734,8 +78774,8 @@
           "https://pbs.twimg.com/profile_images/2054816025255071744/mJmEBR6i_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260526034411_twitter_com_Idontselldrug_status_2059118373808869539.json": {
       "status": "done",
@@ -79060,8 +79100,8 @@
           "https://pbs.twimg.com/profile_images/2058004282004459520/SDHRzoXM_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260530024805_twitter_com_Idontselldrug_status_2060553807776661590.json": {
       "status": "done",
@@ -79177,8 +79217,8 @@
           "https://pbs.twimg.com/profile_images/2060326805492375552/Vc_jSQoo_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260531024641_twitter_com_Idontselldrug_status_2060915844365082661.json": {
       "status": "failed",
@@ -79192,8 +79232,8 @@
           "https://pbs.twimg.com/profile_images/1980688253163331585/8IRfizXe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260531035905_twitter_com_Idontselldrug_status_2060934064631382017.json": {
       "status": "done",
@@ -79388,8 +79428,8 @@
           "https://pbs.twimg.com/profile_images/2042862844606312448/skmkLiUg_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260601181735_twitter_com_Idontselldrug_status_2061512499946774771.json": {
       "status": "done",
@@ -79609,8 +79649,8 @@
           "https://pbs.twimg.com/profile_images/2063849171778682880/Rht4UaWo_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260702085848_twitter_com_Idontselldrug_status_2072605899789897777.json": {
       "status": "done",
@@ -79779,8 +79819,8 @@
           "https://pbs.twimg.com/profile_images/2064014657552089088/_XNXQaui_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:41",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260703043738_twitter_com_Idontselldrug_status_2072902564002361779.json": {
       "status": "done",
@@ -80025,8 +80065,8 @@
           "https://pbs.twimg.com/profile_images/2072982306843975680/7GHub_t4_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260705133445_twitter_com_Idontselldrug_status_2073762508834574591.json": {
       "status": "done",
@@ -80193,8 +80233,8 @@
           "https://pbs.twimg.com/profile_images/2072982306843975680/7GHub_t4_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260706131535_twitter_com_Idontselldrug_status_2074120072554242423.json": {
       "status": "done",
@@ -81175,8 +81215,8 @@
           "https://pbs.twimg.com/profile_images/2004242629450780672/RIrIXKTo_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260712083822_twitter_com_Idontselldrug_status_2076224638343090656.json": {
       "status": "done",
@@ -81436,8 +81476,8 @@
           "https://pbs.twimg.com/profile_images/2074155479257735168/iv7DJnKk_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:42",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260715120656_twitter_com_Idontselldrug_status_2077364289418240056.json": {
       "status": "done",
@@ -81562,8 +81602,8 @@
           "https://pbs.twimg.com/profile_images/2076351597093990400/cZeuoDTE_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:55",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260716130907_twitter_com_Idontselldrug_status_2077742323639980081.json": {
       "status": "done",
@@ -82168,8 +82208,8 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50",
-      "miss_count": 9
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 10
     },
     "20260720153808_twitter_com_Idontselldrug_status_2079229376928067677.json": {
       "status": "done",
@@ -84445,8 +84485,8 @@
           "https://pbs.twimg.com/profile_images/2071195407598960640/jMviGrYD_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 7
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 8
     },
     "20260802133228_twitter_com_Idontselldrug_status_2083908793189151219.json": {
       "status": "done",
@@ -87491,8 +87531,8 @@
           "https://pbs.twimg.com/profile_images/1967093898892734464/GsWB6d93_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:57",
-      "miss_count": 5
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 6
     },
     "20260818021310_twitter_com_Idontselldrug_status_2089536051291574330.json": {
       "status": "failed",
@@ -87508,8 +87548,8 @@
           "https://pbs.twimg.com/profile_images/2080712926512508928/SoMFcsGb_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:54",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260818044225_twitter_com_Idontselldrug_status_2089573607638773806.json": {
       "status": "done",
@@ -88811,8 +88851,8 @@
           "https://pbs.twimg.com/profile_images/2090781277494386688/D3O_7T_o_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:44",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260823212858_twitter_com_Idontselldrug_status_2091638855321489484.json": {
       "status": "done",
@@ -89611,8 +89651,8 @@
           "https://pbs.twimg.com/profile_images/1958446027377442816/4FeaYQJr_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:48",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260826152414_twitter_com_Idontselldrug_status_2092634232522932628.json": {
       "status": "done",
@@ -89641,8 +89681,8 @@
           "https://pbs.twimg.com/profile_images/2091905768585150464/yrwPkiap_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:56",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260826205407_twitter_com_Idontselldrug_status_2092717249060806754.json": {
       "status": "done",
@@ -90327,8 +90367,8 @@
           "https://pbs.twimg.com/profile_images/2093390865955778560/5TKzOzAF_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260829220747_twitter_com_Idontselldrug_status_2093822948847276356.json": {
       "status": "done",
@@ -90393,8 +90433,8 @@
           "https://pbs.twimg.com/profile_images/2093390865955778560/5TKzOzAF_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260830020453_twitter_com_Idontselldrug_status_2093882618395963768.json": {
       "status": "failed",
@@ -90408,8 +90448,8 @@
           "https://pbs.twimg.com/profile_images/2090381894361944064/PpPc0e7R_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260830071240_twitter_com_Idontselldrug_status_2093960073349571028.json": {
       "status": "failed",
@@ -90423,8 +90463,8 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52",
-      "miss_count": 5
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 6
     },
     "20260830074039_twitter_com_Idontselldrug_status_2093967116773052911.json": {
       "status": "done",
@@ -90832,8 +90872,8 @@
           "https://pbs.twimg.com/profile_images/2091594628357103616/mtuojQgY_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260831165314_twitter_com_Idontselldrug_status_2094468566007624013.json": {
       "status": "done",
@@ -90898,8 +90938,8 @@
           "https://pbs.twimg.com/profile_images/2092611793839603712/k3F8KURT_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260831200923_twitter_com_Idontselldrug_status_2094517929400545358.json": {
       "status": "failed",
@@ -90913,8 +90953,8 @@
           "https://pbs.twimg.com/profile_images/2092611793839603712/k3F8KURT_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260831202056_twitter_com_Idontselldrug_status_2094520836908896489.json": {
       "status": "done",
@@ -91260,8 +91300,8 @@
           "https://pbs.twimg.com/profile_images/2093307029758582784/ote6Bkcw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260902014457_twitter_com_Idontselldrug_status_2094964767618453930.json": {
       "status": "done",
@@ -91548,8 +91588,8 @@
           "https://pbs.twimg.com/profile_images/2094063331476635648/D86NqLyl_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:45",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260902233938_twitter_com_Idontselldrug_status_2095295619116278055.json": {
       "status": "done",
@@ -91743,8 +91783,8 @@
           "https://pbs.twimg.com/profile_images/2082516064773242880/k6m-rV3E_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260903215357_twitter_com_Idontselldrug_status_2095631409226662357.json": {
       "status": "done",
@@ -92469,8 +92509,8 @@
           "https://pbs.twimg.com/profile_images/2096518421286682624/bG2RCOs7_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260907052103_twitter_com_Idontselldrug_status_2096831089751023728.json": {
       "status": "done",
@@ -92557,8 +92597,8 @@
           "https://pbs.twimg.com/profile_images/2092439070190247936/GdSRJBnG_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260908033814_twitter_com_Idontselldrug_status_2097167600602268102.json": {
       "status": "done",
@@ -92656,8 +92696,8 @@
           "https://pbs.twimg.com/profile_images/2097135256897990656/excJkSBu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260908053540_twitter_com_Idontselldrug_status_2097197156293840923.json": {
       "status": "done",
@@ -92734,8 +92774,8 @@
           "https://pbs.twimg.com/profile_images/2093231309762043904/bOSwFhRr_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260909030440_twitter_com_Idontselldrug_status_2097521541198291149.json": {
       "status": "done",
@@ -92919,8 +92959,8 @@
           "https://pbs.twimg.com/profile_images/2072487702054703104/EOMyLtDk_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260910015820_twitter_com_Idontselldrug_status_2097867238888100062.json": {
       "status": "done",
@@ -93327,8 +93367,8 @@
           "https://pbs.twimg.com/profile_images/2095559876382760960/ULqsJiLq_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260911234456_twitter_com_Idontselldrug_status_2098558441019285965.json": {
       "status": "done",
@@ -93706,8 +93746,8 @@
           "https://pbs.twimg.com/profile_images/2022890661759062020/OwSmsAtH_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260913072525_twitter_com_Idontselldrug_status_2099036712487862304.json": {
       "status": "done",
@@ -94594,8 +94634,8 @@
           "https://pbs.twimg.com/profile_images/2098835546986758144/JU6GqlJm_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260917054728_twitter_com_Idontselldrug_status_2100461616051741009.json": {
       "status": "done",
@@ -94659,8 +94699,8 @@
           "https://pbs.twimg.com/profile_images/2096173219044896768/yaMgdXAb_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:56",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260917185715_twitter_com_Idontselldrug_status_2100660369463320995.json": {
       "status": "failed",
@@ -94674,8 +94714,8 @@
           "https://pbs.twimg.com/profile_images/2096173219044896768/yaMgdXAb_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260917190428_twitter_com_Idontselldrug_status_2100662187996107223.json": {
       "status": "done",
@@ -95591,8 +95631,8 @@
           "https://pbs.twimg.com/profile_images/2022890661759062020/OwSmsAtH_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20260921151912_twitter_com_Idontselldrug_status_2102055048964694029.json": {
       "status": "done",
@@ -95643,8 +95683,8 @@
           "https://pbs.twimg.com/profile_images/2087306385100787712/ZsUI5GOo_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51",
-      "miss_count": 3
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 4
     },
     "20260921162227_twitter_com_Idontselldrug_status_2102070965706641659.json": {
       "status": "done",
@@ -97266,7 +97306,7 @@
           "https://pbs.twimg.com/profile_images/2084044765893423104/DN0AMbQ5_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20260909232122_twitter_com_Idontselldrug_status_2097827737289597084.json": {
       "status": "unknown",
@@ -97280,7 +97320,7 @@
           "https://pbs.twimg.com/profile_images/1684640764330987520/9RWz9rO__normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:47"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260911060648_twitter_com_Idontselldrug_status_2098292153474818511.json": {
       "status": "done",
@@ -97321,7 +97361,7 @@
       "last_updated": "2026-10-20T18:28:46"
     },
     "20260913043212_twitter_com_Idontselldrug_status_2098993124093878433.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -97332,7 +97372,7 @@
           "https://pbs.twimg.com/profile_images/2090539950488088576/Boamv9OW_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:46"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260913074331_twitter_com_Idontselldrug_status_2099041267833590063.json": {
       "status": "done",
@@ -97394,7 +97434,7 @@
           "https://pbs.twimg.com/profile_images/2079633227556306944/f0agxf5g_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:47"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260918125910_twitter_com_Idontselldrug_status_2100932642783015097.json": {
       "status": "done",
@@ -97484,7 +97524,7 @@
           "https://pbs.twimg.com/profile_images/1593150005417762816/bXkwgwnu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:48"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260924042930_twitter_com_Idontselldrug_status_2102978710853005564.json": {
       "status": "unknown",
@@ -97498,7 +97538,7 @@
           "https://pbs.twimg.com/profile_images/1836956484099272704/CJwLtiiY_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260925042236_twitter_com_Idontselldrug_status_2103339360586518636.json": {
       "status": "done",
@@ -97523,7 +97563,7 @@
           "https://pbs.twimg.com/profile_images/2078339908834615296/-YU2u3tu_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260927072707_twitter_com_Idontselldrug_status_2104110572946030890.json": {
       "status": "unknown",
@@ -97539,7 +97579,7 @@
           "https://pbs.twimg.com/profile_images/2102378090702004224/Cs8Z9dMZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20260927191537_twitter_com_Idontselldrug_status_2104288871081259131.json": {
       "status": "unknown",
@@ -97551,7 +97591,7 @@
           "https://pbs.twimg.com/profile_images/2091129604140617728/bzig8O5e_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260928030840_twitter_com_Idontselldrug_status_2104407920561815912.json": {
       "status": "done",
@@ -97636,7 +97676,7 @@
           "https://pbs.twimg.com/profile_images/2102785411970199552/j6gsdx_u_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260928070926_twitter_com_Idontselldrug_status_2104468509883510786.json": {
       "status": "done",
@@ -97659,7 +97699,7 @@
           "https://pbs.twimg.com/profile_images/2094931111315226624/4sdmjD2H_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260928100256_twitter_com_Idontselldrug_status_2104512173921980880.json": {
       "status": "done",
@@ -97707,7 +97747,7 @@
           "https://pbs.twimg.com/profile_images/2092480654424338432/qoHYrBSm_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260928195438_twitter_com_Idontselldrug_status_2104661078441652583.json": {
       "status": "done",
@@ -97807,7 +97847,7 @@
       "last_updated": "2026-10-20T18:28:49"
     },
     "20260929050531_twitter_com_Idontselldrug_status_2104799711848993153.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -97818,7 +97858,7 @@
           "https://pbs.twimg.com/profile_images/2077563930407546880/oMF7brlO_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260929054408_twitter_com_Idontselldrug_status_2104809432505094363.json": {
       "status": "done",
@@ -97846,7 +97886,7 @@
           "https://pbs.twimg.com/profile_images/2070980989711785984/rkKKGY8G_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:49"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260929105933_twitter_com_Idontselldrug_status_2104888810203119731.json": {
       "status": "done",
@@ -97995,7 +98035,7 @@
           "https://pbs.twimg.com/profile_images/2017441829697060864/xLsgd3b5_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260929233021_twitter_com_Idontselldrug_status_2105077752210801116.json": {
       "status": "done",
@@ -98069,7 +98109,7 @@
           "https://pbs.twimg.com/profile_images/2101393356441944064/5wOeKVsH_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260930043446_twitter_com_Idontselldrug_status_2105154363580883166.json": {
       "status": "done",
@@ -98083,7 +98123,7 @@
       "last_updated": "2026-10-20T18:28:50"
     },
     "20260930052253_twitter_com_Idontselldrug_status_2105166472775614948.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -98093,7 +98133,7 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260930155921_twitter_com_Idontselldrug_status_2105326643883778407.json": {
       "status": "done",
@@ -98119,7 +98159,7 @@
           "https://pbs.twimg.com/profile_images/1586110268379205633/9HwCaRhy_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20260930224928_twitter_com_Idontselldrug_status_2105429853822722324.json": {
       "status": "unknown",
@@ -98133,7 +98173,7 @@
           "https://pbs.twimg.com/profile_images/2043340646212411392/zxgaO8wA_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20260930230703_twitter_com_Idontselldrug_status_2105434278553411726.json": {
       "status": "unknown",
@@ -98145,7 +98185,7 @@
           "https://pbs.twimg.com/profile_images/2100666182621974528/bXg5Y5P8_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261001003710_twitter_com_Idontselldrug_status_2105456955498381509.json": {
       "status": "done",
@@ -98170,7 +98210,7 @@
           "https://pbs.twimg.com/profile_images/2103688497387503616/orMCEPxl_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261001030538_twitter_com_Idontselldrug_status_2105494319419506978.json": {
       "status": "unknown",
@@ -98184,7 +98224,7 @@
           "https://pbs.twimg.com/profile_images/1944354071353389056/DXc0rQy1_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261001030604_twitter_com_Idontselldrug_status_2105494426705703373.json": {
       "status": "done",
@@ -98209,7 +98249,7 @@
           "https://pbs.twimg.com/profile_images/1855809569676460032/ygwl14tD_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261001043051_twitter_com_Idontselldrug_status_2105515762752647568.json": {
       "status": "done",
@@ -98234,7 +98274,7 @@
       "last_updated": "2026-10-20T18:28:50"
     },
     "20261001060455_twitter_com_Idontselldrug_status_2105539438793379876.json": {
-      "status": "unknown",
+      "status": "failed",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HThM7KqbQAAOYNz.jpg",
@@ -98248,7 +98288,8 @@
           "https://pbs.twimg.com/profile_images/2082343048537952256/ve0cTqeV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:56"
+      "last_updated": "2026-10-20T18:38:33",
+      "miss_count": 1
     },
     "20261001061353_twitter_com_Idontselldrug_status_2105541695433740659.json": {
       "status": "done",
@@ -98298,7 +98339,7 @@
           "https://pbs.twimg.com/profile_images/2105607558669250560/873kngKt_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261001182325_twitter_com_Idontselldrug_status_2105725288198050201.json": {
       "status": "unknown",
@@ -98312,7 +98353,7 @@
           "https://pbs.twimg.com/profile_images/2066852187011973120/cu5OvjaO_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261001185251_twitter_com_Idontselldrug_status_2105732694814634458.json": {
       "status": "unknown",
@@ -98328,7 +98369,7 @@
           "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261001204853_twitter_com_Idontselldrug_status_2105761894309237073.json": {
       "status": "done",
@@ -98388,7 +98429,7 @@
           "https://pbs.twimg.com/profile_images/2105607558669250560/873kngKt_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261002210157_twitter_com_Idontselldrug_status_2106127571763306669.json": {
       "status": "done",
@@ -98502,7 +98543,7 @@
           "https://pbs.twimg.com/profile_images/2073483311520063489/Wz-2nK7A_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261003175150_twitter_com_Idontselldrug_status_2106442116339827153.json": {
       "status": "unknown",
@@ -98516,7 +98557,7 @@
           "https://pbs.twimg.com/profile_images/1935018195879915520/h9V9i7yN_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261003181425_twitter_com_Idontselldrug_status_2106447799546183702.json": {
       "status": "done",
@@ -98555,7 +98596,7 @@
           "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261004003400_twitter_com_Idontselldrug_status_2106543321728614437.json": {
       "status": "unknown",
@@ -98569,7 +98610,7 @@
           "https://pbs.twimg.com/profile_images/2104495270339715072/QfaY4_CZ_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261004012234_twitter_com_Idontselldrug_status_2106555546593829031.json": {
       "status": "done",
@@ -98641,7 +98682,7 @@
           "https://pbs.twimg.com/profile_images/1932832301110476806/nJxblkFs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261004050148_twitter_com_Idontselldrug_status_2106610718728712423.json": {
       "status": "done",
@@ -98676,7 +98717,7 @@
           "https://pbs.twimg.com/profile_images/2074641508595068928/jcVjDHMs_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:50"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261004070600_twitter_com_Idontselldrug_status_2106641972509458916.json": {
       "status": "done",
@@ -98703,7 +98744,7 @@
           "https://pbs.twimg.com/profile_images/1923531249391427584/fmpcEVRe_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:34"
     },
     "20261004174037_twitter_com_Idontselldrug_status_2106801679500988616.json": {
       "status": "unknown",
@@ -98717,7 +98758,7 @@
           "https://pbs.twimg.com/profile_images/2097084693279825920/XqWXGRio_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261004181740_twitter_com_Idontselldrug_status_2106811005062001088.json": {
       "status": "done",
@@ -98773,7 +98814,7 @@
       "last_updated": "2026-10-20T18:28:51"
     },
     "20261005031751_twitter_com_Idontselldrug_status_2106946943121522971.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -98784,7 +98825,7 @@
           "https://pbs.twimg.com/profile_images/1991308968883273728/TCWlpNFK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261005050809_twitter_com_Idontselldrug_status_2106974703818789114.json": {
       "status": "unknown",
@@ -98798,7 +98839,7 @@
           "https://pbs.twimg.com/profile_images/1747652306521255936/LlxV2aBK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:34"
     },
     "20261005054927_twitter_com_Idontselldrug_status_2106985098214293900.json": {
       "status": "unknown",
@@ -98812,7 +98853,7 @@
           "https://pbs.twimg.com/profile_images/2105028975537860608/YqDzoJ7R_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261005055511_twitter_com_Idontselldrug_status_2106986539616215043.json": {
       "status": "unknown",
@@ -98826,7 +98867,7 @@
           "https://pbs.twimg.com/profile_images/2081383716690010112/ULFPbhzb_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261005060200_twitter_com_Idontselldrug_status_2106988255413747980.json": {
       "status": "done",
@@ -98885,7 +98926,7 @@
           "https://pbs.twimg.com/profile_images/2087256817361629184/-kuSLZoz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261005184750_twitter_com_Idontselldrug_status_2107180983066009911.json": {
       "status": "done",
@@ -98947,7 +98988,7 @@
           "https://pbs.twimg.com/profile_images/2085873337507717120/ZVI1nYyg_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261005220603_twitter_com_Idontselldrug_status_2107230866946900435.json": {
       "status": "unknown",
@@ -98961,7 +99002,7 @@
           "https://pbs.twimg.com/profile_images/2106581923959066624/FsVEsm6g_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261005220743_twitter_com_Idontselldrug_status_2107231286779949528.json": {
       "status": "done",
@@ -98987,7 +99028,7 @@
           "https://pbs.twimg.com/profile_images/2074358432879300608/rATRdGiM_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261005231151_twitter_com_Idontselldrug_status_2107247425895510213.json": {
       "status": "done",
@@ -99073,8 +99114,8 @@
           "https://pbs.twimg.com/profile_images/1888338555484684288/8oc2KYdY_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:54",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20261006035621_twitter_com_Idontselldrug_status_2107319021830033580.json": {
       "status": "done",
@@ -99110,7 +99151,7 @@
           "https://pbs.twimg.com/profile_images/2074358432879300608/rATRdGiM_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261006050853_twitter_com_Idontselldrug_status_2107337276225462446.json": {
       "status": "unknown",
@@ -99125,7 +99166,7 @@
           "https://pbs.twimg.com/profile_images/2074358432879300608/rATRdGiM_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261006050949_twitter_com_Idontselldrug_status_2107337510942904578.json": {
       "status": "unknown",
@@ -99137,7 +99178,7 @@
           "https://pbs.twimg.com/profile_images/2106193678217990144/1Ia4pKh2_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261006060027_twitter_com_Idontselldrug_status_2107350251694919727.json": {
       "status": "unknown",
@@ -99149,7 +99190,7 @@
           "https://pbs.twimg.com/profile_images/2024258140540112896/2N5LQ2OY_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261006061123_twitter_com_Idontselldrug_status_2107353004441841771.json": {
       "status": "done",
@@ -99195,7 +99236,7 @@
           "https://pbs.twimg.com/profile_images/2095872550320689152/l0vYOtrA_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261006091705_twitter_com_Idontselldrug_status_2107399738870124777.json": {
       "status": "unknown",
@@ -99209,7 +99250,7 @@
           "https://pbs.twimg.com/profile_images/2026411959952809984/Ne1Jfo3V_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261006095221_twitter_com_Idontselldrug_status_2107408610955559032.json": {
       "status": "done",
@@ -99245,8 +99286,8 @@
           "https://pbs.twimg.com/profile_images/2082343048537952256/ve0cTqeV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:54",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:32",
+      "miss_count": 2
     },
     "20261006173353_twitter_com_Idontselldrug_status_2107524758749511732.json": {
       "status": "unknown",
@@ -99260,7 +99301,7 @@
           "https://pbs.twimg.com/profile_images/2076746901974618112/HW4ZZGT9_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261006173816_twitter_com_Idontselldrug_status_2107525862627385795.json": {
       "status": "unknown",
@@ -99274,7 +99315,7 @@
           "https://pbs.twimg.com/profile_images/2088432412820987904/MTAhlQSD_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261006174102_twitter_com_Idontselldrug_status_2107526558911213642.json": {
       "status": "done",
@@ -99344,10 +99385,10 @@
           "https://pbs.twimg.com/profile_images/2103454879184457728/0En40_5W_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261006231017_twitter_com_Idontselldrug_status_2107609420293451920.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -99358,7 +99399,7 @@
           "https://pbs.twimg.com/profile_images/1888338555484684288/8oc2KYdY_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:38"
     },
     "20261007000102_twitter_com_Idontselldrug_status_2107622188920770700.json": {
       "status": "unknown",
@@ -99370,7 +99411,7 @@
           "https://pbs.twimg.com/profile_images/2069508917999353856/8ij5Dnh__normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007005609_twitter_com_Idontselldrug_status_2107636060335522049.json": {
       "status": "done",
@@ -99409,7 +99450,7 @@
       "last_updated": "2026-10-20T18:28:51"
     },
     "20261007010044_twitter_com_Idontselldrug_status_2107637213785960941.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -99420,7 +99461,7 @@
           "https://pbs.twimg.com/profile_images/2103941661198008320/kFBWbLRL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:34"
     },
     "20261007011408_twitter_com_Idontselldrug_status_2107640585255522654.json": {
       "status": "unknown",
@@ -99432,7 +99473,7 @@
           "https://pbs.twimg.com/profile_images/1413768680647843841/4aYQw5Mh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007012416_twitter_com_Idontselldrug_status_2107643135849599175.json": {
       "status": "unknown",
@@ -99444,7 +99485,7 @@
           "https://pbs.twimg.com/profile_images/2103454879184457728/0En40_5W_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007034154_twitter_com_Idontselldrug_status_2107677770923098472.json": {
       "status": "done",
@@ -99478,7 +99519,7 @@
           "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007040733_twitter_com_Idontselldrug_status_2107684226250482020.json": {
       "status": "done",
@@ -99572,7 +99613,7 @@
           "https://pbs.twimg.com/profile_images/2087576930220744704/PL3S-KY8_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007152937_twitter_com_Idontselldrug_status_2107855877650911590.json": {
       "status": "unknown",
@@ -99586,7 +99627,7 @@
           "https://pbs.twimg.com/profile_images/2090187044819505153/9vdCrM7m_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261007155045_twitter_com_Idontselldrug_status_2107861193998455204.json": {
       "status": "unknown",
@@ -99601,7 +99642,7 @@
           "https://pbs.twimg.com/profile_images/2094901959555760128/xTtxkVJ__normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007161229_twitter_com_Idontselldrug_status_2107866661940498569.json": {
       "status": "unknown",
@@ -99614,7 +99655,7 @@
           "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007162326_twitter_com_Idontselldrug_status_2107869420798587059.json": {
       "status": "done",
@@ -99654,7 +99695,7 @@
           "https://pbs.twimg.com/profile_images/1982797434607562752/DujcBO4l_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007200549_twitter_com_Idontselldrug_status_2107925382137835749.json": {
       "status": "done",
@@ -99690,7 +99731,7 @@
           "https://pbs.twimg.com/profile_images/2087350722052456448/B8VAGQ0V_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007213558_twitter_com_Idontselldrug_status_2107948072454222224.json": {
       "status": "done",
@@ -99727,7 +99768,7 @@
           "https://pbs.twimg.com/profile_images/2063608187446812672/qwIQh47u_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261007225035_twitter_com_Idontselldrug_status_2107966849875161561.json": {
       "status": "unknown",
@@ -99741,7 +99782,7 @@
           "https://pbs.twimg.com/profile_images/1907376132141223936/wV1af_93_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261008033118_twitter_com_Idontselldrug_status_2108037493300007199.json": {
       "status": "done",
@@ -99787,7 +99828,7 @@
           "https://pbs.twimg.com/profile_images/2029859148439990272/aL7i76Jq_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:51"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261008053949_twitter_com_Idontselldrug_status_2108069836958142759.json": {
       "status": "done",
@@ -99827,7 +99868,7 @@
           "https://pbs.twimg.com/profile_images/1823675662273777664/owzl6Jif_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261008164946_twitter_com_Idontselldrug_status_2108238432602636707.json": {
       "status": "unknown",
@@ -99840,7 +99881,7 @@
           "https://pbs.twimg.com/profile_images/2088889126976417792/e9A6Db_B_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261008170229_twitter_com_Idontselldrug_status_2108241634257506473.json": {
       "status": "unknown",
@@ -99854,7 +99895,7 @@
           "https://pbs.twimg.com/profile_images/1854829603145367552/7kQKabMB_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261008171820_twitter_com_Idontselldrug_status_2108245622512054749.json": {
       "status": "unknown",
@@ -99868,7 +99909,7 @@
           "https://pbs.twimg.com/profile_images/2106327999398252544/sQ3kv4hG_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261008172300_twitter_com_Idontselldrug_status_2108246797462417734.json": {
       "status": "unknown",
@@ -99882,7 +99923,7 @@
           "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:32"
     },
     "20261008172949_twitter_com_Idontselldrug_status_2108248514723799386.json": {
       "status": "unknown",
@@ -99896,7 +99937,7 @@
           "https://pbs.twimg.com/profile_images/2099886231475650560/egGMru9o_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261008173644_twitter_com_Idontselldrug_status_2108250253304754290.json": {
       "status": "done",
@@ -99920,7 +99961,7 @@
           "https://pbs.twimg.com/profile_images/2060087990206988288/NHmL5ZuK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261008173846_twitter_com_Idontselldrug_status_2108250767102759234.json": {
       "status": "unknown",
@@ -99932,7 +99973,7 @@
           "https://pbs.twimg.com/profile_images/2060087990206988288/NHmL5ZuK_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261008190207_twitter_com_Idontselldrug_status_2108271739734286748.json": {
       "status": "done",
@@ -99956,7 +99997,7 @@
           "https://pbs.twimg.com/profile_images/2081896585886314496/XZ8_hwgz_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261008204948_twitter_com_Idontselldrug_status_2108298839522504805.json": {
       "status": "done",
@@ -100002,7 +100043,7 @@
           "https://pbs.twimg.com/profile_images/2024831783003676672/uTnSwwGW_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261009142956_twitter_com_Idontselldrug_status_2108565632451252251.json": {
       "status": "unknown",
@@ -100014,7 +100055,7 @@
           "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261009143220_twitter_com_Idontselldrug_status_2108566237538340946.json": {
       "status": "unknown",
@@ -100029,7 +100070,7 @@
           "https://pbs.twimg.com/profile_images/2005855847453188096/dxjd0mlS_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261009151404_twitter_com_Idontselldrug_status_2108576738607607932.json": {
       "status": "done",
@@ -100107,7 +100148,7 @@
           "https://pbs.twimg.com/profile_images/2106962694301720576/0BkdMQXh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261009211243_twitter_com_Idontselldrug_status_2108666996368027833.json": {
       "status": "unknown",
@@ -100121,7 +100162,7 @@
           "https://pbs.twimg.com/profile_images/2060744176069685248/WCDQlAMx_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:55"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261009214454_twitter_com_Idontselldrug_status_2108675095598346658.json": {
       "status": "done",
@@ -100174,7 +100215,7 @@
           "https://pbs.twimg.com/profile_images/1999719776227332096/A6MTrHQa_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:53"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261010033848_twitter_com_Idontselldrug_status_2108764158519091379.json": {
       "status": "unknown",
@@ -100187,7 +100228,7 @@
           "https://pbs.twimg.com/profile_images/2107182562229796864/5pMR9VHj_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261010042327_twitter_com_Idontselldrug_status_2108775393234923787.json": {
       "status": "unknown",
@@ -100200,7 +100241,7 @@
           "https://pbs.twimg.com/profile_images/2107182562229796864/5pMR9VHj_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261010063300_twitter_com_Idontselldrug_status_2108807995417387117.json": {
       "status": "done",
@@ -100229,7 +100270,7 @@
       "last_updated": "2026-10-20T18:28:53"
     },
     "20261010174931_twitter_com_Idontselldrug_status_2108978246767493478.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -100240,7 +100281,7 @@
           "https://pbs.twimg.com/profile_images/2087306385100787712/ZsUI5GOo_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261010184329_twitter_com_Idontselldrug_status_2108991829396050147.json": {
       "status": "unknown",
@@ -100254,7 +100295,7 @@
           "https://pbs.twimg.com/profile_images/2105565286183129088/vmK9FcsI_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261010210818_twitter_com_Idontselldrug_status_2109028272482984252.json": {
       "status": "done",
@@ -100279,8 +100320,8 @@
           "https://pbs.twimg.com/profile_images/2103941661198008320/kFBWbLRL_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:55",
-      "miss_count": 1
+      "last_updated": "2026-10-20T18:38:33",
+      "miss_count": 2
     },
     "20261010212901_twitter_com_Idontselldrug_status_2109033483343728640.json": {
       "status": "done",
@@ -100353,7 +100394,7 @@
           "https://pbs.twimg.com/profile_images/1999359701197426688/XVYEHKoh_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:53"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261011043100_twitter_com_Idontselldrug_status_2109139678821818608.json": {
       "status": "done",
@@ -100394,7 +100435,7 @@
           "https://pbs.twimg.com/profile_images/1648334723725361152/ev7V1230_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:34"
     },
     "20261011055221_twitter_com_Idontselldrug_status_2109160152012300735.json": {
       "status": "unknown",
@@ -100406,7 +100447,7 @@
           "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261011062954_twitter_com_Idontselldrug_status_2109169602513301518.json": {
       "status": "done",
@@ -100466,7 +100507,7 @@
       "last_updated": "2026-10-20T18:28:52"
     },
     "20261011090417_twitter_com_Idontselldrug_status_2109208456229970306.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -100476,7 +100517,7 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:39"
     },
     "20261011091306_twitter_com_Idontselldrug_status_2109210673804914825.json": {
       "status": "done",
@@ -100527,7 +100568,7 @@
           "https://pbs.twimg.com/profile_images/2103567689515954176/aR-Kjpp4_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:53"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261011181025_twitter_com_Idontselldrug_status_2109345894529372197.json": {
       "status": "done",
@@ -100593,7 +100634,7 @@
           "https://pbs.twimg.com/profile_images/2106116569180819456/U3c9NI55_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:53"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261011235315_twitter_com_Idontselldrug_status_2109432168795791712.json": {
       "status": "unknown",
@@ -100606,7 +100647,7 @@
           "https://pbs.twimg.com/profile_images/2097344530110652416/Id0MNyGr_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261012013421_twitter_com_Idontselldrug_status_2109457612878352891.json": {
       "status": "done",
@@ -100654,7 +100695,7 @@
       "last_updated": "2026-10-20T18:28:52"
     },
     "20261012063044_twitter_com_Idontselldrug_status_2109532202547712175.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -100664,7 +100705,7 @@
           "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:37"
     },
     "20261012063050_twitter_com_Idontselldrug_status_2109532226572759051.json": {
       "status": "unknown",
@@ -100676,7 +100717,7 @@
           "https://pbs.twimg.com/profile_images/2109440191404392448/bSdttwIj_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261012184534_twitter_com_Idontselldrug_status_2109717129557876950.json": {
       "status": "unknown",
@@ -100690,7 +100731,7 @@
           "https://pbs.twimg.com/profile_images/2092575815007682560/DSj3d3E-_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:53"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261012190752_twitter_com_Idontselldrug_status_2109722739691143209.json": {
       "status": "done",
@@ -100771,7 +100812,7 @@
           "https://pbs.twimg.com/profile_images/2080307450222112768/MQsVw4Rl_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261014030734_twitter_com_Idontselldrug_status_2110205849457365311.json": {
       "status": "done",
@@ -100833,10 +100874,10 @@
           "https://pbs.twimg.com/profile_images/2108086724328816640/V9Zt_Eiw_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261016010633_twitter_com_Idontselldrug_status_2110900167851549086.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [
@@ -100847,7 +100888,7 @@
           "https://pbs.twimg.com/profile_images/2092379456107114496/nmocd38K_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261016060949_twitter_com_Idontselldrug_status_2110976489361752559.json": {
       "status": "done",
@@ -100872,7 +100913,7 @@
           "https://pbs.twimg.com/profile_images/2107143086300102656/iStxE387_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261016063632_twitter_com_Idontselldrug_status_2110983209672413506.json": {
       "status": "done",
@@ -100898,7 +100939,7 @@
           "https://pbs.twimg.com/profile_images/2101824150016794624/HU4eL8wx_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261016064256_twitter_com_Idontselldrug_status_2110984821312995803.json": {
       "status": "unknown",
@@ -100912,7 +100953,7 @@
           "https://pbs.twimg.com/profile_images/2107178845350641664/VaPZyY0A_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:52"
+      "last_updated": "2026-10-20T18:38:33"
     },
     "20261016064910_twitter_com_Idontselldrug_status_2110986391358480470.json": {
       "status": "unknown",
@@ -100926,7 +100967,7 @@
           "https://pbs.twimg.com/profile_images/2101699422585561088/zg5X_jfN_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-20T18:28:53"
+      "last_updated": "2026-10-20T18:38:33"
     }
   }
 }
