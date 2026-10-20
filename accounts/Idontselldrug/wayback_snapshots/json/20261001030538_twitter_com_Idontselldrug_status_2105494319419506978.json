@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2105494319419506978",
+    "created_at": "2026-10-01T03:05:38.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T04:05:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105494319419506978"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chenghuijie820…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/chenghuijie820/status/2105361949005697261",
+          "start": 6,
+          "url": "https://t.co/puexcjJ945"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105494319419506978",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105361949005697261",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "扶她是好的 https://t.co/puexcjJ945"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1696,
+        "media_key": "3_2105361942084984832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTe_iBmaIAAGE9d.jpg",
+        "width": 1168
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2105494319419506978",
+        "created_at": "2026-10-01T03:05:38.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T04:05:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105494319419506978"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chenghuijie820…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/chenghuijie820/status/2105361949005697261",
+              "start": 6,
+              "url": "https://t.co/puexcjJ945"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105494319419506978",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105361949005697261",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "扶她是好的 https://t.co/puexcjJ945"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105361942084984832"
+          ]
+        },
+        "author_id": "1748362105382678528",
+        "conversation_id": "2105361949005697261",
+        "created_at": "2026-09-30T18:19:39.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T19:19:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105361949005697261"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HhpeH3wjOx",
+              "end": 44,
+              "expanded_url": "https://x.com/chenghuijie820/status/2105361949005697261/photo/1",
+              "media_key": "3_2105361942084984832",
+              "start": 21,
+              "url": "https://t.co/HhpeH3wjOx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105361949005697261",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105361942084984832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 175,
+          "impression_count": 49759,
+          "like_count": 1029,
+          "quote_count": 2,
+          "reply_count": 18,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "找不到出处，我无疑是愤怒的，有没有英雄😭 https://t.co/HhpeH3wjOx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2105494319419506978",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1590,
+          "following_count": 353,
+          "like_count": 4239,
+          "listed_count": 0,
+          "media_count": 695,
+          "tweet_count": 4479
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-19T15:09:54.000Z",
+        "description": "事不三思终有悔",
+        "id": "1748362105382678528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105480058207138085",
+        "name": "炫神王",
+        "pinned_tweet_id": "2104128714888101966",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1748362105382678528/1767073260",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1944354071353389056/DXc0rQy1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1410,
+          "following_count": 1479,
+          "like_count": 846,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 334
+        },
+        "url": "",
+        "username": "chenghuijie820",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104662315367051264"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1585051683389702144",
+          "name": "NYSE"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596740190208",
+          "name": "CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10043154690",
+          "name": "Eli Lilly and Company"
+        }
+      }
+    ],
+    "conversation_id": "2104662319452262505",
+    "created_at": "2026-09-28T19:59:34.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T20:59:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104662319452262505"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/nxkDsQ7gMz",
+          "end": 62,
+          "expanded_url": "https://x.com/Idontselldrug/status/2104662319452262505/photo/1",
+          "media_key": "3_2104662315367051264",
+          "start": 39,
+          "url": "https://t.co/nxkDsQ7gMz"
+        },
+        {
+          "display_url": "x.com/Idontselldrug/…",
+          "end": 86,
+          "expanded_url": "https://twitter.com/Idontselldrug/status/2049701536020955155",
+          "start": 63,
+          "url": "https://t.co/1yootplnnR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104662319452262505",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2104662315367051264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2049701536020955155",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "呵呵想当年我让我爹buy the dip结果他就买了一股\n要是多买点早发财了 https://t.co/nxkDsQ7gMz https://t.co/1yootplnnR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2788,
+        "media_key": "3_2104662315367051264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTVDOY-asAAm58L.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104662315367051264"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1585051683389702144",
+              "name": "NYSE"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10043154690",
+              "name": "Eli Lilly and Company"
+            }
+          }
+        ],
+        "conversation_id": "2104662319452262505",
+        "created_at": "2026-09-28T19:59:34.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T20:59:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104662319452262505"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nxkDsQ7gMz",
+              "end": 62,
+              "expanded_url": "https://x.com/Idontselldrug/status/2104662319452262505/photo/1",
+              "media_key": "3_2104662315367051264",
+              "start": 39,
+              "url": "https://t.co/nxkDsQ7gMz"
+            },
+            {
+              "display_url": "x.com/Idontselldrug/…",
+              "end": 86,
+              "expanded_url": "https://twitter.com/Idontselldrug/status/2049701536020955155",
+              "start": 63,
+              "url": "https://t.co/1yootplnnR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104662319452262505",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2104662315367051264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2049701536020955155",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "呵呵想当年我让我爹buy the dip结果他就买了一股\n要是多买点早发财了 https://t.co/nxkDsQ7gMz https://t.co/1yootplnnR"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1585051683389702144",
+              "name": "NYSE"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10043154690",
+              "name": "Eli Lilly and Company"
+            }
+          }
+        ],
+        "conversation_id": "2049701536020955155",
+        "created_at": "2026-04-30T04:05:02.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-04-30T05:05:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2049701536020955155"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2049701536020955155",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "鉴于对多靶点代谢调节剂——瑞他鲁肽（Retatrutide）在临床表现及药效学逻辑上的深度研判，本人已完成对其底层价值的系统性评估。\n​基于对 GLP-1/GIP/GCG 三重激动剂管线的战略性看好，本人已于今日通过公开市场正式确立对礼来（Eli Lilly, NYSE: LLY）的资本头寸。现特此披露：本人已完成一股礼来普通股的建仓，正式开启对代谢医学赛道的长期价值追踪。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 769,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "鉴于对多靶点代谢调节剂——瑞他鲁肽（Retatrutide）在临床表现及药效学逻辑上的深度研判，本人已完成对其底层价值的系统性评估。\n​基于对 GLP-1/GIP/GCG 三重激动剂管线的战略性看好，本人已于今日通过公开市场正式确立对礼来（Eli Lilly, NYSE:"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2104662319452262505",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1587,
+          "following_count": 351,
+          "like_count": 4209,
+          "listed_count": 0,
+          "media_count": 688,
+          "tweet_count": 4443
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

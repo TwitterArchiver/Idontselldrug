@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108442765747269632"
+      ],
+      "media_source_tweet_id": [
+        "2108442770868465683"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2108655484970676314",
+    "created_at": "2026-10-09T20:26:59.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T21:26:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108655484970676314"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 51,
+          "start": 43,
+          "tag": "drugtwt"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2096870484717850624",
+          "start": 3,
+          "username": "francobarbito"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZkEt62Kxq9",
+          "end": 75,
+          "expanded_url": "https://x.com/francobarbito/status/2108442770868465683/photo/1",
+          "media_key": "3_2108442765747269632",
+          "start": 52,
+          "url": "https://t.co/ZkEt62Kxq9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108655484970676314",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2108442765747269632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 587
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108442770868465683",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @francobarbito: About to go night night #drugtwt https://t.co/ZkEt62Kxq9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2108442765747269632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUKxhkGbsAAPY2K.jpg",
+        "width": 1801
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108442765747269632"
+          ],
+          "media_source_tweet_id": [
+            "2108442770868465683"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2108655484970676314",
+        "created_at": "2026-10-09T20:26:59.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T21:26:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108655484970676314"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 43,
+              "tag": "drugtwt"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2096870484717850624",
+              "start": 3,
+              "username": "francobarbito"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZkEt62Kxq9",
+              "end": 75,
+              "expanded_url": "https://x.com/francobarbito/status/2108442770868465683/photo/1",
+              "media_key": "3_2108442765747269632",
+              "start": 52,
+              "url": "https://t.co/ZkEt62Kxq9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108655484970676314",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108442765747269632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 587
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108442770868465683",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @francobarbito: About to go night night #drugtwt https://t.co/ZkEt62Kxq9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108442765747269632"
+          ]
+        },
+        "author_id": "2096870484717850624",
+        "conversation_id": "2108442770868465683",
+        "created_at": "2026-10-09T06:21:44.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T07:21:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108442770868465683"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 24,
+              "tag": "drugtwt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZkEt62Kxq9",
+              "end": 56,
+              "expanded_url": "https://x.com/francobarbito/status/2108442770868465683/photo/1",
+              "media_key": "3_2108442765747269632",
+              "start": 33,
+              "url": "https://t.co/ZkEt62Kxq9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108442770868465683",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108442765747269632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 88,
+          "impression_count": 36901,
+          "like_count": 4850,
+          "quote_count": 17,
+          "reply_count": 27,
+          "retweet_count": 587
+        },
+        "reply_settings": "everyone",
+        "text": "About to go night night #drugtwt https://t.co/ZkEt62Kxq9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2108655484970676314",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1658,
+          "following_count": 356,
+          "like_count": 4330,
+          "listed_count": 0,
+          "media_count": 715,
+          "tweet_count": 4628
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T07:59:11.000Z",
+        "description": "I like Franco Barbi alot #yay",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 29,
+                "start": 25,
+                "tag": "yay"
+              }
+            ]
+          }
+        },
+        "id": "2096870484717850624",
+        "is_identity_verified": false,
+        "location": "Cali",
+        "most_recent_tweet_id": "2108632070956499367",
+        "name": "JimBob Jimmy '",
+        "pinned_tweet_id": "2103562089835205050",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096870484717850624/1791174104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106962694301720576/0BkdMQXh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 29,
+          "like_count": 1838,
+          "listed_count": 1,
+          "media_count": 31,
+          "tweet_count": 273
+        },
+        "url": "",
+        "username": "francobarbito",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

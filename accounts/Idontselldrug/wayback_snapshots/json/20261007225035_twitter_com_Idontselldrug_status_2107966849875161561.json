@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2107935637357670400"
+      ],
+      "media_source_tweet_id": [
+        "2107935688037446015"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2107966849875161561",
+    "created_at": "2026-10-07T22:50:35.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T23:50:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107966849875161561"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1262469865262194688",
+          "start": 3,
+          "username": "luciascarlet"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RAOKPHUM4g",
+          "end": 65,
+          "expanded_url": "https://x.com/luciascarlet/status/2107935688037446015/video/1",
+          "media_key": "13_2107935637357670400",
+          "start": 42,
+          "url": "https://t.co/RAOKPHUM4g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107966849875161561",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2107935637357670400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 97
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107935688037446015",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @luciascarlet: we’re cooked I’m afraid https://t.co/RAOKPHUM4g"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 57861,
+        "height": 972,
+        "media_key": "13_2107935637357670400",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107935637357670400/img/P0L64Hlo7FZ1YDD3.jpg",
+        "public_metrics": {
+          "view_count": 61544
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107935637357670400/vid/avc1/554x360/m3AFibCSCjSQWIwV.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107935637357670400/vid/avc1/416x270/bcWMpl5ZLMMfVVPp.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107935637357670400/vid/avc1/1498x972/DzXfiMGo1OMoQRiL.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107935637357670400/vid/avc1/1108x720/dscmvOiPUNj3I5WQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107935637357670400/pl/GVaLlap3Db3ZOMrO.m3u8?v=cfc"
+          }
+        ],
+        "width": 1498
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107935637357670400"
+          ],
+          "media_source_tweet_id": [
+            "2107935688037446015"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2107966849875161561",
+        "created_at": "2026-10-07T22:50:35.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T23:50:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107966849875161561"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1262469865262194688",
+              "start": 3,
+              "username": "luciascarlet"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RAOKPHUM4g",
+              "end": 65,
+              "expanded_url": "https://x.com/luciascarlet/status/2107935688037446015/video/1",
+              "media_key": "13_2107935637357670400",
+              "start": 42,
+              "url": "https://t.co/RAOKPHUM4g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107966849875161561",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2107935637357670400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 97
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107935688037446015",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @luciascarlet: we’re cooked I’m afraid https://t.co/RAOKPHUM4g"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107935637357670400"
+          ]
+        },
+        "author_id": "1262469865262194688",
+        "conversation_id": "2107935688037446015",
+        "created_at": "2026-10-07T20:46:46.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T21:46:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107935688037446015"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RAOKPHUM4g",
+              "end": 47,
+              "expanded_url": "https://x.com/luciascarlet/status/2107935688037446015/video/1",
+              "media_key": "13_2107935637357670400",
+              "start": 24,
+              "url": "https://t.co/RAOKPHUM4g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107935688037446015",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2107935637357670400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 649,
+          "impression_count": 97546,
+          "like_count": 2259,
+          "quote_count": 26,
+          "reply_count": 106,
+          "retweet_count": 97
+        },
+        "reply_settings": "everyone",
+        "text": "we’re cooked I’m afraid https://t.co/RAOKPHUM4g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2107966849875161561",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1638,
+          "following_count": 355,
+          "like_count": 4313,
+          "listed_count": 0,
+          "media_count": 712,
+          "tweet_count": 4601
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-18T19:47:36.000Z",
+        "description": "✢ listless vampire ✧ people dni ✧ enquiries: hello@lucia.red ✧ pfp: @Ougiikun ✧ check highlights ✢",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 68,
+                "username": "Ougiikun"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lucia.red",
+                "end": 23,
+                "expanded_url": "https://lucia.red",
+                "start": 0,
+                "url": "https://t.co/sgb06jVLmP"
+              }
+            ]
+          }
+        },
+        "id": "1262469865262194688",
+        "is_identity_verified": false,
+        "location": "she/acc",
+        "most_recent_tweet_id": "2107966155147383021",
+        "name": "† lucia scarlet 🩸",
+        "pinned_tweet_id": "2086521337359540598",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1262469865262194688/1722191347",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907376132141223936/wV1af_93_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24869,
+          "following_count": 9711,
+          "like_count": 483760,
+          "listed_count": 124,
+          "media_count": 18922,
+          "tweet_count": 191513
+        },
+        "url": "https://t.co/sgb06jVLmP",
+        "username": "luciascarlet",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

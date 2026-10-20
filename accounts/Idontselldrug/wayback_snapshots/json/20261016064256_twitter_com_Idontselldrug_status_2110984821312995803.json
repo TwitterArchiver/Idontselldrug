@@ -1,0 +1,562 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110839414872035329"
+      ],
+      "media_source_tweet_id": [
+        "2110839578470867330"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "1486467051363258370",
+          "name": "IPOs"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Investors and patents",
+          "id": "857878402157629440",
+          "name": "Investors and patents"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      }
+    ],
+    "conversation_id": "2110984821312995803",
+    "created_at": "2026-10-16T06:42:56.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T07:42:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110984821312995803"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1123237749878939649",
+          "start": 3,
+          "username": "CaramelCoffee"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6zW8oKkY9C",
+          "end": 42,
+          "expanded_url": "https://x.com/CaramelCoffee/status/2110839578470867330/video/1",
+          "media_key": "13_2110839414872035329",
+          "start": 19,
+          "url": "https://t.co/6zW8oKkY9C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110984821312995803",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2110839414872035329"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 95
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110839578470867330",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CaramelCoffee: https://t.co/6zW8oKkY9C"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12906,
+        "height": 1080,
+        "media_key": "13_2110839414872035329",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110839414872035329/img/qqKQNKhiGYyzU22L.jpg",
+        "public_metrics": {
+          "view_count": 36589
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110839414872035329/vid/avc1/1920x1080/FCYLLAY0afhmBCPq.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110839414872035329/vid/avc1/480x270/dRxdWIQRc8FHjebK.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110839414872035329/pl/SJ-5_AI0YZ9mkWUI.m3u8?v=430"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110839414872035329/vid/avc1/640x360/GlY2glqvKy2JfXDl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110839414872035329/vid/avc1/1280x720/DBZPkcOSW8IjiFao.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110839414872035329"
+          ],
+          "media_source_tweet_id": [
+            "2110839578470867330"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1486467051363258370",
+              "name": "IPOs"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Investors and patents",
+              "id": "857878402157629440",
+              "name": "Investors and patents"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          }
+        ],
+        "conversation_id": "2110984821312995803",
+        "created_at": "2026-10-16T06:42:56.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:42:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110984821312995803"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1123237749878939649",
+              "start": 3,
+              "username": "CaramelCoffee"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6zW8oKkY9C",
+              "end": 42,
+              "expanded_url": "https://x.com/CaramelCoffee/status/2110839578470867330/video/1",
+              "media_key": "13_2110839414872035329",
+              "start": 19,
+              "url": "https://t.co/6zW8oKkY9C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110984821312995803",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110839414872035329"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 95
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110839578470867330",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CaramelCoffee: https://t.co/6zW8oKkY9C"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110839414872035329"
+          ]
+        },
+        "author_id": "1123237749878939649",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1486467051363258370",
+              "name": "IPOs"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Investors and patents",
+              "id": "857878402157629440",
+              "name": "Investors and patents"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          }
+        ],
+        "conversation_id": "2110839578470867330",
+        "created_at": "2026-10-15T21:05:47.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T22:05:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110839578470867330"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6zW8oKkY9C",
+              "end": 23,
+              "expanded_url": "https://x.com/CaramelCoffee/status/2110839578470867330/video/1",
+              "media_key": "13_2110839414872035329",
+              "start": 0,
+              "url": "https://t.co/6zW8oKkY9C"
+            },
+            {
+              "display_url": "x.com/tradfi/status/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/tradfi/status/2110837837579079748",
+              "start": 24,
+              "url": "https://t.co/PIxYAegOki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110839578470867330",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110839414872035329"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 491,
+          "impression_count": 82310,
+          "like_count": 2100,
+          "quote_count": 5,
+          "reply_count": 32,
+          "retweet_count": 95
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110837837579079748",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/6zW8oKkY9C https://t.co/PIxYAegOki"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2110984821312995803",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1698,
+          "following_count": 356,
+          "like_count": 4373,
+          "listed_count": 0,
+          "media_count": 724,
+          "tweet_count": 4694
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2085781827122311168/rdfkypMM_bigger.jpg",
+          "description": "Markets.xyz",
+          "url": "https://twitter.com/Markets_xyz",
+          "user_id": [
+            "1974025049175961600"
+          ]
+        },
+        "created_at": "2019-04-30T14:48:43.000Z",
+        "description": "Fun posting | Remilia forever | Milady 5547 | Making you more liquid than you can imagine on @kinetiq_xyz 🌊 @markets_xyz ↗️ @Enter_Elysium 🏦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 105,
+                "start": 93,
+                "username": "kinetiq_xyz"
+              },
+              {
+                "end": 120,
+                "start": 108,
+                "username": "markets_xyz"
+              },
+              {
+                "end": 138,
+                "start": 124,
+                "username": "Enter_Elysium"
+              }
+            ]
+          }
+        },
+        "id": "1123237749878939649",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110889840585953641",
+        "name": "Caramel",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1123237749878939649/1765468683",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107178845350641664/VaPZyY0A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11752,
+          "following_count": 4148,
+          "like_count": 242703,
+          "listed_count": 185,
+          "media_count": 8248,
+          "tweet_count": 38086
+        },
+        "url": "",
+        "username": "CaramelCoffee",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

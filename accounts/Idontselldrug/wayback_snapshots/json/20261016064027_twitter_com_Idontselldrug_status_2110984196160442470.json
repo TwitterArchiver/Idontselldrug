@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110816609635835904"
+      ],
+      "media_source_tweet_id": [
+        "2110816632721314164"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2110984196160442470",
+    "created_at": "2026-10-16T06:40:27.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T07:40:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110984196160442470"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2031946028858163200",
+          "start": 3,
+          "username": "Gouto572098"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/aV4bNZE1t4",
+          "end": 40,
+          "expanded_url": "https://x.com/Gouto572098/status/2110816632721314164/video/1",
+          "media_key": "13_2110816609635835904",
+          "start": 17,
+          "url": "https://t.co/aV4bNZE1t4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110984196160442470",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2110816609635835904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 64
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110816632721314164",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Gouto572098: https://t.co/aV4bNZE1t4"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15066,
+        "height": 528,
+        "media_key": "13_2110816609635835904",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110816609635835904/img/2g-zAy7XrdNOjMfK.jpg",
+        "public_metrics": {
+          "view_count": 18152
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110816609635835904/vid/avc1/294x270/OULlnFn92H4_7F0d.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110816609635835904/vid/avc1/392x360/AaafIWq-180vXqGE.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110816609635835904/vid/avc1/576x528/J8Iq8AVnFAzZ9EG7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110816609635835904/pl/QJN12_PH2_pc15dZ.m3u8?v=b40"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110816609635835904"
+          ],
+          "media_source_tweet_id": [
+            "2110816632721314164"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2110984196160442470",
+        "created_at": "2026-10-16T06:40:27.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:40:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110984196160442470"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2031946028858163200",
+              "start": 3,
+              "username": "Gouto572098"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aV4bNZE1t4",
+              "end": 40,
+              "expanded_url": "https://x.com/Gouto572098/status/2110816632721314164/video/1",
+              "media_key": "13_2110816609635835904",
+              "start": 17,
+              "url": "https://t.co/aV4bNZE1t4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110984196160442470",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110816609635835904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 64
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110816632721314164",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Gouto572098: https://t.co/aV4bNZE1t4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110816609635835904"
+          ]
+        },
+        "author_id": "2031946028858163200",
+        "conversation_id": "2110816632721314164",
+        "created_at": "2026-10-15T19:34:36.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T20:34:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110816632721314164"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aV4bNZE1t4",
+              "end": 23,
+              "expanded_url": "https://x.com/Gouto572098/status/2110816632721314164/video/1",
+              "media_key": "13_2110816609635835904",
+              "start": 0,
+              "url": "https://t.co/aV4bNZE1t4"
+            },
+            {
+              "display_url": "x.com/Kittycel66/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/Kittycel66/status/2109050095316373837",
+              "start": 24,
+              "url": "https://t.co/qmeYwS7vRF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110816632721314164",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110816609635835904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 260,
+          "impression_count": 28300,
+          "like_count": 1048,
+          "quote_count": 4,
+          "reply_count": 14,
+          "retweet_count": 64
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109050095316373837",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/aV4bNZE1t4 https://t.co/qmeYwS7vRF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2110984196160442470",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1698,
+          "following_count": 356,
+          "like_count": 4373,
+          "listed_count": 0,
+          "media_count": 724,
+          "tweet_count": 4693
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T04:11:21.000Z",
+        "description": "Great Replacement Pioneer",
+        "id": "2031946028858163200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110853002844393942",
+        "name": "Gouto",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101824150016794624/HU4eL8wx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 0,
+          "like_count": 5242,
+          "listed_count": 0,
+          "media_count": 365,
+          "tweet_count": 2159
+        },
+        "url": "",
+        "username": "Gouto572098",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

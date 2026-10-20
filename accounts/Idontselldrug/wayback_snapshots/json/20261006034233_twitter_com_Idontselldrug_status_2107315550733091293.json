@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2107305096501395782",
+    "created_at": "2026-10-06T03:42:33.000Z",
+    "display_text_range": [
+      45,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T04:42:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107315550733091293"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "408702956",
+          "start": 0,
+          "username": "niceball_wuwaa"
+        },
+        {
+          "end": 31,
+          "id": "762506182401462272",
+          "start": 16,
+          "username": "1462081127Gray"
+        },
+        {
+          "end": 44,
+          "id": "823739846229303296",
+          "start": 32,
+          "username": "wholock1011"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107315550733091293",
+    "in_reply_to_user_id": "408702956",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107305096501395782",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@niceball_wuwaa @1462081127Gray @wholock1011 无人生还"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [1462081127Gray].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "1462081127Gray",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1462081127Gray"
+    },
+    {
+      "detail": "User has been suspended: [wholock1011].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "wholock1011",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "wholock1011"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1044,
+        "media_key": "3_2107305092302995456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6m0QQXgAA32Hy.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2107305096501395782",
+        "created_at": "2026-10-06T03:42:33.000Z",
+        "display_text_range": [
+          45,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:42:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107315550733091293"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "408702956",
+              "start": 0,
+              "username": "niceball_wuwaa"
+            },
+            {
+              "end": 31,
+              "id": "762506182401462272",
+              "start": 16,
+              "username": "1462081127Gray"
+            },
+            {
+              "end": 44,
+              "id": "823739846229303296",
+              "start": 32,
+              "username": "wholock1011"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107315550733091293",
+        "in_reply_to_user_id": "408702956",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107305096501395782",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@niceball_wuwaa @1462081127Gray @wholock1011 无人生还"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107305092302995456"
+          ]
+        },
+        "author_id": "408702956",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107305096501395782",
+        "created_at": "2026-10-06T03:01:01.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T04:01:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107305096501395782"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 23,
+              "id": "762506182401462272",
+              "start": 8,
+              "username": "1462081127Gray"
+            },
+            {
+              "end": 38,
+              "id": "823739846229303296",
+              "start": 26,
+              "username": "wholock1011"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zppOTyAMZs",
+              "end": 64,
+              "expanded_url": "https://x.com/niceball_wuwaa/status/2107305096501395782/photo/1",
+              "media_key": "3_2107305092302995456",
+              "start": 41,
+              "url": "https://t.co/zppOTyAMZs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107305096501395782",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107305092302995456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 292,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "面基 With @1462081127Gray 和 @wholock1011 🥰 https://t.co/zppOTyAMZs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2107315550733091293",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1610,
+          "following_count": 355,
+          "like_count": 4293,
+          "listed_count": 0,
+          "media_count": 710,
+          "tweet_count": 4548
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-11-09T19:40:59.000Z",
+        "description": "间歇存在 持续虚无 雄性萌豚 术力口厨 车万小鬼 舞萌废人 主动离职 收入为零 微博难民 点赞狂魔 菜逼码农 本科废物",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "example.com",
+                "end": 23,
+                "expanded_url": "https://www.example.com/",
+                "start": 0,
+                "url": "https://t.co/DqYbDnpkVy"
+              }
+            ]
+          }
+        },
+        "id": "408702956",
+        "is_identity_verified": false,
+        "location": "Toronto, Ontario",
+        "most_recent_tweet_id": "2107305804668039229",
+        "name": "王萌豚",
+        "pinned_tweet_id": "2098426829094690956",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/408702956/1759649522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1888338555484684288/8oc2KYdY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7414,
+          "following_count": 1728,
+          "like_count": 377631,
+          "listed_count": 38,
+          "media_count": 5243,
+          "tweet_count": 66198
+        },
+        "url": "https://t.co/DqYbDnpkVy",
+        "username": "niceball_wuwaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

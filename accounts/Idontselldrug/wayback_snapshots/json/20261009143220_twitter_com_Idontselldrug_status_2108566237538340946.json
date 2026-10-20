@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2108566237538340946",
+    "created_at": "2026-10-09T14:32:20.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:32:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108566237538340946"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1719178823210582016",
+          "start": 3,
+          "username": "thinkingshivers"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108566237538340946",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 647
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108350218668569052",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @thinkingshivers: Instead of paying hundreds of thousands of dollars for a \"\"\"doctor\"\"\" to take an X-Ray, you can get one for free from…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1290,
+        "media_key": "3_2108347158013374465",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUJakdiXcAEc-3P.jpg",
+        "width": 1066
+      },
+      {
+        "height": 1128,
+        "media_key": "3_2108347359570595840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUJawMZWkAAFY9m.jpg",
+        "width": 1078
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2108566237538340946",
+        "created_at": "2026-10-09T14:32:20.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:32:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108566237538340946"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1719178823210582016",
+              "start": 3,
+              "username": "thinkingshivers"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108566237538340946",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 647
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108350218668569052",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @thinkingshivers: Instead of paying hundreds of thousands of dollars for a \"\"\"doctor\"\"\" to take an X-Ray, you can get one for free from…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108347158013374465",
+            "3_2108347359570595840"
+          ]
+        },
+        "author_id": "1719178823210582016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2108350218668569052",
+        "created_at": "2026-10-09T00:13:58.000Z",
+        "display_text_range": [
+          0,
+          205
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T01:13:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108350218668569052"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oLykcAQxUh",
+              "end": 229,
+              "expanded_url": "https://x.com/thinkingshivers/status/2108350218668569052/photo/1",
+              "media_key": "3_2108347158013374465",
+              "start": 206,
+              "url": "https://t.co/oLykcAQxUh"
+            },
+            {
+              "display_url": "pic.x.com/oLykcAQxUh",
+              "end": 229,
+              "expanded_url": "https://x.com/thinkingshivers/status/2108350218668569052/photo/1",
+              "media_key": "3_2108347359570595840",
+              "start": 206,
+              "url": "https://t.co/oLykcAQxUh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108350218668569052",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108347158013374465"
+          },
+          {
+            "media_key": "3_2108347359570595840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1532,
+          "impression_count": 1428607,
+          "like_count": 21878,
+          "quote_count": 215,
+          "reply_count": 213,
+          "retweet_count": 647
+        },
+        "reply_settings": "everyone",
+        "text": "Instead of paying hundreds of thousands of dollars for a \"\"\"doctor\"\"\" to take an X-Ray, you can get one for free from ChatGPT. My hand has been hurting like hell lately, but it turns out it's totally fine! https://t.co/oLykcAQxUh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2108566237538340946",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1656,
+          "following_count": 356,
+          "like_count": 4330,
+          "listed_count": 0,
+          "media_count": 714,
+          "tweet_count": 4623
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-31T02:27:10.000Z",
+        "description": "The pendulum of the mind oscillates between shitposting and effortposting, not between right and wrong.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "enclose.horse",
+                "end": 23,
+                "expanded_url": "http://enclose.horse",
+                "start": 0,
+                "url": "https://t.co/x7bBw4Y1tV"
+              }
+            ]
+          }
+        },
+        "id": "1719178823210582016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108423026156990764",
+        "name": "Shivers",
+        "pinned_tweet_id": "2037651264461213894",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1719178823210582016/1711167281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005855847453188096/dxjd0mlS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5968,
+          "following_count": 1283,
+          "like_count": 111073,
+          "listed_count": 34,
+          "media_count": 1890,
+          "tweet_count": 9760
+        },
+        "url": "https://t.co/x7bBw4Y1tV",
+        "username": "thinkingshivers",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

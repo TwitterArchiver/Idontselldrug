@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2107548991722594384",
+    "created_at": "2026-10-07T00:56:09.000Z",
+    "display_text_range": [
+      10,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T01:56:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107636060335522049"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1765253604229910528",
+          "start": 0,
+          "username": "1leassis"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107636060335522049",
+    "in_reply_to_user_id": "1765253604229910528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107625653772386717",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1leassis 是不是真的医院开的我不好说"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2107548991722594384",
+        "created_at": "2026-10-07T00:56:09.000Z",
+        "display_text_range": [
+          10,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T01:56:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107636060335522049"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1765253604229910528",
+              "start": 0,
+              "username": "1leassis"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107636060335522049",
+        "in_reply_to_user_id": "1765253604229910528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107625653772386717",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1leassis 是不是真的医院开的我不好说"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1765253604229910528",
+        "conversation_id": "2107548991722594384",
+        "created_at": "2026-10-07T00:14:48.000Z",
+        "display_text_range": [
+          15,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T01:14:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107625653772386717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1986452594206838785",
+              "start": 0,
+              "username": "Idontselldrug"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107625653772386717",
+        "in_reply_to_user_id": "1986452594206838785",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107548991722594384",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Idontselldrug 大概率医院开的为了防止用药过量专门添加的苦味剂方式误食和上瘾？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2107636060335522049",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1618,
+          "following_count": 355,
+          "like_count": 4300,
+          "listed_count": 0,
+          "media_count": 711,
+          "tweet_count": 4572
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-06T05:50:55.000Z",
+        "description": "伊莉丝神仆                     @inasya_kram            \n宗教主义极左",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 26,
+                "username": "inasya_kram"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "1leassis.com",
+                "end": 23,
+                "expanded_url": "http://www.1leassis.com",
+                "start": 0,
+                "url": "https://t.co/DcrJeWYvOl"
+              }
+            ]
+          }
+        },
+        "id": "1765253604229910528",
+        "is_identity_verified": false,
+        "location": "通往神国的单程列车",
+        "most_recent_tweet_id": "2107625653772386717",
+        "name": "神仆依拉斯dayoo~~~ 白色圣诞特别版",
+        "pinned_tweet_id": "1765725858189488599",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1765253604229910528/1717808311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1982936301143023616/_lKNNCeS_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 466,
+          "following_count": 894,
+          "like_count": 29590,
+          "listed_count": 2,
+          "media_count": 330,
+          "tweet_count": 11321
+        },
+        "url": "https://t.co/DcrJeWYvOl",
+        "username": "1leassis",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

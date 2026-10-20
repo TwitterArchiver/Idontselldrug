@@ -1,0 +1,402 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2106491533629251584"
+      ],
+      "media_source_tweet_id": [
+        "2106491570492973113"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2106787680990429671",
+    "created_at": "2026-10-04T16:45:00.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T17:45:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106787680990429671"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1390061068546883594",
+          "start": 3,
+          "username": "lledrok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ox9X7hkEYc",
+          "end": 94,
+          "expanded_url": "https://x.com/lledrok/status/2106491570492973113/video/1",
+          "media_key": "13_2106491533629251584",
+          "start": 71,
+          "url": "https://t.co/Ox9X7hkEYc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106787680990429671",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2106491533629251584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1483
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106491570492973113",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lledrok: yo what the fuck did they do to gaming what am i watching https://t.co/Ox9X7hkEYc"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 102888,
+        "height": 576,
+        "media_key": "13_2106491533629251584",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106491533629251584/img/kNFYNS5FG_915OkX.jpg",
+        "public_metrics": {
+          "view_count": 1666610
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106491533629251584/vid/avc1/480x270/uzNB54KR0AtZA210.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106491533629251584/vid/avc1/640x360/rdhYCXG93ScDXLAQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106491533629251584/vid/avc1/1024x576/t_UK_x87Dmr8VhpP.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106491533629251584/pl/xY38RMaRl0RhITbo.m3u8?v=cfc"
+          }
+        ],
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106491533629251584"
+          ],
+          "media_source_tweet_id": [
+            "2106491570492973113"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106787680990429671",
+        "created_at": "2026-10-04T16:45:00.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T17:45:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106787680990429671"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1390061068546883594",
+              "start": 3,
+              "username": "lledrok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ox9X7hkEYc",
+              "end": 94,
+              "expanded_url": "https://x.com/lledrok/status/2106491570492973113/video/1",
+              "media_key": "13_2106491533629251584",
+              "start": 71,
+              "url": "https://t.co/Ox9X7hkEYc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106787680990429671",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2106491533629251584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1483
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106491570492973113",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lledrok: yo what the fuck did they do to gaming what am i watching https://t.co/Ox9X7hkEYc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106491533629251584"
+          ]
+        },
+        "author_id": "1390061068546883594",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106491570492973113",
+        "created_at": "2026-10-03T21:08:21.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T22:08:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106491570492973113"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ox9X7hkEYc",
+              "end": 81,
+              "expanded_url": "https://x.com/lledrok/status/2106491570492973113/video/1",
+              "media_key": "13_2106491533629251584",
+              "start": 58,
+              "url": "https://t.co/Ox9X7hkEYc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106491570492973113",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2106491533629251584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5320,
+          "impression_count": 2910973,
+          "like_count": 31970,
+          "quote_count": 122,
+          "reply_count": 177,
+          "retweet_count": 1483
+        },
+        "reply_settings": "everyone",
+        "text": "yo what the fuck did they do to gaming what am i watching https://t.co/Ox9X7hkEYc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2106787680990429671",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1593,
+          "following_count": 352,
+          "like_count": 4269,
+          "listed_count": 0,
+          "media_count": 705,
+          "tweet_count": 4519
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1975906149183438848/AOdBEW98_bigger.jpg",
+          "description": "Props.Cash",
+          "url": "https://twitter.com/propsdotcash",
+          "user_id": [
+            "1243281820269109251"
+          ]
+        },
+        "created_at": "2021-05-05T21:49:46.000Z",
+        "description": "professional visible minority and just be tweeting. for business/promo inquiries dm or email koordell7@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/kordell",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/kordell",
+                "start": 0,
+                "url": "https://t.co/QOk0x3cpX9"
+              }
+            ]
+          }
+        },
+        "id": "1390061068546883594",
+        "is_identity_verified": false,
+        "location": "Toronto, Canada",
+        "most_recent_tweet_id": "2106784099411075364",
+        "name": "kordell",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1390061068546883594/1620252670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1923531249391427584/fmpcEVRe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 160297,
+          "following_count": 797,
+          "like_count": 733,
+          "listed_count": 252,
+          "media_count": 1519,
+          "tweet_count": 24833
+        },
+        "url": "https://t.co/QOk0x3cpX9",
+        "username": "lledrok",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

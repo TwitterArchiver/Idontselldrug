@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106294729197424640"
+      ],
+      "media_source_tweet_id": [
+        "2106294816334282795"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2106543321728614437",
+    "created_at": "2026-10-04T00:34:00.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T01:34:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106543321728614437"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1854988099291389952",
+          "start": 3,
+          "username": "1stameriboo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fiBJ3n22iC",
+          "end": 40,
+          "expanded_url": "https://x.com/1stameriboo/status/2106294816334282795/photo/1",
+          "media_key": "3_2106294729197424640",
+          "start": 17,
+          "url": "https://t.co/fiBJ3n22iC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106543321728614437",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2106294729197424640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 286
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106294816334282795",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1stameriboo: https://t.co/fiBJ3n22iC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2752,
+        "media_key": "3_2106294729197424640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTsP5YYXEAApOUv.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106294729197424640"
+          ],
+          "media_source_tweet_id": [
+            "2106294816334282795"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2106543321728614437",
+        "created_at": "2026-10-04T00:34:00.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T01:34:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106543321728614437"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1854988099291389952",
+              "start": 3,
+              "username": "1stameriboo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fiBJ3n22iC",
+              "end": 40,
+              "expanded_url": "https://x.com/1stameriboo/status/2106294816334282795/photo/1",
+              "media_key": "3_2106294729197424640",
+              "start": 17,
+              "url": "https://t.co/fiBJ3n22iC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106543321728614437",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106294729197424640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 286
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106294816334282795",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1stameriboo: https://t.co/fiBJ3n22iC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106294729197424640"
+          ]
+        },
+        "author_id": "1854988099291389952",
+        "conversation_id": "2106294816334282795",
+        "created_at": "2026-10-03T08:06:31.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T09:06:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106294816334282795"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fiBJ3n22iC",
+              "end": 23,
+              "expanded_url": "https://x.com/1stameriboo/status/2106294816334282795/photo/1",
+              "media_key": "3_2106294729197424640",
+              "start": 0,
+              "url": "https://t.co/fiBJ3n22iC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106294816334282795",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106294729197424640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 673,
+          "impression_count": 42126,
+          "like_count": 6848,
+          "quote_count": 10,
+          "reply_count": 36,
+          "retweet_count": 286
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/fiBJ3n22iC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2106543321728614437",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1590,
+          "following_count": 352,
+          "like_count": 4257,
+          "listed_count": 0,
+          "media_count": 704,
+          "tweet_count": 4508
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-08T20:43:41.000Z",
+        "description": "Insanely obsessed with the United States 🇺🇸\nChristian ✝️ (Roman Catholic 🇻🇦)\nOnly Trump 👱🔴\nN-hating Unionist/Federalist🏛️\nIndustrialist🏭\nyellow🍜",
+        "id": "1854988099291389952",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2106535434431951310",
+        "name": "Ameriboo 🇺🇸",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1854988099291389952/1790591900",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104495270339715072/QfaY4_CZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5639,
+          "following_count": 746,
+          "like_count": 1987,
+          "listed_count": 20,
+          "media_count": 697,
+          "tweet_count": 4475
+        },
+        "url": "",
+        "username": "1stameriboo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107193008949219328"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029382357",
+          "name": "YouTube"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029382357",
+          "name": "YouTube"
+        }
+      }
+    ],
+    "conversation_id": "2107195250372702313",
+    "created_at": "2026-10-05T19:44:32.000Z",
+    "display_text_range": [
+      0,
+      170
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T20:44:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107195250372702313"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fIENRVO48x",
+          "end": 194,
+          "expanded_url": "https://x.com/Idontselldrug/status/2107195250372702313/photo/1",
+          "media_key": "3_2107193008949219328",
+          "start": 171,
+          "url": "https://t.co/fIENRVO48x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107195250372702313",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107193008949219328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "urls": [
+          {
+            "display_url": "github.com/MetrolistGroup…",
+            "end": 195,
+            "expanded_url": "https://github.com/MetrolistGroup/Metrolist",
+            "start": 172,
+            "url": "https://t.co/WydnlrpDgD"
+          },
+          {
+            "display_url": "github.com/Doctordefector…",
+            "end": 219,
+            "expanded_url": "https://github.com/Doctordefector/Lyrenne/tree/main",
+            "start": 196,
+            "url": "https://t.co/WWKrwL3WZk"
+          }
+        ]
+      },
+      "text": "大家都知道我是纯血海盗党，所以电脑里有一些破解的软件是非常自豪的事情。我没有给音乐软件付过钱，我推荐安卓使用 Metrolist，Windows 可以部署这个Claude魔改metrolist的 Lyrenne来破解 YouTube Music，但其实浏览器用个 Ad blocker 看 YouTube Music 也可以不开会员没广告。\n\nhttps://t.co/WydnlrpDgD\nhttps://t.co/WWKrwL3WZk"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "大家都知道我是纯血海盗党，所以电脑里有一些破解的软件是非常自豪的事情。我没有给音乐软件付过钱，我推荐安卓使用 Metrolist，Windows 可以部署这个Claude魔改metrolist的 Lyrenne来破解 YouTube Music，但其实浏览器用个 Ad blocker 看 YouTube Music 也可以不开会员没广告。 https://t.co/fIENRVO48x"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 790,
+        "media_key": "3_2107193008949219328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT5A4JOa0AAP_66.jpg",
+        "width": 1166
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107193008949219328"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2107195250372702313",
+        "created_at": "2026-10-05T19:44:32.000Z",
+        "display_text_range": [
+          0,
+          170
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T20:44:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107195250372702313"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fIENRVO48x",
+              "end": 194,
+              "expanded_url": "https://x.com/Idontselldrug/status/2107195250372702313/photo/1",
+              "media_key": "3_2107193008949219328",
+              "start": 171,
+              "url": "https://t.co/fIENRVO48x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107195250372702313",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107193008949219328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/MetrolistGroup…",
+                "end": 195,
+                "expanded_url": "https://github.com/MetrolistGroup/Metrolist",
+                "start": 172,
+                "url": "https://t.co/WydnlrpDgD"
+              },
+              {
+                "display_url": "github.com/Doctordefector…",
+                "end": 219,
+                "expanded_url": "https://github.com/Doctordefector/Lyrenne/tree/main",
+                "start": 196,
+                "url": "https://t.co/WWKrwL3WZk"
+              }
+            ]
+          },
+          "text": "大家都知道我是纯血海盗党，所以电脑里有一些破解的软件是非常自豪的事情。我没有给音乐软件付过钱，我推荐安卓使用 Metrolist，Windows 可以部署这个Claude魔改metrolist的 Lyrenne来破解 YouTube Music，但其实浏览器用个 Ad blocker 看 YouTube Music 也可以不开会员没广告。\n\nhttps://t.co/WydnlrpDgD\nhttps://t.co/WWKrwL3WZk"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家都知道我是纯血海盗党，所以电脑里有一些破解的软件是非常自豪的事情。我没有给音乐软件付过钱，我推荐安卓使用 Metrolist，Windows 可以部署这个Claude魔改metrolist的 Lyrenne来破解 YouTube Music，但其实浏览器用个 Ad blocker 看 YouTube Music 也可以不开会员没广告。 https://t.co/fIENRVO48x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2107195250372702313",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1609,
+          "following_count": 353,
+          "like_count": 4288,
+          "listed_count": 0,
+          "media_count": 709,
+          "tweet_count": 4535
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

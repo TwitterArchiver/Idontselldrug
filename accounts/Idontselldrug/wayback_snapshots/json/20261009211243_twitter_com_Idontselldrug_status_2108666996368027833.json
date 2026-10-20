@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108363675572518912"
+      ],
+      "media_source_tweet_id": [
+        "2108363679473270827"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2108666996368027833",
+    "created_at": "2026-10-09T21:12:43.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T22:12:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108666996368027833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1510663382206189568",
+          "start": 3,
+          "username": "chibibeerchan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/K5UjIbJqQI",
+          "end": 94,
+          "expanded_url": "https://x.com/chibibeerchan/status/2108363679473270827/photo/1",
+          "media_key": "3_2108363675572518912",
+          "start": 71,
+          "url": "https://t.co/K5UjIbJqQI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108666996368027833",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2108363675572518912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1801
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108363679473270827",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chibibeerchan: my 10yr old brother found out abt hypergamy 😭😭😭😭😭😭😭 https://t.co/K5UjIbJqQI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1792,
+        "media_key": "3_2108363675572518912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUJpl6PWQAA8t7z.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108363675572518912"
+          ],
+          "media_source_tweet_id": [
+            "2108363679473270827"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2108666996368027833",
+        "created_at": "2026-10-09T21:12:43.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T22:12:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108666996368027833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1510663382206189568",
+              "start": 3,
+              "username": "chibibeerchan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/K5UjIbJqQI",
+              "end": 94,
+              "expanded_url": "https://x.com/chibibeerchan/status/2108363679473270827/photo/1",
+              "media_key": "3_2108363675572518912",
+              "start": 71,
+              "url": "https://t.co/K5UjIbJqQI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108666996368027833",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108363675572518912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1801
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108363679473270827",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chibibeerchan: my 10yr old brother found out abt hypergamy 😭😭😭😭😭😭😭 https://t.co/K5UjIbJqQI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108363675572518912"
+          ]
+        },
+        "author_id": "1510663382206189568",
+        "conversation_id": "2108363679473270827",
+        "created_at": "2026-10-09T01:07:27.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T02:07:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108363679473270827"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/K5UjIbJqQI",
+              "end": 75,
+              "expanded_url": "https://x.com/chibibeerchan/status/2108363679473270827/photo/1",
+              "media_key": "3_2108363675572518912",
+              "start": 52,
+              "url": "https://t.co/K5UjIbJqQI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108363679473270827",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108363675572518912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1798,
+          "impression_count": 484604,
+          "like_count": 36174,
+          "quote_count": 113,
+          "reply_count": 184,
+          "retweet_count": 1801
+        },
+        "reply_settings": "everyone",
+        "text": "my 10yr old brother found out abt hypergamy 😭😭😭😭😭😭😭 https://t.co/K5UjIbJqQI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2108666996368027833",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1658,
+          "following_count": 356,
+          "like_count": 4332,
+          "listed_count": 0,
+          "media_count": 715,
+          "tweet_count": 4629
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-03T17:00:05.000Z",
+        "description": "",
+        "id": "1510663382206189568",
+        "is_identity_verified": false,
+        "location": "drunken hag",
+        "most_recent_tweet_id": "2108655627077918917",
+        "name": "maza",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510663382206189568/1765980197",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060744176069685248/WCDQlAMx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 497,
+          "following_count": 711,
+          "like_count": 102554,
+          "listed_count": 0,
+          "media_count": 402,
+          "tweet_count": 15294
+        },
+        "url": "",
+        "username": "chibibeerchan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
