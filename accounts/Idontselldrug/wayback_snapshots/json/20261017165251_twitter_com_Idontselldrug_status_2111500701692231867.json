@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2111277265736896967",
+    "created_at": "2026-10-17T16:52:51.000Z",
+    "display_text_range": [
+      29,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:52:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111500701692231867"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2090243955719839744",
+          "start": 0,
+          "username": "roidsand2dfoids"
+        },
+        {
+          "end": 28,
+          "id": "1954048990191947776",
+          "start": 17,
+          "username": "despuoiler"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111500701692231867",
+    "in_reply_to_user_id": "2090243955719839744",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111312741747028438",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@roidsand2dfoids @despuoiler 😭😭😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2111277265736896967",
+        "created_at": "2026-10-17T16:52:51.000Z",
+        "display_text_range": [
+          29,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:52:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111500701692231867"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2090243955719839744",
+              "start": 0,
+              "username": "roidsand2dfoids"
+            },
+            {
+              "end": 28,
+              "id": "1954048990191947776",
+              "start": 17,
+              "username": "despuoiler"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111500701692231867",
+        "in_reply_to_user_id": "2090243955719839744",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111312741747028438",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@roidsand2dfoids @despuoiler 😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090243955719839744",
+        "conversation_id": "2111277265736896967",
+        "created_at": "2026-10-17T04:25:58.000Z",
+        "display_text_range": [
+          12,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T05:25:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111312741747028438"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1954048990191947776",
+              "start": 0,
+              "username": "despuoiler"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/despuoiler/sta…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/despuoiler/status/2110952380057718905",
+              "start": 56,
+              "url": "https://t.co/4mSoDbUKoQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111312741747028438",
+        "in_reply_to_user_id": "1954048990191947776",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 6014,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110952380057718905",
+            "type": "quoted"
+          },
+          {
+            "id": "2111308810224857193",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@despuoiler Bro at least do drugs that will benefit you https://t.co/4mSoDbUKoQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2111500701692231867",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1694,
+          "following_count": 356,
+          "like_count": 4383,
+          "listed_count": 0,
+          "media_count": 729,
+          "tweet_count": 4711
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T01:06:39.000Z",
+        "description": "@gymcelled",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 0,
+                "username": "gymcelled"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "vndb.org/u345019",
+                "end": 23,
+                "expanded_url": "https://vndb.org/u345019",
+                "start": 0,
+                "url": "https://t.co/k4G9bOI9oP"
+              }
+            ]
+          }
+        },
+        "id": "2090243955719839744",
+        "is_identity_verified": false,
+        "location": "FL",
+        "most_recent_tweet_id": "2111489300759994722",
+        "name": "noah",
+        "pinned_tweet_id": "2091689866639634618",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090243955719839744/1791681149",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105667199016882176/xoNnkCc6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 594,
+          "following_count": 250,
+          "like_count": 6827,
+          "listed_count": 0,
+          "media_count": 327,
+          "tweet_count": 2493
+        },
+        "url": "https://t.co/k4G9bOI9oP",
+        "username": "roidsand2dfoids",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T05:16:05.000Z",
+        "description": "inducing a-death",
+        "id": "1954048990191947776",
+        "is_identity_verified": false,
+        "location": "Alsace-Lorraine",
+        "most_recent_tweet_id": "2111420566397960650",
+        "name": "uaia",
+        "pinned_tweet_id": "2071566116376424640",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954048990191947776/1781007866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073739396332023809/FZzt6Uqy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 374,
+          "like_count": 17239,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 1027
+        },
+        "url": "",
+        "username": "despuoiler",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

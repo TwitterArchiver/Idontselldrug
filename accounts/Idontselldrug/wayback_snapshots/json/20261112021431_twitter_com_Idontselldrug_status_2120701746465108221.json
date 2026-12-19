@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2120612708253147314",
+    "created_at": "2026-11-12T02:14:31.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T03:14:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120701746465108221"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2120131599807459328",
+          "start": 0,
+          "username": "ATJILWGOYI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120701746465108221",
+    "in_reply_to_user_id": "2120131599807459328",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120612708253147314",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ATJILWGOYI 啥啊这 k吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2120612675013201920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3t_hBaUAAB67u.jpg",
+        "width": 3000
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2120612690959982592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3uAcba4AAVNaU.jpg",
+        "width": 3000
+      },
+      {
+        "height": 1000,
+        "media_key": "3_2120612702137827328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3uBGEbQAATQkj.jpg",
+        "width": 750
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2120612708253147314",
+        "created_at": "2026-11-12T02:14:31.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T03:14:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120701746465108221"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2120131599807459328",
+              "start": 0,
+              "username": "ATJILWGOYI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120701746465108221",
+        "in_reply_to_user_id": "2120131599807459328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120612708253147314",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ATJILWGOYI 啥啊这 k吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120612675013201920",
+            "3_2120612690959982592",
+            "3_2120612702137827328"
+          ]
+        },
+        "author_id": "2120131599807459328",
+        "conversation_id": "2120612708253147314",
+        "created_at": "2026-11-11T20:20:43.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T21:20:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120612708253147314"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BTvWgqtSWP",
+              "end": 73,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120612708253147314/photo/1",
+              "media_key": "3_2120612675013201920",
+              "start": 50,
+              "url": "https://t.co/BTvWgqtSWP"
+            },
+            {
+              "display_url": "pic.x.com/BTvWgqtSWP",
+              "end": 73,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120612708253147314/photo/1",
+              "media_key": "3_2120612690959982592",
+              "start": 50,
+              "url": "https://t.co/BTvWgqtSWP"
+            },
+            {
+              "display_url": "pic.x.com/BTvWgqtSWP",
+              "end": 73,
+              "expanded_url": "https://x.com/ATJILWGOYI/status/2120612708253147314/photo/1",
+              "media_key": "3_2120612702137827328",
+              "start": 50,
+              "url": "https://t.co/BTvWgqtSWP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120612708253147314",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120612675013201920"
+          },
+          {
+            "media_key": "3_2120612690959982592"
+          },
+          {
+            "media_key": "3_2120612702137827328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 182,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "跟一群人在外面鬼混 那個化學式超難畫 我蹲在那邊畫至少有15分鐘了吧 畫超醜的\n（附上精美背影照） https://t.co/BTvWgqtSWP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2120701746465108221",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1739,
+          "following_count": 360,
+          "like_count": 4808,
+          "listed_count": 1,
+          "media_count": 781,
+          "tweet_count": 5027
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-10T12:36:17.000Z",
+        "description": "可以叫我歐姆 同成份會回fo\n精神病／煙酒／OD／紫餐／金屬／音遊／貓貓\n🈶️接爸爸活付費約\n提問箱：https://t.co/jLwv3cDgHN",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/omo09031",
+                "end": 74,
+                "expanded_url": "https://ngl.link/omo09031",
+                "start": 51,
+                "url": "https://t.co/jLwv3cDgHN"
+              }
+            ]
+          }
+        },
+        "id": "2120131599807459328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120612708253147314",
+        "name": "？（4.0）尋回互關中",
+        "pinned_tweet_id": "2120261075316904358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120131599807459328/1794345725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120212161763119104/DyVWMq6t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 227,
+          "like_count": 116,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 13
+        },
+        "url": "",
+        "username": "ATJILWGOYI",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

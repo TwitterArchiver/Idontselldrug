@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124122828543062016"
+      ],
+      "media_source_tweet_id": [
+        "2124122892590080077"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2124225960765767760",
+    "created_at": "2026-11-21T19:38:29.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T20:38:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124225960765767760"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1735512899194634240",
+          "start": 3,
+          "username": "Kaaliyug"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wIesS58Xwj",
+          "end": 45,
+          "expanded_url": "https://x.com/Kaaliyug/status/2124122892590080077/video/1",
+          "media_key": "13_2124122828543062016",
+          "start": 22,
+          "url": "https://t.co/wIesS58Xwj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124225960765767760",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2124122828543062016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 128
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124122892590080077",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kaaliyug: r/maths https://t.co/wIesS58Xwj"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4533,
+        "height": 720,
+        "media_key": "13_2124122828543062016",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124122828543062016/img/7nDsrrZ_mg5KvtxL.jpg",
+        "public_metrics": {
+          "view_count": 18569
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124122828543062016/vid/avc1/360x270/-BzuPCVoUm143OGx.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124122828543062016/vid/avc1/480x360/hNZtxb98Ww85zDar.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124122828543062016/vid/avc1/960x720/aRuiO95_O1nJC2SU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124122828543062016/pl/EUbcaR6dMN13X7QY.m3u8"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124122828543062016"
+          ],
+          "media_source_tweet_id": [
+            "2124122892590080077"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2124225960765767760",
+        "created_at": "2026-11-21T19:38:29.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T20:38:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124225960765767760"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1735512899194634240",
+              "start": 3,
+              "username": "Kaaliyug"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wIesS58Xwj",
+              "end": 45,
+              "expanded_url": "https://x.com/Kaaliyug/status/2124122892590080077/video/1",
+              "media_key": "13_2124122828543062016",
+              "start": 22,
+              "url": "https://t.co/wIesS58Xwj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124225960765767760",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2124122828543062016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 128
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124122892590080077",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kaaliyug: r/maths https://t.co/wIesS58Xwj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124122828543062016"
+          ]
+        },
+        "author_id": "1735512899194634240",
+        "conversation_id": "2124122892590080077",
+        "created_at": "2026-11-21T12:48:56.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:48:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124122892590080077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wIesS58Xwj",
+              "end": 31,
+              "expanded_url": "https://x.com/Kaaliyug/status/2124122892590080077/video/1",
+              "media_key": "13_2124122828543062016",
+              "start": 8,
+              "url": "https://t.co/wIesS58Xwj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124122892590080077",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2124122828543062016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 313,
+          "impression_count": 32185,
+          "like_count": 1926,
+          "quote_count": 2,
+          "reply_count": 15,
+          "retweet_count": 128
+        },
+        "reply_settings": "everyone",
+        "text": "r/maths https://t.co/wIesS58Xwj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2124225960765767760",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 360,
+          "like_count": 4890,
+          "listed_count": 1,
+          "media_count": 792,
+          "tweet_count": 5158
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-15T04:13:12.000Z",
+        "description": "FOLLOW ME FOLLOW ME FOLLOW ME FOLLOW ME FOLLOW ME FOLLOW ME FOLLOW ME FOLLOW ME FOLLOW ME FOLLOW ME FOLLOW ME FOLLOW ME",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/kaaliyug",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/kaaliyug",
+                "start": 0,
+                "url": "https://t.co/6ddu9DeCv3"
+              }
+            ]
+          }
+        },
+        "id": "1735512899194634240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124141413961216456",
+        "name": "‏ً",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1735512899194634240/1787239668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121706937700233216/PGbCechu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7678,
+          "following_count": 563,
+          "like_count": 91406,
+          "listed_count": 17,
+          "media_count": 4233,
+          "tweet_count": 8852
+        },
+        "url": "https://t.co/6ddu9DeCv3",
+        "username": "Kaaliyug",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

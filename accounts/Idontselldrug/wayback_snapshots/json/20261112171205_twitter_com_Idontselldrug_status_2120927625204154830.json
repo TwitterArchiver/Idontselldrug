@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2120918226636812553",
+    "created_at": "2026-11-12T17:12:05.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T18:12:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120927625204154830"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2112717421609951232",
+          "start": 0,
+          "username": "janedoe10124"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120927625204154830",
+    "in_reply_to_user_id": "2112717421609951232",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120918226636812553",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@janedoe10124 写的什么玩意这是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2120918226636812553",
+        "created_at": "2026-11-12T17:12:05.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T18:12:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120927625204154830"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2112717421609951232",
+              "start": 0,
+              "username": "janedoe10124"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120927625204154830",
+        "in_reply_to_user_id": "2112717421609951232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120918226636812553",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@janedoe10124 写的什么玩意这是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112717421609951232",
+        "conversation_id": "2120918226636812553",
+        "created_at": "2026-11-12T16:34:44.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T17:34:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120918226636812553"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nytchinese/sta…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/nytchinese/status/2120818896412499986",
+              "start": 16,
+              "url": "https://t.co/QR3mw2eMwi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120918226636812553",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120818896412499986",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "原來是jeet寫的 難怪這麼急 https://t.co/QR3mw2eMwi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2120927625204154830",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1741,
+          "following_count": 360,
+          "like_count": 4812,
+          "listed_count": 1,
+          "media_count": 782,
+          "tweet_count": 5035
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T01:31:09.000Z",
+        "description": "Perché la nostra vita è dominata dalla scontentezza, dall'angoscia, dalla paura della guerra, dalla guerra? \n(Pier Paolo Pasolini, La Rabbia, 1963)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/mmP5Va7sfv",
+                "end": 23,
+                "expanded_url": "https://discord.gg/mmP5Va7sfv",
+                "start": 0,
+                "url": "https://t.co/KEeX8LV5Rp"
+              }
+            ]
+          }
+        },
+        "id": "2112717421609951232",
+        "is_identity_verified": false,
+        "location": "Plateau of Leng, Dreamlands",
+        "most_recent_tweet_id": "2120927511924404415",
+        "name": "Aya",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112717421609951232/1792546429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112718543200403457/yiisPtzT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 138,
+          "like_count": 198,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 96
+        },
+        "url": "https://t.co/KEeX8LV5Rp",
+        "username": "janedoe10124",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

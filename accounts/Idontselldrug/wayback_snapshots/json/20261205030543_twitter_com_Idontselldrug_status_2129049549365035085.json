@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2128948671089692729",
+    "created_at": "2026-12-05T03:05:43.000Z",
+    "display_text_range": [
+      28,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T04:05:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129049549365035085"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1167640618539147265",
+          "start": 0,
+          "username": "ChibaSaki2"
+        },
+        {
+          "end": 27,
+          "id": "2119882949008949248",
+          "start": 12,
+          "username": "Pseudo_Tech_Co"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129049549365035085",
+    "in_reply_to_user_id": "1167640618539147265",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129028039698768284",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChibaSaki2 @Pseudo_Tech_Co 你的意思是 药片上写着2 检测机构说是纯的阿普 但是卖家告诉你这是4mg的吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2128948671089692729",
+        "created_at": "2026-12-05T03:05:43.000Z",
+        "display_text_range": [
+          28,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T04:05:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129049549365035085"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1167640618539147265",
+              "start": 0,
+              "username": "ChibaSaki2"
+            },
+            {
+              "end": 27,
+              "id": "2119882949008949248",
+              "start": 12,
+              "username": "Pseudo_Tech_Co"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129049549365035085",
+        "in_reply_to_user_id": "1167640618539147265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129028039698768284",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChibaSaki2 @Pseudo_Tech_Co 你的意思是 药片上写着2 检测机构说是纯的阿普 但是卖家告诉你这是4mg的吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1167640618539147265",
+        "conversation_id": "2128948671089692729",
+        "created_at": "2026-12-05T01:40:14.000Z",
+        "display_text_range": [
+          31,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T02:40:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129028039698768284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1986452594206838785",
+              "start": 0,
+              "username": "Idontselldrug"
+            },
+            {
+              "end": 30,
+              "id": "2119882949008949248",
+              "start": 15,
+              "username": "Pseudo_Tech_Co"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129028039698768284",
+        "in_reply_to_user_id": "1986452594206838785",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129023659541180815",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Idontselldrug @Pseudo_Tech_Co 我记得我和你说我黑市买的阿普唑仑不\n\n没错 是纯的 至少检测机构这么说的\n\n没错 药片虽然有点松软但我确实不认为是假的\n\n直到卖家反复确认了这玩意儿一片是4mg而不是原标签的2mg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2129049549365035085",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1803,
+          "following_count": 359,
+          "like_count": 5022,
+          "listed_count": 2,
+          "media_count": 802,
+          "tweet_count": 5231
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-31T03:30:01.000Z",
+        "description": "可能是没人要的\n\nPer aspera ad astra \n\nBut at what cosy",
+        "id": "1167640618539147265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129028039698768284",
+        "name": "Sbsaki是流浪狗吗",
+        "pinned_tweet_id": "2106209161868435812",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1167640618539147265/1586625163",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761786056087666688/fOBPiQdg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1368,
+          "following_count": 215,
+          "like_count": 7086,
+          "listed_count": 7,
+          "media_count": 363,
+          "tweet_count": 1333
+        },
+        "url": "",
+        "username": "ChibaSaki2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-09T20:03:44.000Z",
+        "description": "CTO of Pseudo Technology Corporation\n\n「工作的时候称职务！」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pseudotechnology.ca",
+                "end": 23,
+                "expanded_url": "https://pseudotechnology.ca",
+                "start": 0,
+                "url": "https://t.co/eQPVCfeJ0j"
+              }
+            ]
+          }
+        },
+        "id": "2119882949008949248",
+        "is_identity_verified": false,
+        "location": "Toronto, Ontario",
+        "most_recent_tweet_id": "2128995936529486020",
+        "name": "植物豚",
+        "pinned_tweet_id": "2123655242529284383",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119882949008949248/1794261450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119904920295849985/ArFWIRrR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52,
+          "following_count": 199,
+          "like_count": 3205,
+          "listed_count": 0,
+          "media_count": 58,
+          "tweet_count": 527
+        },
+        "url": "https://t.co/eQPVCfeJ0j",
+        "username": "Pseudo_Tech_Co",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

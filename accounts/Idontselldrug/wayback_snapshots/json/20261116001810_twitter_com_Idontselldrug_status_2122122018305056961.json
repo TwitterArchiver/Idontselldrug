@@ -1,0 +1,414 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Traffic",
+          "id": "1037076073719025664",
+          "name": "Traffic"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Calgary",
+          "id": "861947656729272321",
+          "name": "Calgary"
+        }
+      },
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Ontario",
+          "id": "861963262656565248",
+          "name": "Ontario"
+        }
+      }
+    ],
+    "conversation_id": "2122122018305056961",
+    "created_at": "2026-11-16T00:18:10.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T01:18:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122122018305056961"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yegwave/status…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/yegwave/status/2122118806428409956",
+          "start": 28,
+          "url": "https://t.co/9v9yoQ5TAc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122122018305056961",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122118806428409956",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Hi is this still available? https://t.co/9v9yoQ5TAc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 360,
+        "media_key": "3_2122118800543793153",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNHzj2XQAEIerE.jpg",
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Traffic",
+              "id": "1037076073719025664",
+              "name": "Traffic"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Calgary",
+              "id": "861947656729272321",
+              "name": "Calgary"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Ontario",
+              "id": "861963262656565248",
+              "name": "Ontario"
+            }
+          }
+        ],
+        "conversation_id": "2122122018305056961",
+        "created_at": "2026-11-16T00:18:10.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T01:18:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122122018305056961"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yegwave/status…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/yegwave/status/2122118806428409956",
+              "start": 28,
+              "url": "https://t.co/9v9yoQ5TAc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122122018305056961",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122118806428409956",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Hi is this still available? https://t.co/9v9yoQ5TAc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122118800543793153"
+          ]
+        },
+        "author_id": "1295862146052403200",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Traffic",
+              "id": "1037076073719025664",
+              "name": "Traffic"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Calgary",
+              "id": "861947656729272321",
+              "name": "Calgary"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Ontario",
+              "id": "861963262656565248",
+              "name": "Ontario"
+            }
+          }
+        ],
+        "conversation_id": "2122118806428409956",
+        "created_at": "2026-11-16T00:05:25.000Z",
+        "display_text_range": [
+          0,
+          231
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T01:05:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122118806428409956"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3cwFUs0MDz",
+              "end": 255,
+              "expanded_url": "https://x.com/yegwave/status/2122118806428409956/photo/1",
+              "media_key": "3_2122118800543793153",
+              "start": 232,
+              "url": "https://t.co/3cwFUs0MDz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122118806428409956",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2122118800543793153"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2344,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "Calgary resident Varinder Hundal, 32,, has been charged after Ontario Provincial Police seized over one hundred kilograms of suspected cocaine worth an estimated $11.5 million during a traffic stop along Highway 11/17 near Shuniah. https://t.co/3cwFUs0MDz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2122122018305056961",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1744,
+          "following_count": 358,
+          "like_count": 4847,
+          "listed_count": 1,
+          "media_count": 786,
+          "tweet_count": 5079
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-18T23:16:37.000Z",
+        "description": "#1 Alberta Culture & Entertainment Page 🇨🇦",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/yegwave",
+                "end": 23,
+                "expanded_url": "http://instagram.com/yegwave",
+                "start": 0,
+                "url": "https://t.co/4ZiIL3U6yE"
+              }
+            ]
+          }
+        },
+        "id": "1295862146052403200",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2122118806428409956",
+        "name": "YEGWAVE",
+        "pinned_tweet_id": "1962321520308396110",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1295862146052403200/1637654489",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1864446948784152576/IRjMTOyV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131562,
+          "following_count": 69,
+          "like_count": 6526,
+          "listed_count": 137,
+          "media_count": 6081,
+          "tweet_count": 7001
+        },
+        "url": "https://t.co/4ZiIL3U6yE",
+        "username": "yegwave",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

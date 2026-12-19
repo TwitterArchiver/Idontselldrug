@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2130337172901519517",
+    "created_at": "2026-12-08T16:22:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T17:22:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130337172901519517"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1770653174753337344",
+          "start": 3,
+          "username": "stylishdawg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130337172901519517",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 85
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130090242149691637",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @stylishdawg: people who use more AI than me:\nlarp, performative, your job is fake\n\npeople who use less AI than me:\nngmi, have fun in th…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2130337172901519517",
+        "created_at": "2026-12-08T16:22:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T17:22:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130337172901519517"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1770653174753337344",
+              "start": 3,
+              "username": "stylishdawg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130337172901519517",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 85
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130090242149691637",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @stylishdawg: people who use more AI than me:\nlarp, performative, your job is fake\n\npeople who use less AI than me:\nngmi, have fun in th…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1770653174753337344",
+        "conversation_id": "2130090242149691637",
+        "created_at": "2026-12-08T00:01:03.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T01:01:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130090242149691637"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130090242149691637",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 70,
+          "impression_count": 24826,
+          "like_count": 1490,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 85
+        },
+        "reply_settings": "everyone",
+        "text": "people who use more AI than me:\nlarp, performative, your job is fake\n\npeople who use less AI than me:\nngmi, have fun in the permanent underclass"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2130337172901519517",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1810,
+          "following_count": 361,
+          "like_count": 5050,
+          "listed_count": 2,
+          "media_count": 803,
+          "tweet_count": 5266
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-21T03:26:37.000Z",
+        "description": "spiritually unemployed | he/him",
+        "id": "1770653174753337344",
+        "is_identity_verified": false,
+        "location": "nyc",
+        "most_recent_tweet_id": "2130090496400019677",
+        "name": "ein",
+        "pinned_tweet_id": "1950962627896561835",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1770653174753337344/1786582893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130084206973730816/ii8NpQOy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3329,
+          "following_count": 1747,
+          "like_count": 270163,
+          "listed_count": 15,
+          "media_count": 2427,
+          "tweet_count": 10107
+        },
+        "url": "",
+        "username": "stylishdawg",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

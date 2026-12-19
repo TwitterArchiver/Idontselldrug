@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2124194535941218385",
+    "created_at": "2026-11-21T17:50:42.000Z",
+    "display_text_range": [
+      16,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:50:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124198835052572838"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2119882949008949248",
+          "start": 0,
+          "username": "Pseudo_Tech_Co"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124198835052572838",
+    "in_reply_to_user_id": "2119882949008949248",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124194535941218385",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Pseudo_Tech_Co 不代表不等于"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1412,
+        "media_key": "3_2124192869707546624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqmKRlWAAADiQr.jpg",
+        "width": 2024
+      },
+      {
+        "height": 1412,
+        "media_key": "3_2124193018240524288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqmS66XYAAiLjL.jpg",
+        "width": 2024
+      },
+      {
+        "height": 1412,
+        "media_key": "3_2124193869646401536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqnEepWEAAQ4Cc.jpg",
+        "width": 2024
+      },
+      {
+        "height": 1412,
+        "media_key": "3_2124194086261313536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqnRFmXUAA9NYO.jpg",
+        "width": 2024
+      },
+      {
+        "height": 1412,
+        "media_key": "3_2124194527971880960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqnqzGXsAAu6si.jpg",
+        "width": 2024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2124194535941218385",
+        "created_at": "2026-11-21T17:50:42.000Z",
+        "display_text_range": [
+          16,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:50:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124198835052572838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2119882949008949248",
+              "start": 0,
+              "username": "Pseudo_Tech_Co"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124198835052572838",
+        "in_reply_to_user_id": "2119882949008949248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124194535941218385",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Pseudo_Tech_Co 不代表不等于"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124192869707546624",
+            "3_2124193018240524288",
+            "3_2124193869646401536",
+            "3_2124194086261313536",
+            "3_2124194527971880960"
+          ]
+        },
+        "author_id": "2119882949008949248",
+        "conversation_id": "2124194535941218385",
+        "created_at": "2026-11-21T17:33:37.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:33:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124194535941218385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gMPhc2RoG4",
+              "end": 48,
+              "expanded_url": "https://x.com/Pseudo_Tech_Co/status/2124194535941218385/photo/1",
+              "media_key": "3_2124192869707546624",
+              "start": 25,
+              "url": "https://t.co/gMPhc2RoG4"
+            },
+            {
+              "display_url": "pic.x.com/gMPhc2RoG4",
+              "end": 48,
+              "expanded_url": "https://x.com/Pseudo_Tech_Co/status/2124194535941218385/photo/2",
+              "media_key": "3_2124193018240524288",
+              "start": 25,
+              "url": "https://t.co/gMPhc2RoG4"
+            },
+            {
+              "display_url": "pic.x.com/gMPhc2RoG4",
+              "end": 48,
+              "expanded_url": "https://x.com/Pseudo_Tech_Co/status/2124194535941218385/photo/3",
+              "media_key": "3_2124193869646401536",
+              "start": 25,
+              "url": "https://t.co/gMPhc2RoG4"
+            },
+            {
+              "display_url": "pic.x.com/gMPhc2RoG4",
+              "end": 48,
+              "expanded_url": "https://x.com/Pseudo_Tech_Co/status/2124194535941218385/photo/4",
+              "media_key": "3_2124194086261313536",
+              "start": 25,
+              "url": "https://t.co/gMPhc2RoG4"
+            },
+            {
+              "display_url": "pic.x.com/gMPhc2RoG4",
+              "end": 48,
+              "expanded_url": "https://x.com/Pseudo_Tech_Co/status/2124194535941218385/photo/5",
+              "media_key": "3_2124194527971880960",
+              "start": 25,
+              "url": "https://t.co/gMPhc2RoG4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124194535941218385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124192869707546624"
+          },
+          {
+            "media_key": "3_2124193018240524288"
+          },
+          {
+            "media_key": "3_2124193869646401536"
+          },
+          {
+            "media_key": "3_2124194086261313536"
+          },
+          {
+            "media_key": "3_2124194527971880960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "分享一下王狱友出狱后搞一人公司独自创业的精神状态 https://t.co/gMPhc2RoG4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2124198835052572838",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 360,
+          "like_count": 4885,
+          "listed_count": 1,
+          "media_count": 792,
+          "tweet_count": 5155
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-09T20:03:44.000Z",
+        "description": "CTO of Pseudo Technology Corporation",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pseudotechnology.ca",
+                "end": 23,
+                "expanded_url": "https://pseudotechnology.ca",
+                "start": 0,
+                "url": "https://t.co/eQPVCfeJ0j"
+              }
+            ]
+          }
+        },
+        "id": "2119882949008949248",
+        "is_identity_verified": false,
+        "location": "Toronto, Ontario",
+        "most_recent_tweet_id": "2124194535941218385",
+        "name": "王植物",
+        "pinned_tweet_id": "2123655242529284383",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119882949008949248/1794261450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119904920295849985/ArFWIRrR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 139,
+          "like_count": 1873,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 276
+        },
+        "url": "https://t.co/eQPVCfeJ0j",
+        "username": "Pseudo_Tech_Co",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

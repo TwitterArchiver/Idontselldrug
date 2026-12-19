@@ -1,0 +1,406 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2123577644918988800"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2123235188721266841",
+    "created_at": "2026-11-20T00:42:21.000Z",
+    "display_text_range": [
+      30,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T01:42:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123577653341110645"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1475610371474042884",
+          "start": 0,
+          "username": "bigboigarret"
+        },
+        {
+          "end": 30,
+          "id": "1844637746369048576",
+          "start": 14,
+          "username": "HonestlySchemin"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/poeEVYKlSG",
+          "end": 54,
+          "expanded_url": "https://x.com/Idontselldrug/status/2123577653341110645/photo/1",
+          "media_key": "16_2123577644918988800",
+          "start": 31,
+          "url": "https://t.co/poeEVYKlSG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123577653341110645",
+    "in_reply_to_user_id": "1475610371474042884",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "16_2123577644918988800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123546258115559635",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bigboigarret @HonestlySchemin https://t.co/poeEVYKlSG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 226,
+        "media_key": "16_2123577644918988800",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXh2nepbYAALaH7.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXh2nepbYAALaH7.mp4"
+          }
+        ],
+        "width": 164
+      },
+      {
+        "duration_ms": 2433,
+        "height": 1920,
+        "media_key": "13_2123546218231894016",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123546218231894016/img/6ddpiCCjCEejD-BR.jpg",
+        "public_metrics": {
+          "view_count": 218
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123546218231894016/vid/avc1/720x1280/PHn3H71Lp7M-HcQQ.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123546218231894016/vid/avc1/1080x1920/EnhXKoBs-YF4b6BM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123546218231894016/pl/5JIDHg3PtevR93eC.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123546218231894016/vid/avc1/480x852/l_yQZOo8V8DSyhDj.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123546218231894016/vid/avc1/320x568/az3B32xjI7fBS_kH.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2123577644918988800"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2123235188721266841",
+        "created_at": "2026-11-20T00:42:21.000Z",
+        "display_text_range": [
+          30,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T01:42:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123577653341110645"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1475610371474042884",
+              "start": 0,
+              "username": "bigboigarret"
+            },
+            {
+              "end": 30,
+              "id": "1844637746369048576",
+              "start": 14,
+              "username": "HonestlySchemin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/poeEVYKlSG",
+              "end": 54,
+              "expanded_url": "https://x.com/Idontselldrug/status/2123577653341110645/photo/1",
+              "media_key": "16_2123577644918988800",
+              "start": 31,
+              "url": "https://t.co/poeEVYKlSG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123577653341110645",
+        "in_reply_to_user_id": "1475610371474042884",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "16_2123577644918988800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123546258115559635",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bigboigarret @HonestlySchemin https://t.co/poeEVYKlSG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123546218231894016"
+          ]
+        },
+        "author_id": "1475610371474042884",
+        "conversation_id": "2123235188721266841",
+        "created_at": "2026-11-19T22:37:36.000Z",
+        "display_text_range": [
+          17,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T23:37:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123546258115559635"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1844637746369048576",
+              "start": 0,
+              "username": "HonestlySchemin"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ioy73KVQ1T",
+              "end": 63,
+              "expanded_url": "https://x.com/bigboigarret/status/2123546258115559635/video/1",
+              "media_key": "13_2123546218231894016",
+              "start": 40,
+              "url": "https://t.co/Ioy73KVQ1T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123546258115559635",
+        "in_reply_to_user_id": "1844637746369048576",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2123546218231894016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 681,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123235188721266841",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HonestlySchemin I hear u there dawg 🗣️ https://t.co/Ioy73KVQ1T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2123577653341110645",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1759,
+          "following_count": 360,
+          "like_count": 4911,
+          "listed_count": 1,
+          "media_count": 792,
+          "tweet_count": 5134
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-27T23:31:55.000Z",
+        "description": "",
+        "id": "1475610371474042884",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123546258115559635",
+        "name": "Jayden Butler",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 14,
+          "like_count": 25,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 1
+        },
+        "url": "",
+        "username": "bigboigarret",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-11T07:15:11.000Z",
+        "description": "",
+        "id": "1844637746369048576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123536022747451896",
+        "name": "Manefukit",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1844637746369048576/1734537833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114073106490748928/s3wPURCP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1633,
+          "following_count": 1154,
+          "like_count": 28420,
+          "listed_count": 2,
+          "media_count": 598,
+          "tweet_count": 3399
+        },
+        "url": "",
+        "username": "HonestlySchemin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

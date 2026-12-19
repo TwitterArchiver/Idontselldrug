@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2116353619385876599",
+    "created_at": "2026-10-31T11:23:23.000Z",
+    "display_text_range": [
+      11,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T12:23:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116491216129069509"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2084865483585589248",
+          "start": 0,
+          "username": "redeviled"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116491216129069509",
+    "in_reply_to_user_id": "2084865483585589248",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116353619385876599",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@redeviled is this real"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116353614331445249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV7MZjlXAAEAv9O.jpg",
+        "width": 998
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116353614348222464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV7MZjpXAAAZVeV.jpg",
+        "width": 1000
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116353614356594688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV7MZjrWwAAODxb.jpg",
+        "width": 996
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2116353619385876599",
+        "created_at": "2026-10-31T11:23:23.000Z",
+        "display_text_range": [
+          11,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:23:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116491216129069509"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2084865483585589248",
+              "start": 0,
+              "username": "redeviled"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116491216129069509",
+        "in_reply_to_user_id": "2084865483585589248",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116353619385876599",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@redeviled is this real"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116353614331445249",
+            "3_2116353614348222464",
+            "3_2116353614356594688"
+          ]
+        },
+        "author_id": "2084865483585589248",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2116353619385876599",
+        "created_at": "2026-10-31T02:16:37.000Z",
+        "display_text_range": [
+          0,
+          210
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T03:16:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116353619385876599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PKxsbpCxqC",
+              "end": 234,
+              "expanded_url": "https://x.com/redeviled/status/2116353619385876599/photo/1",
+              "media_key": "3_2116353614331445249",
+              "start": 211,
+              "url": "https://t.co/PKxsbpCxqC"
+            },
+            {
+              "display_url": "pic.x.com/PKxsbpCxqC",
+              "end": 234,
+              "expanded_url": "https://x.com/redeviled/status/2116353619385876599/photo/1",
+              "media_key": "3_2116353614348222464",
+              "start": 211,
+              "url": "https://t.co/PKxsbpCxqC"
+            },
+            {
+              "display_url": "pic.x.com/PKxsbpCxqC",
+              "end": 234,
+              "expanded_url": "https://x.com/redeviled/status/2116353619385876599/photo/1",
+              "media_key": "3_2116353614356594688",
+              "start": 211,
+              "url": "https://t.co/PKxsbpCxqC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116353619385876599",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2116353614331445249"
+          },
+          {
+            "media_key": "3_2116353614348222464"
+          },
+          {
+            "media_key": "3_2116353614356594688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 262,
+          "impression_count": 32115,
+          "like_count": 1635,
+          "quote_count": 14,
+          "reply_count": 30,
+          "retweet_count": 133
+        },
+        "reply_settings": "everyone",
+        "text": "Hey girls!! I noticed a trend of fellow transwomen using grok to tell them whether they pass which is bad for the environment!! 😰😰 So I decided to support human creativity and try it with real people instead 😊😊 https://t.co/PKxsbpCxqC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2116491216129069509",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1719,
+          "following_count": 356,
+          "like_count": 4614,
+          "listed_count": 0,
+          "media_count": 756,
+          "tweet_count": 4879
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T04:55:33.000Z",
+        "description": "19y/o manmoder, sorry i coalpost and vent a lot \n\n@apollo4532 is my bestie",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 50,
+                "username": "apollo4532"
+              }
+            ]
+          }
+        },
+        "id": "2084865483585589248",
+        "is_identity_verified": false,
+        "location": "Canada",
+        "most_recent_tweet_id": "2116407630222500071",
+        "name": "red",
+        "pinned_tweet_id": "2092274550562021411",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084865483585589248/1785993869",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111975954285281280/t4btOOrl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 299,
+          "like_count": 19999,
+          "listed_count": 1,
+          "media_count": 572,
+          "tweet_count": 3721
+        },
+        "url": "",
+        "username": "redeviled",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

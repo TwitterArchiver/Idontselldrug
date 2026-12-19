@@ -1,0 +1,375 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120236617138896896"
+      ],
+      "media_source_tweet_id": [
+        "2120236638391390458"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2120549152530530742",
+    "created_at": "2026-11-11T16:08:10.000Z",
+    "display_text_range": [
+      0,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T17:08:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120549152530530742"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1359393839790886912",
+          "start": 3,
+          "username": "Geronimuslll"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LPhRIlXKXS",
+          "end": 85,
+          "expanded_url": "https://x.com/Geronimuslll/status/2120236638391390458/video/1",
+          "media_key": "13_2120236617138896896",
+          "start": 62,
+          "url": "https://t.co/LPhRIlXKXS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120549152530530742",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "13_2120236617138896896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1426
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120236638391390458",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Geronimuslll: Les femmes qui se convertissent à l’islam : https://t.co/LPhRIlXKXS"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10216,
+        "height": 480,
+        "media_key": "13_2120236617138896896",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120236617138896896/img/M8ZSKEu3Z-nC4MRS.jpg",
+        "public_metrics": {
+          "view_count": 121820
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120236617138896896/vid/avc1/320x340/pZi3ggejfYRDX1Ka.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120236617138896896/vid/avc1/450x480/gvviLKXSLy9vcNrs.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120236617138896896/pl/45p8Z7k6xyGC6aoT.m3u8?v=cfc"
+          }
+        ],
+        "width": 450
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120236617138896896"
+          ],
+          "media_source_tweet_id": [
+            "2120236638391390458"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2120549152530530742",
+        "created_at": "2026-11-11T16:08:10.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T17:08:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120549152530530742"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1359393839790886912",
+              "start": 3,
+              "username": "Geronimuslll"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LPhRIlXKXS",
+              "end": 85,
+              "expanded_url": "https://x.com/Geronimuslll/status/2120236638391390458/video/1",
+              "media_key": "13_2120236617138896896",
+              "start": 62,
+              "url": "https://t.co/LPhRIlXKXS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120549152530530742",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2120236617138896896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1426
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120236638391390458",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Geronimuslll: Les femmes qui se convertissent à l’islam : https://t.co/LPhRIlXKXS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120236617138896896"
+          ]
+        },
+        "author_id": "1359393839790886912",
+        "conversation_id": "2120236638391390458",
+        "created_at": "2026-11-10T19:26:21.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:26:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120236638391390458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LPhRIlXKXS",
+              "end": 67,
+              "expanded_url": "https://x.com/Geronimuslll/status/2120236638391390458/video/1",
+              "media_key": "13_2120236617138896896",
+              "start": 44,
+              "url": "https://t.co/LPhRIlXKXS"
+            },
+            {
+              "display_url": "x.com/ll223763/statu…",
+              "end": 91,
+              "expanded_url": "https://twitter.com/ll223763/status/2120169252003139614",
+              "start": 68,
+              "url": "https://t.co/TPi8SRYUXL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120236638391390458",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2120236617138896896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 721,
+          "impression_count": 241765,
+          "like_count": 20768,
+          "quote_count": 10,
+          "reply_count": 37,
+          "retweet_count": 1426
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120169252003139614",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Les femmes qui se convertissent à l’islam : https://t.co/LPhRIlXKXS https://t.co/TPi8SRYUXL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2120549152530530742",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1737,
+          "following_count": 358,
+          "like_count": 4798,
+          "listed_count": 1,
+          "media_count": 779,
+          "tweet_count": 5017
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-10T06:48:54.000Z",
+        "description": "Parfois je dis des trucs.",
+        "id": "1359393839790886912",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2120523819601301848",
+        "name": "Geronimus lll 🇨🇵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1359393839790886912/1679228134",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1793983047894761472/gjf_TQbv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69126,
+          "following_count": 17526,
+          "like_count": 107190,
+          "listed_count": 115,
+          "media_count": 6472,
+          "tweet_count": 39819
+        },
+        "url": "",
+        "username": "Geronimuslll",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

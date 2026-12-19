@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2119205213718654988",
+    "created_at": "2026-11-07T23:11:40.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T00:11:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119206176340770902"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1786565196913541120",
+          "start": 0,
+          "username": "dimangmu8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119206176340770902",
+    "in_reply_to_user_id": "1786565196913541120",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119205213718654988",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dimangmu8964 还能说话吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8751,
+        "height": 1280,
+        "media_key": "13_2119205189534318592",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119205189534318592/img/EjEg_1Jm0PINg6UW.jpg",
+        "public_metrics": {
+          "view_count": 1
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119205189534318592/vid/avc1/320x696/4XCqdrItmHjHleUq.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119205189534318592/vid/avc1/480x1044/CJ4b3pQVh4zsSfn9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119205189534318592/vid/avc1/588x1280/G7JFiR6eKa9AnHcV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119205189534318592/pl/eAede3giaknyrRz3.m3u8"
+          }
+        ],
+        "width": 588
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2119205213718654988",
+        "created_at": "2026-11-07T23:11:40.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T00:11:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119206176340770902"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1786565196913541120",
+              "start": 0,
+              "username": "dimangmu8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119206176340770902",
+        "in_reply_to_user_id": "1786565196913541120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119205213718654988",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dimangmu8964 还能说话吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119205189534318592"
+          ]
+        },
+        "author_id": "1786565196913541120",
+        "conversation_id": "2119205213718654988",
+        "created_at": "2026-11-07T23:07:50.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T00:07:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119205213718654988"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lHebCVk08a",
+              "end": 23,
+              "expanded_url": "https://x.com/dimangmu8964/status/2119205213718654988/video/1",
+              "media_key": "13_2119205189534318592",
+              "start": 0,
+              "url": "https://t.co/lHebCVk08a"
+            },
+            {
+              "display_url": "x.com/losb555/status…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/losb555/status/2048942682723209517",
+              "start": 24,
+              "url": "https://t.co/2mNfTdXQ9H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119205213718654988",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2119205189534318592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2048942682723209517",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/lHebCVk08a https://t.co/2mNfTdXQ9H"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2119206176340770902",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1723,
+          "following_count": 358,
+          "like_count": 4737,
+          "listed_count": 0,
+          "media_count": 766,
+          "tweet_count": 4964
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-04T01:15:24.000Z",
+        "description": "红兔脚扑朔，绿蛙眼迷离；蛙兔傍地走，安能辨我是红绿？",
+        "id": "1786565196913541120",
+        "is_identity_verified": false,
+        "location": "驻马店市, 河南省",
+        "most_recent_tweet_id": "2119205741974397047",
+        "name": "迅鴿🕊️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786565196913541120/1772795674",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103799320592166912/6SSKbnfp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2352,
+          "following_count": 1131,
+          "like_count": 135210,
+          "listed_count": 19,
+          "media_count": 1657,
+          "tweet_count": 35937
+        },
+        "url": "",
+        "username": "dimangmu8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

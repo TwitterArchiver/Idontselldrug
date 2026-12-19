@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117138364944031744"
+      ],
+      "media_source_tweet_id": [
+        "2117138371491619194"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2117336078608928978",
+    "created_at": "2026-11-02T19:20:33.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T20:20:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117336078608928978"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2088055579402981376",
+          "start": 3,
+          "username": "hiswordskilled"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/furt3pcrbS",
+          "end": 84,
+          "expanded_url": "https://x.com/hiswordskilled/status/2117138371491619194/photo/1",
+          "media_key": "3_2117138364944031744",
+          "start": 61,
+          "url": "https://t.co/furt3pcrbS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117336078608928978",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2117138364944031744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1061
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117138371491619194",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hiswordskilled: skipping classes to study for my classes https://t.co/furt3pcrbS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 406,
+        "media_key": "3_2117138364944031744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGWIDbXIAAt-ms.jpg",
+        "width": 498
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117138364944031744"
+          ],
+          "media_source_tweet_id": [
+            "2117138371491619194"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2117336078608928978",
+        "created_at": "2026-11-02T19:20:33.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T20:20:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117336078608928978"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2088055579402981376",
+              "start": 3,
+              "username": "hiswordskilled"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/furt3pcrbS",
+              "end": 84,
+              "expanded_url": "https://x.com/hiswordskilled/status/2117138371491619194/photo/1",
+              "media_key": "3_2117138364944031744",
+              "start": 61,
+              "url": "https://t.co/furt3pcrbS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117336078608928978",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117138364944031744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1061
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117138371491619194",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hiswordskilled: skipping classes to study for my classes https://t.co/furt3pcrbS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117138364944031744"
+          ]
+        },
+        "author_id": "2088055579402981376",
+        "conversation_id": "2117138371491619194",
+        "created_at": "2026-11-02T06:14:56.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:14:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117138371491619194"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/furt3pcrbS",
+              "end": 64,
+              "expanded_url": "https://x.com/hiswordskilled/status/2117138371491619194/photo/1",
+              "media_key": "3_2117138364944031744",
+              "start": 41,
+              "url": "https://t.co/furt3pcrbS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117138371491619194",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117138364944031744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 192,
+          "impression_count": 123931,
+          "like_count": 18657,
+          "quote_count": 65,
+          "reply_count": 4,
+          "retweet_count": 1061
+        },
+        "reply_settings": "everyone",
+        "text": "skipping classes to study for my classes https://t.co/furt3pcrbS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2117336078608928978",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1724,
+          "following_count": 354,
+          "like_count": 4661,
+          "listed_count": 0,
+          "media_count": 760,
+          "tweet_count": 4904
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-14T00:13:39.000Z",
+        "description": "gw: 45kgs",
+        "id": "2088055579402981376",
+        "is_identity_verified": false,
+        "location": "19",
+        "most_recent_tweet_id": "2117332055495238089",
+        "name": "vy",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088055579402981376/1791538119",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113217587010019328/Dxe0eQj4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 141,
+          "like_count": 1063,
+          "listed_count": 2,
+          "media_count": 83,
+          "tweet_count": 512
+        },
+        "url": "",
+        "username": "hiswordskilled",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

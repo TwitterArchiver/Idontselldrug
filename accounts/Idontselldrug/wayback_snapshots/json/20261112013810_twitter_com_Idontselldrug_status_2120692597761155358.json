@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2120692597761155358",
+    "created_at": "2026-11-12T01:38:10.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T02:38:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120692597761155358"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Quetiapineslee…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/Quetiapinesleep/status/2120684446534054080",
+          "start": 44,
+          "url": "https://t.co/i6FNc2uuTQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120692597761155358",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120684446534054080",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Nigga I'm high as fuck rn I'm totally fried https://t.co/i6FNc2uuTQ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2120692597761155358",
+        "created_at": "2026-11-12T01:38:10.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T02:38:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120692597761155358"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Quetiapineslee…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/Quetiapinesleep/status/2120684446534054080",
+              "start": 44,
+              "url": "https://t.co/i6FNc2uuTQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120692597761155358",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120684446534054080",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Nigga I'm high as fuck rn I'm totally fried https://t.co/i6FNc2uuTQ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1637557557739806720",
+        "conversation_id": "2120684446534054080",
+        "created_at": "2026-11-12T01:05:47.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T02:05:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120684446534054080"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1986452594206838785",
+              "start": 0,
+              "username": "Idontselldrug"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120684446534054080",
+        "in_reply_to_user_id": "1986452594206838785",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@Idontselldrug 你太逊了才多少🍃就non verbal了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2120692597761155358",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1740,
+          "following_count": 359,
+          "like_count": 4807,
+          "listed_count": 1,
+          "media_count": 781,
+          "tweet_count": 5026
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-19T20:52:18.000Z",
+        "description": "我是Rusty 锈锈之前大号被封@Wholock1011 对象@Naom1Cat",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 16,
+                "username": "Wholock1011"
+              },
+              {
+                "end": 40,
+                "start": 31,
+                "username": "Naom1Cat"
+              }
+            ]
+          }
+        },
+        "id": "1637557557739806720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120688855871307832",
+        "name": "Quetiapine 锈锈",
+        "pinned_tweet_id": "2038846281875935409",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1637557557739806720/1761329568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981788110695403520/dE1T2det_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 202,
+          "like_count": 4762,
+          "listed_count": 0,
+          "media_count": 145,
+          "tweet_count": 1439
+        },
+        "url": "",
+        "username": "Quetiapinesleep",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

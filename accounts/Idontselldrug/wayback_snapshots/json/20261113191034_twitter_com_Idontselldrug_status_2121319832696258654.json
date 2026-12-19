@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120985363644649473"
+      ],
+      "media_source_tweet_id": [
+        "2120985368820412742"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2121319832696258654",
+    "created_at": "2026-11-13T19:10:34.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T20:10:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121319832696258654"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1200526435896774658",
+          "start": 3,
+          "username": "angeld23_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cTMvhfQ7yH",
+          "end": 95,
+          "expanded_url": "https://x.com/angeld23_/status/2120985368820412742/photo/1",
+          "media_key": "3_2120985363644649473",
+          "start": 72,
+          "url": "https://t.co/cTMvhfQ7yH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121319832696258654",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2120985363644649473"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 342
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120985368820412742",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @angeld23_: locally-run language models when you try to do anything: https://t.co/cTMvhfQ7yH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1691,
+        "media_key": "3_2120985363644649473",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9A82XXkAEPfug.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120985363644649473"
+          ],
+          "media_source_tweet_id": [
+            "2120985368820412742"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2121319832696258654",
+        "created_at": "2026-11-13T19:10:34.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T20:10:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121319832696258654"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1200526435896774658",
+              "start": 3,
+              "username": "angeld23_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cTMvhfQ7yH",
+              "end": 95,
+              "expanded_url": "https://x.com/angeld23_/status/2120985368820412742/photo/1",
+              "media_key": "3_2120985363644649473",
+              "start": 72,
+              "url": "https://t.co/cTMvhfQ7yH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121319832696258654",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2120985363644649473"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 342
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120985368820412742",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @angeld23_: locally-run language models when you try to do anything: https://t.co/cTMvhfQ7yH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120985363644649473"
+          ]
+        },
+        "author_id": "1200526435896774658",
+        "conversation_id": "2120985368820412742",
+        "created_at": "2026-11-12T21:01:32.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T22:01:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120985368820412742"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cTMvhfQ7yH",
+              "end": 80,
+              "expanded_url": "https://x.com/angeld23_/status/2120985368820412742/photo/1",
+              "media_key": "3_2120985363644649473",
+              "start": 57,
+              "url": "https://t.co/cTMvhfQ7yH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120985368820412742",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2120985363644649473"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 332,
+          "impression_count": 26645,
+          "like_count": 4163,
+          "quote_count": 10,
+          "reply_count": 28,
+          "retweet_count": 342
+        },
+        "reply_settings": "everyone",
+        "text": "locally-run language models when you try to do anything: https://t.co/cTMvhfQ7yH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2121319832696258654",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1742,
+          "following_count": 359,
+          "like_count": 4823,
+          "listed_count": 1,
+          "media_count": 784,
+          "tweet_count": 5057
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-11-29T21:26:31.000Z",
+        "description": "/angel-dee twenty-three/ | software dev (autistic 😱) | i do mathematics and physics too | discord: angeld23 | programmer for AxoSun🔆",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/angeld23",
+                "end": 23,
+                "expanded_url": "https://github.com/angeld23",
+                "start": 0,
+                "url": "https://t.co/xqTPwfJS1p"
+              }
+            ]
+          }
+        },
+        "id": "1200526435896774658",
+        "is_identity_verified": false,
+        "location": "florida | 20 | they/them | bi",
+        "most_recent_tweet_id": "2121153556032167986",
+        "name": "angeld23",
+        "pinned_tweet_id": "2088375727016051144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1200526435896774658/1725611932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1837406183172276224/xFRkJ5dG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3541,
+          "following_count": 469,
+          "like_count": 60320,
+          "listed_count": 14,
+          "media_count": 4613,
+          "tweet_count": 11291
+        },
+        "url": "https://t.co/xqTPwfJS1p",
+        "username": "angeld23_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

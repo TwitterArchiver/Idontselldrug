@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124761923669426176"
+      ],
+      "media_source_tweet_id": [
+        "2124761957269905513"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2124932391471124859",
+    "created_at": "2026-11-23T18:25:36.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T19:25:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124932391471124859"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1746297562749939712",
+          "start": 3,
+          "username": "AlfredAlfer77"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qcQGk5QXxc",
+          "end": 42,
+          "expanded_url": "https://x.com/AlfredAlfer77/status/2124761957269905513/video/1",
+          "media_key": "13_2124761923669426176",
+          "start": 19,
+          "url": "https://t.co/qcQGk5QXxc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124932391471124859",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2124761923669426176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 845
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124761957269905513",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AlfredAlfer77: https://t.co/qcQGk5QXxc"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23701,
+        "height": 1320,
+        "media_key": "13_2124761923669426176",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124761923669426176/img/8AnwamH8PemNmPe3.jpg",
+        "public_metrics": {
+          "view_count": 117328
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124761923669426176/vid/avc1/720x880/bETbrT0P_O470uzc.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124761923669426176/vid/avc1/320x390/RqYT1b2VlunCFWoy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124761923669426176/pl/dCRqiWrE_5wKOtWo.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124761923669426176/vid/avc1/480x586/p_pfLtV1lVFjw723.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124761923669426176/vid/avc1/1080x1320/29tKoOCEW34FzkOY.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124761923669426176"
+          ],
+          "media_source_tweet_id": [
+            "2124761957269905513"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2124932391471124859",
+        "created_at": "2026-11-23T18:25:36.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T19:25:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124932391471124859"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1746297562749939712",
+              "start": 3,
+              "username": "AlfredAlfer77"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qcQGk5QXxc",
+              "end": 42,
+              "expanded_url": "https://x.com/AlfredAlfer77/status/2124761957269905513/video/1",
+              "media_key": "13_2124761923669426176",
+              "start": 19,
+              "url": "https://t.co/qcQGk5QXxc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124932391471124859",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2124761923669426176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 845
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124761957269905513",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AlfredAlfer77: https://t.co/qcQGk5QXxc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124761923669426176"
+          ]
+        },
+        "author_id": "1746297562749939712",
+        "conversation_id": "2124761957269905513",
+        "created_at": "2026-11-23T07:08:21.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:08:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124761957269905513"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qcQGk5QXxc",
+              "end": 23,
+              "expanded_url": "https://x.com/AlfredAlfer77/status/2124761957269905513/video/1",
+              "media_key": "13_2124761923669426176",
+              "start": 0,
+              "url": "https://t.co/qcQGk5QXxc"
+            },
+            {
+              "display_url": "x.com/distributedkv/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/distributedkv/status/2124706149606080724",
+              "start": 24,
+              "url": "https://t.co/yASCzc5BJQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124761957269905513",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2124761923669426176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 878,
+          "impression_count": 243019,
+          "like_count": 13398,
+          "quote_count": 50,
+          "reply_count": 98,
+          "retweet_count": 845
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124706149606080724",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/qcQGk5QXxc https://t.co/yASCzc5BJQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2124932391471124859",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1773,
+          "following_count": 360,
+          "like_count": 4923,
+          "listed_count": 1,
+          "media_count": 792,
+          "tweet_count": 5166
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-13T22:26:12.000Z",
+        "description": "",
+        "id": "1746297562749939712",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2124932048812929321",
+        "name": "Emily Youcis",
+        "pinned_tweet_id": "2124211946924753106",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1746297562749939712/1706496256",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051731864520458246/BWMVmOf5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59633,
+          "following_count": 4271,
+          "like_count": 215866,
+          "listed_count": 130,
+          "media_count": 5376,
+          "tweet_count": 29698
+        },
+        "url": "",
+        "username": "AlfredAlfer77",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

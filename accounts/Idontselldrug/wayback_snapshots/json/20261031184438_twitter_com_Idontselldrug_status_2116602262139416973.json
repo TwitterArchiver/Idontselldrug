@@ -1,0 +1,369 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2116132581683154945"
+      ],
+      "media_source_tweet_id": [
+        "2116132590998753392"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2116602262139416973",
+    "created_at": "2026-10-31T18:44:38.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T19:44:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116602262139416973"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1103830967163117568",
+          "start": 3,
+          "username": "anblk984"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sRLiDvRacM",
+          "end": 50,
+          "expanded_url": "https://x.com/anblk984/status/2116132590998753392/photo/1",
+          "media_key": "16_2116132581683154945",
+          "start": 27,
+          "url": "https://t.co/sRLiDvRacM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116602262139416973",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2116132581683154945"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 106
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116132590998753392",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @anblk984: 窝当小编be like： https://t.co/sRLiDvRacM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 188,
+        "media_key": "16_2116132581683154945",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HV4DXwza0AEbn3Z.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HV4DXwza0AEbn3Z.mp4"
+          }
+        ],
+        "width": 250
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2116132581683154945"
+          ],
+          "media_source_tweet_id": [
+            "2116132590998753392"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2116602262139416973",
+        "created_at": "2026-10-31T18:44:38.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:44:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116602262139416973"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1103830967163117568",
+              "start": 3,
+              "username": "anblk984"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sRLiDvRacM",
+              "end": 50,
+              "expanded_url": "https://x.com/anblk984/status/2116132590998753392/photo/1",
+              "media_key": "16_2116132581683154945",
+              "start": 27,
+              "url": "https://t.co/sRLiDvRacM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116602262139416973",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2116132581683154945"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 106
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116132590998753392",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @anblk984: 窝当小编be like： https://t.co/sRLiDvRacM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2116132581683154945"
+          ]
+        },
+        "author_id": "1103830967163117568",
+        "conversation_id": "2116132590998753392",
+        "created_at": "2026-10-30T11:38:20.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T12:38:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116132590998753392"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sRLiDvRacM",
+              "end": 36,
+              "expanded_url": "https://x.com/anblk984/status/2116132590998753392/photo/1",
+              "media_key": "16_2116132581683154945",
+              "start": 13,
+              "url": "https://t.co/sRLiDvRacM"
+            },
+            {
+              "display_url": "x.com/wJSS3Cn1C63805…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/wJSS3Cn1C638052/status/2115983075448590553",
+              "start": 37,
+              "url": "https://t.co/irPhGgYsh1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116132590998753392",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2116132581683154945"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 673,
+          "impression_count": 146511,
+          "like_count": 2189,
+          "quote_count": 15,
+          "reply_count": 49,
+          "retweet_count": 106
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115983075448590553",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "窝当小编be like： https://t.co/sRLiDvRacM https://t.co/irPhGgYsh1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2116602262139416973",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1729,
+          "following_count": 356,
+          "like_count": 4622,
+          "listed_count": 0,
+          "media_count": 756,
+          "tweet_count": 4882
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-08T01:33:05.000Z",
+        "description": "黄泛区说书人/十七岁美少蛆/数学家教接单中/狐鸣鬼泣，醒时尽皆虚妄；嬉笑怒骂，更无一物是真/半缘修道半缘@juunananana/最后感谢大爹画窝头像@data_syuxchu/小游戏网站@losb555置顶",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 52,
+                "username": "juunananana"
+              },
+              {
+                "end": 88,
+                "start": 75,
+                "username": "data_syuxchu"
+              },
+              {
+                "end": 102,
+                "start": 94,
+                "username": "losb555"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/orewamaruganesu",
+                "end": 23,
+                "expanded_url": "https://t.me/orewamaruganesu",
+                "start": 0,
+                "url": "https://t.co/H2pejl6igE"
+              }
+            ]
+          }
+        },
+        "id": "1103830967163117568",
+        "is_identity_verified": false,
+        "location": "梁家河冲浪里          下面是tg频道",
+        "most_recent_tweet_id": "2116554639063851318",
+        "name": "琵琶牧々",
+        "pinned_tweet_id": "2115023871271432360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1103830967163117568/1782207138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091015106889166848/J7fbT7o7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19433,
+          "following_count": 1090,
+          "like_count": 140842,
+          "listed_count": 83,
+          "media_count": 4079,
+          "tweet_count": 33802
+        },
+        "url": "https://t.co/H2pejl6igE",
+        "username": "anblk984",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

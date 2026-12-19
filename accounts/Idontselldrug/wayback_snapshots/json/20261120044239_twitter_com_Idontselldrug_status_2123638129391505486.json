@@ -1,0 +1,558 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123388246524624896"
+      ],
+      "media_source_tweet_id": [
+        "2123388330901713270"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2123638129391505486",
+    "created_at": "2026-11-20T04:42:39.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T05:42:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123638129391505486"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 25,
+          "start": 19,
+          "tag": "GTAVI"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1559269529091559424",
+          "start": 3,
+          "username": "ayo27s"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RLdCYLg0sS",
+          "end": 49,
+          "expanded_url": "https://x.com/ayo27s/status/2123388330901713270/video/1",
+          "media_key": "13_2123388246524624896",
+          "start": 26,
+          "url": "https://t.co/RLdCYLg0sS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123638129391505486",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "13_2123388246524624896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6178
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123388330901713270",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ayo27s: Wtf?? \n#GTAVI https://t.co/RLdCYLg0sS"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 29078,
+        "height": 720,
+        "media_key": "13_2123388246524624896",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123388246524624896/img/ZSlHmvyZzSrJOldV.jpg",
+        "public_metrics": {
+          "view_count": 3248232
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123388246524624896/vid/avc1/480x270/ToqjiD6AsoH7odCw.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123388246524624896/vid/avc1/640x360/DIlghXVVW9N9DJuF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123388246524624896/vid/avc1/1280x720/nLHjqfvRdmX7KAOa.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123388246524624896/pl/rqpt2HRHDwK2HiFT.m3u8?v=641"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123388246524624896"
+          ],
+          "media_source_tweet_id": [
+            "2123388330901713270"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2123638129391505486",
+        "created_at": "2026-11-20T04:42:39.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T05:42:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123638129391505486"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 19,
+              "tag": "GTAVI"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1559269529091559424",
+              "start": 3,
+              "username": "ayo27s"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RLdCYLg0sS",
+              "end": 49,
+              "expanded_url": "https://x.com/ayo27s/status/2123388330901713270/video/1",
+              "media_key": "13_2123388246524624896",
+              "start": 26,
+              "url": "https://t.co/RLdCYLg0sS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123638129391505486",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2123388246524624896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6178
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123388330901713270",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ayo27s: Wtf?? \n#GTAVI https://t.co/RLdCYLg0sS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123388246524624896"
+          ]
+        },
+        "author_id": "1559269529091559424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2123388330901713270",
+        "created_at": "2026-11-19T12:10:03.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:10:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123388330901713270"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 7,
+              "tag": "GTAVI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RLdCYLg0sS",
+              "end": 37,
+              "expanded_url": "https://x.com/ayo27s/status/2123388330901713270/video/1",
+              "media_key": "13_2123388246524624896",
+              "start": 14,
+              "url": "https://t.co/RLdCYLg0sS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123388330901713270",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2123388246524624896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21786,
+          "impression_count": 6126537,
+          "like_count": 134812,
+          "quote_count": 1679,
+          "reply_count": 1868,
+          "retweet_count": 6181
+        },
+        "reply_settings": "everyone",
+        "text": "Wtf?? \n#GTAVI https://t.co/RLdCYLg0sS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2123638129391505486",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1757,
+          "following_count": 360,
+          "like_count": 4915,
+          "listed_count": 1,
+          "media_count": 792,
+          "tweet_count": 5141
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-15T20:03:31.000Z",
+        "description": "feel like demar",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "music.apple.com/fr/artist/doum…",
+                "end": 23,
+                "expanded_url": "https://music.apple.com/fr/artist/douma/1670532007?l=en-GB",
+                "start": 0,
+                "url": "https://t.co/scJwdfZFrf"
+              }
+            ]
+          }
+        },
+        "id": "1559269529091559424",
+        "is_identity_verified": false,
+        "location": "Chicago, IL",
+        "most_recent_tweet_id": "2123632883520995682",
+        "name": "Jahsoldier(Proctor BlackA)",
+        "pinned_tweet_id": "2026059376180478126",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559269529091559424/1767742198",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097079264612950016/vQzwZNEJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 480,
+          "following_count": 448,
+          "like_count": 249038,
+          "listed_count": 2,
+          "media_count": 831,
+          "tweet_count": 63680
+        },
+        "url": "https://t.co/scJwdfZFrf",
+        "username": "ayo27s",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

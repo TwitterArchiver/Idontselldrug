@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129416315568025602"
+      ],
+      "media_source_tweet_id": [
+        "2129416338565369880"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2129450580364218425",
+    "created_at": "2026-12-06T05:39:16.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T06:39:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129450580364218425"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1655511732922777602",
+          "start": 3,
+          "username": "Cyber_Slayer__"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HCmIG5xtKA",
+          "end": 75,
+          "expanded_url": "https://x.com/Cyber_Slayer__/status/2129416338565369880/video/1",
+          "media_key": "13_2129416315568025602",
+          "start": 52,
+          "url": "https://t.co/HCmIG5xtKA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129450580364218425",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2129416315568025602"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129416338565369880",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cyber_Slayer__: &gt; 彼女がいる夢を見て、起きたらインセルだった、ヤバすぎ https://t.co/HCmIG5xtKA"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33343,
+        "height": 540,
+        "media_key": "13_2129416315568025602",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129416315568025602/img/5ahexjZ0wnN0g2le.jpg",
+        "public_metrics": {
+          "view_count": 226
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129416315568025602/vid/avc1/320x320/kE7tZdNlTow_uyTu.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129416315568025602/vid/avc1/540x540/ncMF8CYklEwZm9fK.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129416315568025602/pl/2R9vrFipUR3dkAgH.m3u8"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129416315568025602"
+          ],
+          "media_source_tweet_id": [
+            "2129416338565369880"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2129450580364218425",
+        "created_at": "2026-12-06T05:39:16.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T06:39:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129450580364218425"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1655511732922777602",
+              "start": 3,
+              "username": "Cyber_Slayer__"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HCmIG5xtKA",
+              "end": 75,
+              "expanded_url": "https://x.com/Cyber_Slayer__/status/2129416338565369880/video/1",
+              "media_key": "13_2129416315568025602",
+              "start": 52,
+              "url": "https://t.co/HCmIG5xtKA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129450580364218425",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2129416315568025602"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129416338565369880",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cyber_Slayer__: &gt; 彼女がいる夢を見て、起きたらインセルだった、ヤバすぎ https://t.co/HCmIG5xtKA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129416315568025602"
+          ]
+        },
+        "author_id": "1655511732922777602",
+        "conversation_id": "2129416338565369880",
+        "created_at": "2026-12-06T03:23:12.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:23:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129416338565369880"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HCmIG5xtKA",
+              "end": 55,
+              "expanded_url": "https://x.com/Cyber_Slayer__/status/2129416338565369880/video/1",
+              "media_key": "13_2129416315568025602",
+              "start": 32,
+              "url": "https://t.co/HCmIG5xtKA"
+            },
+            {
+              "display_url": "x.com/ksp2910/status…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/ksp2910/status/2129211227356148190",
+              "start": 56,
+              "url": "https://t.co/G1vxplqCEx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129416338565369880",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2129416315568025602"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 556,
+          "like_count": 49,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129211227356148190",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "&gt; 彼女がいる夢を見て、起きたらインセルだった、ヤバすぎ https://t.co/HCmIG5xtKA https://t.co/G1vxplqCEx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2129450580364218425",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1803,
+          "following_count": 359,
+          "like_count": 5029,
+          "listed_count": 3,
+          "media_count": 803,
+          "tweet_count": 5245
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-08T09:56:09.000Z",
+        "description": "死よ！ 俺たちに力をつけるお前の毒を注いでくれ． 俺たちはその火炎に脳髄を激しく焼かれて， 地獄であろうと天国であろうと構わぬ，深淵の底に飛び込み， 未知の世界のどん底に新しさを探り出そうと欲するのだ．",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "arcipelago.exblog.jp",
+                "end": 23,
+                "expanded_url": "https://arcipelago.exblog.jp/",
+                "start": 0,
+                "url": "https://t.co/LfI2NxuVrf"
+              }
+            ]
+          }
+        },
+        "id": "1655511732922777602",
+        "is_identity_verified": false,
+        "location": "エウメスヴィル",
+        "most_recent_tweet_id": "2129416338565369880",
+        "name": "瀆神者",
+        "pinned_tweet_id": "2091841632798982595",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1655511732922777602/1752576716",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128152591507005440/SmrqrNDS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 453,
+          "following_count": 399,
+          "like_count": 1539,
+          "listed_count": 2,
+          "media_count": 2245,
+          "tweet_count": 7878
+        },
+        "url": "https://t.co/LfI2NxuVrf",
+        "username": "Cyber_Slayer__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

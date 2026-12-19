@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2116217841854951710",
+    "created_at": "2026-10-30T17:17:05.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T18:17:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116217841854951710"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/eric_bernhagen…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/eric_bernhagen/status/2115923714025881804",
+          "start": 24,
+          "url": "https://t.co/NI76yQWEOG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116217841854951710",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115923714025881804",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "How I listen to 2slimey https://t.co/NI76yQWEOG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 25483,
+        "height": 1280,
+        "media_key": "13_2115923658476548096",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115923658476548096/img/e2bsKcs5NLbzB7Ps.jpg",
+        "public_metrics": {
+          "view_count": 570746
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115923658476548096/vid/avc1/320x568/Oqv-e3v1sagjYMe9.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115923658476548096/vid/avc1/480x852/WgK1H6I5_MG8cMeS.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115923658476548096/vid/avc1/720x1280/Hdgf318ZmJmRABwV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115923658476548096/pl/UYFFs4p-nvp57iaL.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2116217841854951710",
+        "created_at": "2026-10-30T17:17:05.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T18:17:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116217841854951710"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/eric_bernhagen…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/eric_bernhagen/status/2115923714025881804",
+              "start": 24,
+              "url": "https://t.co/NI76yQWEOG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116217841854951710",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115923714025881804",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "How I listen to 2slimey https://t.co/NI76yQWEOG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115923658476548096"
+          ]
+        },
+        "author_id": "2214838483",
+        "conversation_id": "2115923714025881804",
+        "created_at": "2026-10-29T21:48:20.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T22:48:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115923714025881804"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EFHsIIJcT6",
+              "end": 129,
+              "expanded_url": "https://x.com/eric_bernhagen/status/2115923714025881804/video/1",
+              "media_key": "13_2115923658476548096",
+              "start": 106,
+              "url": "https://t.co/EFHsIIJcT6"
+            },
+            {
+              "display_url": "x.com/eric_bernhagen…",
+              "end": 153,
+              "expanded_url": "https://twitter.com/eric_bernhagen/status/2115191214941085715",
+              "start": 130,
+              "url": "https://t.co/UUxcaiDuiB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115923714025881804",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2115923658476548096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5761,
+          "impression_count": 1548663,
+          "like_count": 18882,
+          "quote_count": 590,
+          "reply_count": 420,
+          "retweet_count": 1520
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115191214941085715",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "16 speakers two subwoofers with megaphones full volume and microphone direct feedback loud bass challenge https://t.co/EFHsIIJcT6 https://t.co/UUxcaiDuiB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2116217841854951710",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1719,
+          "following_count": 354,
+          "like_count": 4596,
+          "listed_count": 0,
+          "media_count": 752,
+          "tweet_count": 4863
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-11-25T23:39:44.000Z",
+        "description": "amateur filmmaker and stop-motion animator",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/watch?v=PUUpli…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/watch?v=PUUpli5-aM8",
+                "start": 0,
+                "url": "https://t.co/q1VTrYxAoz"
+              }
+            ]
+          }
+        },
+        "id": "2214838483",
+        "is_identity_verified": false,
+        "location": "Minnesota, USA",
+        "most_recent_tweet_id": "2115923714025881804",
+        "name": "Eric Bernhagen",
+        "pinned_tweet_id": "2019837563939484040",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2214838483/1778967452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044176169747070976/HTdzstWn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17050,
+          "following_count": 161,
+          "like_count": 5532,
+          "listed_count": 22,
+          "media_count": 663,
+          "tweet_count": 1897
+        },
+        "url": "https://t.co/q1VTrYxAoz",
+        "username": "eric_bernhagen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

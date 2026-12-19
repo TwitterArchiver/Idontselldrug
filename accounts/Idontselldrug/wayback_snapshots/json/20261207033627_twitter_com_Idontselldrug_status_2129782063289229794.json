@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2129782063289229794",
+    "created_at": "2026-12-07T03:36:27.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T04:36:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129782063289229794"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "266560098",
+          "start": 3,
+          "username": "joeblau"
+        },
+        {
+          "end": 24,
+          "id": "1261335549215989760",
+          "start": 13,
+          "username": "Polymarket"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129782063289229794",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129724736443916510",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @joeblau: @Polymarket We lost Buffett and Munger\nWe got Clav and Pump"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2129782063289229794",
+        "created_at": "2026-12-07T03:36:27.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T04:36:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129782063289229794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "266560098",
+              "start": 3,
+              "username": "joeblau"
+            },
+            {
+              "end": 24,
+              "id": "1261335549215989760",
+              "start": 13,
+              "username": "Polymarket"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129782063289229794",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129724736443916510",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @joeblau: @Polymarket We lost Buffett and Munger\nWe got Clav and Pump"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "266560098",
+        "conversation_id": "2129718528983080980",
+        "created_at": "2026-12-06T23:48:40.000Z",
+        "display_text_range": [
+          12,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T00:48:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129724736443916510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1261335549215989760",
+              "start": 0,
+              "username": "Polymarket"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129724736443916510",
+        "in_reply_to_user_id": "1261335549215989760",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 24076,
+          "like_count": 889,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129718528983080980",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Polymarket We lost Buffett and Munger\nWe got Clav and Pump"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2129782063289229794",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1802,
+          "following_count": 358,
+          "like_count": 5034,
+          "listed_count": 2,
+          "media_count": 803,
+          "tweet_count": 5252
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-03-15T12:39:41.000Z",
+        "description": "@bloxwap is the easiest way to trade.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 8,
+                "start": 0,
+                "username": "bloxwap"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bloxwap.com/r/JOEBLAU",
+                "end": 23,
+                "expanded_url": "https://bloxwap.com/r/JOEBLAU",
+                "start": 0,
+                "url": "https://t.co/xbi9TdaryH"
+              }
+            ]
+          }
+        },
+        "id": "266560098",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2129768026656715093",
+        "name": "Joe Blau",
+        "pinned_tweet_id": "2116347756138856734",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/266560098/1790290908",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093079233644077056/ybD-JAVP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8723,
+          "following_count": 977,
+          "like_count": 13333,
+          "listed_count": 95,
+          "media_count": 1449,
+          "tweet_count": 9050
+        },
+        "url": "https://t.co/xbi9TdaryH",
+        "username": "joeblau",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-15T16:40:13.000Z",
+        "description": "The World's Largest Prediction Market. Trade politics, news, crypto, sports, & more. Available in the US: https://t.co/gZvEnIqUQy - DM @PolymarketHelp for support",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 150,
+                "start": 135,
+                "username": "PolymarketHelp"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "polymarket.us",
+                "end": 129,
+                "expanded_url": "https://polymarket.us",
+                "start": 106,
+                "url": "https://t.co/gZvEnIqUQy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "polymarket.com",
+                "end": 23,
+                "expanded_url": "https://polymarket.com",
+                "start": 0,
+                "url": "https://t.co/EAc2DPKt0X"
+              }
+            ]
+          }
+        },
+        "id": "1261335549215989760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129778886150119661",
+        "name": "Polymarket",
+        "pinned_tweet_id": "2118025521539977667",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1261335549215989760/1773844633",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2106335,
+          "following_count": 5640,
+          "like_count": 94203,
+          "listed_count": 7722,
+          "media_count": 7219,
+          "tweet_count": 48534
+        },
+        "url": "https://t.co/EAc2DPKt0X",
+        "username": "Polymarket",
+        "verified": true,
+        "verified_type": "business",
+        "withheld": {
+          "country_codes": [
+            "IN"
+          ]
+        }
+      }
+    ]
+  }
+}

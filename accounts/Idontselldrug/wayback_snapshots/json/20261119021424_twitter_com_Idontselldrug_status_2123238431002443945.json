@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2123003997736882335",
+    "created_at": "2026-11-19T02:14:24.000Z",
+    "display_text_range": [
+      9,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T03:14:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123238431002443945"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1085791168040861696",
+          "start": 0,
+          "username": "sezrijo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123238431002443945",
+    "in_reply_to_user_id": "1085791168040861696",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123003997736882335",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sezrijo 羡慕mythos"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123003991487283200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZs4dFWAAAKsik.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123003991474749440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZs4dCWwAAjN55.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2123003997736882335",
+        "created_at": "2026-11-19T02:14:24.000Z",
+        "display_text_range": [
+          9,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:14:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123238431002443945"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1085791168040861696",
+              "start": 0,
+              "username": "sezrijo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123238431002443945",
+        "in_reply_to_user_id": "1085791168040861696",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123003997736882335",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sezrijo 羡慕mythos"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123003991487283200",
+            "3_2123003991474749440"
+          ]
+        },
+        "author_id": "1085791168040861696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123003997736882335",
+        "created_at": "2026-11-18T10:42:51.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:42:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123003997736882335"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yo1uNVwIvG",
+              "end": 30,
+              "expanded_url": "https://x.com/sezrijo/status/2123003997736882335/photo/1",
+              "media_key": "3_2123003991487283200",
+              "start": 7,
+              "url": "https://t.co/yo1uNVwIvG"
+            },
+            {
+              "display_url": "pic.x.com/yo1uNVwIvG",
+              "end": 30,
+              "expanded_url": "https://x.com/sezrijo/status/2123003997736882335/photo/2",
+              "media_key": "3_2123003991474749440",
+              "start": 7,
+              "url": "https://t.co/yo1uNVwIvG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123003997736882335",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123003991487283200"
+          },
+          {
+            "media_key": "3_2123003991474749440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 850,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我擁有世界。 https://t.co/yo1uNVwIvG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2123238431002443945",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 359,
+          "like_count": 4899,
+          "listed_count": 1,
+          "media_count": 791,
+          "tweet_count": 5114
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-17T06:49:22.000Z",
+        "description": "I’m a quantitative researcher.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/pre_yoyogi",
+                "end": 23,
+                "expanded_url": "https://t.me/pre_yoyogi",
+                "start": 0,
+                "url": "https://t.co/O1oIftDd2n"
+              }
+            ]
+          }
+        },
+        "id": "1085791168040861696",
+        "is_identity_verified": true,
+        "location": "London, England",
+        "most_recent_tweet_id": "2123017071495721275",
+        "name": "🎲",
+        "pinned_tweet_id": "1990327332012425418",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1085791168040861696/1738706566",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950291540745572352/Usckxa0p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2706,
+          "following_count": 942,
+          "like_count": 15102,
+          "listed_count": 2,
+          "media_count": 1207,
+          "tweet_count": 6923
+        },
+        "url": "https://t.co/O1oIftDd2n",
+        "username": "sezrijo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116865624651497472"
+      ],
+      "media_source_tweet_id": [
+        "2116865709540036929"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2117072066352669109",
+    "created_at": "2026-11-02T01:51:28.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T02:51:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117072066352669109"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2030163894103379968",
+          "start": 3,
+          "username": "arab3638"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ds3sCfWNig",
+          "end": 83,
+          "expanded_url": "https://x.com/arab3638/status/2116865709540036929/video/1",
+          "media_key": "13_2116865624651497472",
+          "start": 60,
+          "url": "https://t.co/ds3sCfWNig"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117072066352669109",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2116865624651497472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5408
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116865709540036929",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @arab3638: When I’m enjoying Sunday and it reaches 5-8pm https://t.co/ds3sCfWNig"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8900,
+        "height": 410,
+        "media_key": "13_2116865624651497472",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116865624651497472/img/D6P0ippbLdOXDSah.jpg",
+        "public_metrics": {
+          "view_count": 201930
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116865624651497472/vid/avc1/474x270/PeANIvgCyMwFEvJ8.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116865624651497472/vid/avc1/720x410/t9wfFM8U5GMzOsGp.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116865624651497472/pl/htE-1krXn2I4-gnO.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116865624651497472"
+          ],
+          "media_source_tweet_id": [
+            "2116865709540036929"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2117072066352669109",
+        "created_at": "2026-11-02T01:51:28.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T02:51:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117072066352669109"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2030163894103379968",
+              "start": 3,
+              "username": "arab3638"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ds3sCfWNig",
+              "end": 83,
+              "expanded_url": "https://x.com/arab3638/status/2116865709540036929/video/1",
+              "media_key": "13_2116865624651497472",
+              "start": 60,
+              "url": "https://t.co/ds3sCfWNig"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117072066352669109",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116865624651497472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5408
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116865709540036929",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @arab3638: When I’m enjoying Sunday and it reaches 5-8pm https://t.co/ds3sCfWNig"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116865624651497472"
+          ]
+        },
+        "author_id": "2030163894103379968",
+        "conversation_id": "2116865709540036929",
+        "created_at": "2026-11-01T12:11:29.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T13:11:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116865709540036929"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ds3sCfWNig",
+              "end": 69,
+              "expanded_url": "https://x.com/arab3638/status/2116865709540036929/video/1",
+              "media_key": "13_2116865624651497472",
+              "start": 46,
+              "url": "https://t.co/ds3sCfWNig"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116865709540036929",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116865624651497472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 938,
+          "impression_count": 510208,
+          "like_count": 55961,
+          "quote_count": 89,
+          "reply_count": 19,
+          "retweet_count": 5424
+        },
+        "reply_settings": "everyone",
+        "text": "When I’m enjoying Sunday and it reaches 5-8pm https://t.co/ds3sCfWNig"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2117072066352669109",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1725,
+          "following_count": 354,
+          "like_count": 4653,
+          "listed_count": 0,
+          "media_count": 759,
+          "tweet_count": 4898
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-07T06:09:41.000Z",
+        "description": "86111",
+        "id": "2030163894103379968",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117043717987340652",
+        "name": "Chris",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070265711243456512/FVV-4buO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1494,
+          "following_count": 549,
+          "like_count": 9625,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 12072
+        },
+        "url": "",
+        "username": "arab3638",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

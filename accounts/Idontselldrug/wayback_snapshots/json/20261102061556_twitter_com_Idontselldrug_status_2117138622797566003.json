@@ -1,0 +1,199 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117121427400998912"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2117138622797566003",
+    "created_at": "2026-11-02T06:15:56.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T07:15:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117138622797566003"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/8muKWkMrdz",
+          "end": 151,
+          "expanded_url": "https://x.com/Idontselldrug/status/2117138622797566003/photo/1",
+          "media_key": "3_2117121427400998912",
+          "start": 128,
+          "url": "https://t.co/8muKWkMrdz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117138622797566003",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117121427400998912"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我草我好难受啊 我本来以为是我躯体化了或者累着了 我现在感觉我是得新冠了还是什么东西 一直昏睡 起床手脚冰凉\n\n下午我看完医生回来直接睡着了 结果有人报假警 整栋楼都是警报声 所有人都跑出来了 来了三五辆消防车 最后晶哥把一个人拷走了 可能那就是报假警的 https://t.co/8muKWkMrdz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2117121427400998912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGGuKKawAASQpQ.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117121427400998912"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2117138622797566003",
+        "created_at": "2026-11-02T06:15:56.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:15:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117138622797566003"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8muKWkMrdz",
+              "end": 151,
+              "expanded_url": "https://x.com/Idontselldrug/status/2117138622797566003/photo/1",
+              "media_key": "3_2117121427400998912",
+              "start": 128,
+              "url": "https://t.co/8muKWkMrdz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117138622797566003",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117121427400998912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我草我好难受啊 我本来以为是我躯体化了或者累着了 我现在感觉我是得新冠了还是什么东西 一直昏睡 起床手脚冰凉\n\n下午我看完医生回来直接睡着了 结果有人报假警 整栋楼都是警报声 所有人都跑出来了 来了三五辆消防车 最后晶哥把一个人拷走了 可能那就是报假警的 https://t.co/8muKWkMrdz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2117138622797566003",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1724,
+          "following_count": 354,
+          "like_count": 4656,
+          "listed_count": 0,
+          "media_count": 760,
+          "tweet_count": 4899
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

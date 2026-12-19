@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123580402434519040"
+      ],
+      "media_source_tweet_id": [
+        "2123580414828904785"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2123638564265353457",
+    "created_at": "2026-11-20T04:44:23.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T05:44:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123638564265353457"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2072731571673833472",
+          "start": 3,
+          "username": "Kedr_bit"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Cpw8jmErO0",
+          "end": 84,
+          "expanded_url": "https://x.com/Kedr_bit/status/2123580414828904785/photo/1",
+          "media_key": "3_2123580402434519040",
+          "start": 61,
+          "url": "https://t.co/Cpw8jmErO0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123638564265353457",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2123580402434519040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 62
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123580414828904785",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kedr_bit: Press the button. Press. Press it. \nPerish it. https://t.co/Cpw8jmErO0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123580402434519040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXh5H_MXMAAQzs6.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123580402434519040"
+          ],
+          "media_source_tweet_id": [
+            "2123580414828904785"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2123638564265353457",
+        "created_at": "2026-11-20T04:44:23.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T05:44:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123638564265353457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2072731571673833472",
+              "start": 3,
+              "username": "Kedr_bit"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Cpw8jmErO0",
+              "end": 84,
+              "expanded_url": "https://x.com/Kedr_bit/status/2123580414828904785/photo/1",
+              "media_key": "3_2123580402434519040",
+              "start": 61,
+              "url": "https://t.co/Cpw8jmErO0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123638564265353457",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2123580402434519040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 62
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123580414828904785",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kedr_bit: Press the button. Press. Press it. \nPerish it. https://t.co/Cpw8jmErO0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123580402434519040"
+          ]
+        },
+        "author_id": "2072731571673833472",
+        "conversation_id": "2123580414828904785",
+        "created_at": "2026-11-20T00:53:19.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T01:53:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123580414828904785"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Cpw8jmErO0",
+              "end": 70,
+              "expanded_url": "https://x.com/Kedr_bit/status/2123580414828904785/photo/1",
+              "media_key": "3_2123580402434519040",
+              "start": 47,
+              "url": "https://t.co/Cpw8jmErO0"
+            },
+            {
+              "display_url": "x.com/ryanvogel/stat…",
+              "end": 94,
+              "expanded_url": "https://twitter.com/ryanvogel/status/2123097579537797281",
+              "start": 71,
+              "url": "https://t.co/GOecn4k9aH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123580414828904785",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2123580402434519040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 222,
+          "impression_count": 15730,
+          "like_count": 970,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 62
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123097579537797281",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Press the button. Press. Press it. \nPerish it. https://t.co/Cpw8jmErO0 https://t.co/GOecn4k9aH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2123638564265353457",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1757,
+          "following_count": 360,
+          "like_count": 4915,
+          "listed_count": 1,
+          "media_count": 792,
+          "tweet_count": 5142
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-02T17:21:08.000Z",
+        "description": "all my art is made by me.\nI enjoy the TEXT generative part of AI.\n^ My artwork is not AI assisted.\nmy TikTok is kedr.bit",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/SFDkdKXj3d",
+                "end": 23,
+                "expanded_url": "https://discord.gg/SFDkdKXj3d",
+                "start": 0,
+                "url": "https://t.co/Bf0QDF8719"
+              }
+            ]
+          }
+        },
+        "id": "2072731571673833472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123580414828904785",
+        "name": "Kedr",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072731571673833472/1794141713",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082478120808960000/XaAmBLp-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1797,
+          "following_count": 49,
+          "like_count": 714,
+          "listed_count": 1,
+          "media_count": 80,
+          "tweet_count": 398
+        },
+        "url": "https://t.co/Bf0QDF8719",
+        "username": "Kedr_bit",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

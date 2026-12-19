@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2117200672466895006",
+    "created_at": "2026-11-03T03:41:05.000Z",
+    "display_text_range": [
+      12,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T04:41:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117462039316873434"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2059995305538621440",
+          "start": 0,
+          "username": "yumeng0721"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117462039316873434",
+    "in_reply_to_user_id": "2059995305538621440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117200672466895006",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yumeng0721 这就是黛丽新啊，我小时候就吃过这个，好像洋人自己都不吃这玩意，专门出口给老中老印吃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2117200672466895006",
+        "created_at": "2026-11-03T03:41:05.000Z",
+        "display_text_range": [
+          12,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T04:41:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117462039316873434"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2059995305538621440",
+              "start": 0,
+              "username": "yumeng0721"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117462039316873434",
+        "in_reply_to_user_id": "2059995305538621440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117200672466895006",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yumeng0721 这就是黛丽新啊，我小时候就吃过这个，好像洋人自己都不吃这玩意，专门出口给老中老印吃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059995305538621440",
+        "conversation_id": "2117200672466895006",
+        "created_at": "2026-11-02T10:22:30.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T11:22:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117200672466895006"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117200672466895006",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 802,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "欧洲药品管理局（EMA）将审查灵北制药公司生产的抗抑郁和抗焦虑药物Deanxit，此前有报道称该药出现严重副作用。\n\n委员会表示，此次审查的起因是比利时药品管理局在2024年至2026年间收到了23起关于严重副作用的自发报告。\n后文↓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2117462039316873434",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1723,
+          "following_count": 354,
+          "like_count": 4669,
+          "listed_count": 0,
+          "media_count": 760,
+          "tweet_count": 4913
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-28T13:49:39.000Z",
+        "description": "玩乐，性爱与嗑药。新精神活性物質（NPS）及藥物，神經保護試劑研究。精神分析創作。孤岛频道https://t.co/CiJSCHCPXQ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Guisland",
+                "end": 68,
+                "expanded_url": "http://t.me/Guisland",
+                "start": 45,
+                "url": "https://t.co/CiJSCHCPXQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Hazardouschemi…",
+                "end": 23,
+                "expanded_url": "https://t.me/Hazardouschemicals",
+                "start": 0,
+                "url": "https://t.co/7RQhjFuhjP"
+              }
+            ]
+          }
+        },
+        "id": "2059995305538621440",
+        "is_identity_verified": false,
+        "location": "彼境之方",
+        "most_recent_tweet_id": "2117461250745708792",
+        "name": "Meng",
+        "pinned_tweet_id": "2113128461724504238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059995305538621440/1792464903",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059996427330473984/N9hfl1U5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 667,
+          "following_count": 258,
+          "like_count": 947,
+          "listed_count": 2,
+          "media_count": 73,
+          "tweet_count": 152
+        },
+        "url": "https://t.co/7RQhjFuhjP",
+        "username": "yumeng0721",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

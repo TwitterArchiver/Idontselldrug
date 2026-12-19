@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111362816938737664"
+      ],
+      "media_source_tweet_id": [
+        "2111362867605975486"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2111501374378967413",
+    "created_at": "2026-10-17T16:55:32.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:55:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111501374378967413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1671703111923302400",
+          "start": 3,
+          "username": "rajput_mangral"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3os7PijTF6",
+          "end": 43,
+          "expanded_url": "https://x.com/rajput_mangral/status/2111362867605975486/video/1",
+          "media_key": "13_2111362816938737664",
+          "start": 20,
+          "url": "https://t.co/3os7PijTF6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111501374378967413",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2111362816938737664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 574
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111362867605975486",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rajput_mangral: https://t.co/3os7PijTF6"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16368,
+        "height": 1920,
+        "media_key": "13_2111362816938737664",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111362816938737664/img/53Fn8vnmQ8J9spXP.jpg",
+        "public_metrics": {
+          "view_count": 52390
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111362816938737664/vid/avc1/320x568/-IP_UbPqZuRw9m3n.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111362816938737664/vid/avc1/480x852/WTuIl0WUtA1oeSwu.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111362816938737664/vid/avc1/1080x1920/GbwqVVAe01LlKlzQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111362816938737664/pl/j9kUwJOkYzIhdQZX.m3u8?v=3e1"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111362816938737664/vid/avc1/720x1280/bwdUskLw1mdEPmc7.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111362816938737664"
+          ],
+          "media_source_tweet_id": [
+            "2111362867605975486"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2111501374378967413",
+        "created_at": "2026-10-17T16:55:32.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:55:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111501374378967413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1671703111923302400",
+              "start": 3,
+              "username": "rajput_mangral"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3os7PijTF6",
+              "end": 43,
+              "expanded_url": "https://x.com/rajput_mangral/status/2111362867605975486/video/1",
+              "media_key": "13_2111362816938737664",
+              "start": 20,
+              "url": "https://t.co/3os7PijTF6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111501374378967413",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2111362816938737664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 574
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111362867605975486",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rajput_mangral: https://t.co/3os7PijTF6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111362816938737664"
+          ]
+        },
+        "author_id": "1671703111923302400",
+        "conversation_id": "2111362867605975486",
+        "created_at": "2026-10-17T07:45:09.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:45:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111362867605975486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3os7PijTF6",
+              "end": 23,
+              "expanded_url": "https://x.com/rajput_mangral/status/2111362867605975486/video/1",
+              "media_key": "13_2111362816938737664",
+              "start": 0,
+              "url": "https://t.co/3os7PijTF6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111362867605975486",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2111362816938737664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1510,
+          "impression_count": 95582,
+          "like_count": 7073,
+          "quote_count": 10,
+          "reply_count": 29,
+          "retweet_count": 574
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/3os7PijTF6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2111501374378967413",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1694,
+          "following_count": 356,
+          "like_count": 4384,
+          "listed_count": 0,
+          "media_count": 729,
+          "tweet_count": 4712
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-22T02:14:22.000Z",
+        "description": "منگرال راجگانِ کوٹلی و پونچھ\nPindiwal | Mangral Rajput | Pothwari\nPanjabi",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "open.spotify.com/playlist/5bGuW…",
+                "end": 23,
+                "expanded_url": "https://open.spotify.com/playlist/5bGuWNJQmQ4cMJJElYkqDE?si=5xPN0e_-SPi_CRxg-_xZsw&pi=eVzBmkLgSeifc",
+                "start": 0,
+                "url": "https://t.co/8QtuljpqEv"
+              }
+            ]
+          }
+        },
+        "id": "1671703111923302400",
+        "is_identity_verified": false,
+        "location": "Potohar, Panjab",
+        "most_recent_tweet_id": "2111463336412090642",
+        "name": "BawaQadra333🇰🇮",
+        "pinned_tweet_id": "1987513599141597362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671703111923302400/1782151663",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1937438201058099201/peDTOCm7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1862,
+          "following_count": 2845,
+          "like_count": 185151,
+          "listed_count": 5,
+          "media_count": 2693,
+          "tweet_count": 31025
+        },
+        "url": "https://t.co/8QtuljpqEv",
+        "username": "rajput_mangral",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

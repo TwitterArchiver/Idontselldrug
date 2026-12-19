@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118199511289896960"
+      ],
+      "media_source_tweet_id": [
+        "2118199515358560490"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2118511917459517903",
+    "created_at": "2026-11-06T01:12:55.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T02:12:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118511917459517903"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2117002224454799361",
+          "start": 3,
+          "username": "assimilationofu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AJFshAoTR1",
+          "end": 92,
+          "expanded_url": "https://x.com/assimilationofu/status/2118199515358560490/photo/1",
+          "media_key": "3_2118199511289896960",
+          "start": 69,
+          "url": "https://t.co/AJFshAoTR1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118511917459517903",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2118199511289896960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6475
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118199515358560490",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @assimilationofu: me opening twitter to complain about everything https://t.co/AJFshAoTR1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 608,
+        "media_key": "3_2118199511289896960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVbO5nXIAAZuJQ.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118199511289896960"
+          ],
+          "media_source_tweet_id": [
+            "2118199515358560490"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2118511917459517903",
+        "created_at": "2026-11-06T01:12:55.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T02:12:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118511917459517903"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2117002224454799361",
+              "start": 3,
+              "username": "assimilationofu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AJFshAoTR1",
+              "end": 92,
+              "expanded_url": "https://x.com/assimilationofu/status/2118199515358560490/photo/1",
+              "media_key": "3_2118199511289896960",
+              "start": 69,
+              "url": "https://t.co/AJFshAoTR1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118511917459517903",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118199511289896960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6475
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118199515358560490",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @assimilationofu: me opening twitter to complain about everything https://t.co/AJFshAoTR1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118199511289896960"
+          ]
+        },
+        "author_id": "2117002224454799361",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2118199515358560490",
+        "created_at": "2026-11-05T04:31:33.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T05:31:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118199515358560490"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AJFshAoTR1",
+              "end": 71,
+              "expanded_url": "https://x.com/assimilationofu/status/2118199515358560490/photo/1",
+              "media_key": "3_2118199511289896960",
+              "start": 48,
+              "url": "https://t.co/AJFshAoTR1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118199515358560490",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118199511289896960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 990,
+          "impression_count": 225719,
+          "like_count": 33674,
+          "quote_count": 48,
+          "reply_count": 9,
+          "retweet_count": 6475
+        },
+        "reply_settings": "everyone",
+        "text": "me opening twitter to complain about everything https://t.co/AJFshAoTR1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2118511917459517903",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1723,
+          "following_count": 357,
+          "like_count": 4708,
+          "listed_count": 0,
+          "media_count": 763,
+          "tweet_count": 4937
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-01T21:18:52.000Z",
+        "description": "⠀⠀⠀᭥ cassian ۪. ⠀⠀ 5teen ⠀⠀ —⠀⠀ stupid rotting boy⠀⁔⠀ndni ifb⠀⠀— ⠀⠀ not new, relapsed ♡",
+        "id": "2117002224454799361",
+        "is_identity_verified": false,
+        "location": "ANDRE SAY SOMETHING ANDRE",
+        "most_recent_tweet_id": "2118352072156262682",
+        "name": "𑣲┆andreW2002 of ykwtwt ˚. ⋆ֹ",
+        "pinned_tweet_id": "2117313340443951140",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2117002224454799361/1793571310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117017492644073472/eIwcApEF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114,
+          "following_count": 134,
+          "like_count": 424,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 263
+        },
+        "url": "",
+        "username": "assimilationofu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

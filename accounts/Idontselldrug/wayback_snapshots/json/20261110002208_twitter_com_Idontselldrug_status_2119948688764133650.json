@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2119948688764133650",
+    "created_at": "2026-11-10T00:22:08.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T01:22:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119948688764133650"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "20560199",
+          "start": 3,
+          "username": "timo_rf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119948688764133650",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7590
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119604402164256843",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @timo_rf: JENSEN! THATS NOT WHAT WE MEANT BY CHINESE MODELS!!!!!!!"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2119948688764133650",
+        "created_at": "2026-11-10T00:22:08.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:22:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119948688764133650"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "20560199",
+              "start": 3,
+              "username": "timo_rf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119948688764133650",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7590
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119604402164256843",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @timo_rf: JENSEN! THATS NOT WHAT WE MEANT BY CHINESE MODELS!!!!!!!"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "20560199",
+        "conversation_id": "2119604402164256843",
+        "created_at": "2026-11-09T01:34:04.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T02:34:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119604402164256843"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119604402164256843",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4598,
+          "impression_count": 2435125,
+          "like_count": 114131,
+          "quote_count": 658,
+          "reply_count": 544,
+          "retweet_count": 7590
+        },
+        "reply_settings": "everyone",
+        "text": "JENSEN! THATS NOT WHAT WE MEANT BY CHINESE MODELS!!!!!!!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2119948688764133650",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1727,
+          "following_count": 357,
+          "like_count": 4763,
+          "listed_count": 0,
+          "media_count": 770,
+          "tweet_count": 4981
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-02-11T00:27:47.000Z",
+        "description": "permanent blunderclass || software+infra guy ||💍 @mollllyyy_1 || 👦🏻👦🏼👶🏼 || ✝️ || all RTs are accidental || https://t.co/bc4fCK22gc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 49,
+                "username": "mollllyyy_1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "benefitly.fyi",
+                "end": 130,
+                "expanded_url": "http://benefitly.fyi",
+                "start": 107,
+                "url": "https://t.co/bc4fCK22gc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "timo.gg",
+                "end": 23,
+                "expanded_url": "http://timo.gg",
+                "start": 0,
+                "url": "https://t.co/AASi4zMYP4"
+              }
+            ]
+          }
+        },
+        "id": "20560199",
+        "is_identity_verified": true,
+        "location": "ad caelum",
+        "most_recent_tweet_id": "2119947098410094953",
+        "name": "timo",
+        "pinned_tweet_id": "2119604402164256843",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/20560199/1617924813",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104817414454267904/zGzfkvvh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4011,
+          "following_count": 1696,
+          "like_count": 83960,
+          "listed_count": 20,
+          "media_count": 1620,
+          "tweet_count": 12618
+        },
+        "url": "https://t.co/AASi4zMYP4",
+        "username": "timo_rf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

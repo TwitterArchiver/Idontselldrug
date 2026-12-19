@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129264641939574784"
+      ],
+      "media_source_tweet_id": [
+        "2129264657269756231"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2129496078450069809",
+    "created_at": "2026-12-06T08:40:03.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T09:40:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129496078450069809"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1938920262038409216",
+          "start": 3,
+          "username": "Elden_to"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FnA48EOtV9",
+          "end": 37,
+          "expanded_url": "https://x.com/Elden_to/status/2129264657269756231/video/1",
+          "media_key": "13_2129264641939574784",
+          "start": 14,
+          "url": "https://t.co/FnA48EOtV9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129496078450069809",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2129264641939574784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1733
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129264657269756231",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Elden_to: https://t.co/FnA48EOtV9"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4350,
+        "height": 442,
+        "media_key": "13_2129264641939574784",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129264641939574784/img/5mu-ZcLFjslJad3p.jpg",
+        "public_metrics": {
+          "view_count": 93425
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129264641939574784/vid/avc1/520x270/790qW7RoR1qBSVYK.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129264641939574784/vid/avc1/854x442/iomOZ02RMnGronyQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129264641939574784/pl/D4_DJN9luOrjiAI-.m3u8"
+          }
+        ],
+        "width": 854
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129264641939574784"
+          ],
+          "media_source_tweet_id": [
+            "2129264657269756231"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2129496078450069809",
+        "created_at": "2026-12-06T08:40:03.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:40:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129496078450069809"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1938920262038409216",
+              "start": 3,
+              "username": "Elden_to"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FnA48EOtV9",
+              "end": 37,
+              "expanded_url": "https://x.com/Elden_to/status/2129264657269756231/video/1",
+              "media_key": "13_2129264641939574784",
+              "start": 14,
+              "url": "https://t.co/FnA48EOtV9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129496078450069809",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2129264641939574784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1733
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129264657269756231",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Elden_to: https://t.co/FnA48EOtV9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129264641939574784"
+          ]
+        },
+        "author_id": "1938920262038409216",
+        "conversation_id": "2129264657269756231",
+        "created_at": "2026-12-05T17:20:28.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T18:20:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129264657269756231"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FnA48EOtV9",
+              "end": 23,
+              "expanded_url": "https://x.com/Elden_to/status/2129264657269756231/video/1",
+              "media_key": "13_2129264641939574784",
+              "start": 0,
+              "url": "https://t.co/FnA48EOtV9"
+            },
+            {
+              "display_url": "x.com/MakiTheSalafi/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/MakiTheSalafi/status/2129247885824839910",
+              "start": 24,
+              "url": "https://t.co/mN4q33vkgo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129264657269756231",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2129264641939574784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1193,
+          "impression_count": 188857,
+          "like_count": 26435,
+          "quote_count": 8,
+          "reply_count": 28,
+          "retweet_count": 1733
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129247885824839910",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/FnA48EOtV9 https://t.co/mN4q33vkgo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2129496078450069809",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1803,
+          "following_count": 358,
+          "like_count": 5030,
+          "listed_count": 2,
+          "media_count": 803,
+          "tweet_count": 5246
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-28T11:20:57.000Z",
+        "description": "☸️\nAs long as I am alive there are infinite chances\n– Monkey D Luffy",
+        "id": "1938920262038409216",
+        "is_identity_verified": false,
+        "location": "Elbaf",
+        "most_recent_tweet_id": "2129475208796942592",
+        "name": "Liberator",
+        "pinned_tweet_id": "2052923978692571415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938920262038409216/1778581897",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043008697648189441/iKrQN37q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2220,
+          "following_count": 194,
+          "like_count": 3912,
+          "listed_count": 6,
+          "media_count": 836,
+          "tweet_count": 4048
+        },
+        "url": "",
+        "username": "Elden_to",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

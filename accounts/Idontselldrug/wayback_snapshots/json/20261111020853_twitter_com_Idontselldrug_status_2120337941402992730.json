@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120337938139561985"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2120337941402992730",
+    "created_at": "2026-11-11T02:08:53.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T03:08:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120337941402992730"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/tXh8WjY1X3",
+          "end": 27,
+          "expanded_url": "https://x.com/Idontselldrug/status/2120337941402992730/photo/1",
+          "media_key": "3_2120337938139561985",
+          "start": 4,
+          "url": "https://t.co/tXh8WjY1X3"
+        },
+        {
+          "display_url": "x.com/Idontselldrug/…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/Idontselldrug/status/2120323213347508590",
+          "start": 28,
+          "url": "https://t.co/rriaePeZQz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120337941402992730",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120337938139561985"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120323213347508590",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哦对了 https://t.co/tXh8WjY1X3 https://t.co/rriaePeZQz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120337938139561985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWz0HuaXwAEC4tJ.jpg",
+        "width": 1536
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2120323177473564673",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzmsipW4AE_CrQ.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2120323185946058752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzmtCNW4AANTGS.jpg",
+        "width": 4000
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2120323194645045249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzmtinW4AE-exP.jpg",
+        "width": 3000
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2120323205197922304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzmuJ7XAAA2XnU.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120337938139561985"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2120337941402992730",
+        "created_at": "2026-11-11T02:08:53.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T03:08:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120337941402992730"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tXh8WjY1X3",
+              "end": 27,
+              "expanded_url": "https://x.com/Idontselldrug/status/2120337941402992730/photo/1",
+              "media_key": "3_2120337938139561985",
+              "start": 4,
+              "url": "https://t.co/tXh8WjY1X3"
+            },
+            {
+              "display_url": "x.com/Idontselldrug/…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/Idontselldrug/status/2120323213347508590",
+              "start": 28,
+              "url": "https://t.co/rriaePeZQz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120337941402992730",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120337938139561985"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120323213347508590",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哦对了 https://t.co/tXh8WjY1X3 https://t.co/rriaePeZQz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120323177473564673",
+            "3_2120323185946058752",
+            "3_2120323194645045249",
+            "3_2120323205197922304"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2120323213347508590",
+        "created_at": "2026-11-11T01:10:22.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:10:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120323213347508590"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/keJLmSXGLJ",
+              "end": 151,
+              "expanded_url": "https://x.com/Idontselldrug/status/2120323213347508590/photo/1",
+              "media_key": "3_2120323177473564673",
+              "start": 128,
+              "url": "https://t.co/keJLmSXGLJ"
+            },
+            {
+              "display_url": "pic.x.com/keJLmSXGLJ",
+              "end": 151,
+              "expanded_url": "https://x.com/Idontselldrug/status/2120323213347508590/photo/1",
+              "media_key": "3_2120323185946058752",
+              "start": 128,
+              "url": "https://t.co/keJLmSXGLJ"
+            },
+            {
+              "display_url": "pic.x.com/keJLmSXGLJ",
+              "end": 151,
+              "expanded_url": "https://x.com/Idontselldrug/status/2120323213347508590/photo/1",
+              "media_key": "3_2120323194645045249",
+              "start": 128,
+              "url": "https://t.co/keJLmSXGLJ"
+            },
+            {
+              "display_url": "pic.x.com/keJLmSXGLJ",
+              "end": 151,
+              "expanded_url": "https://x.com/Idontselldrug/status/2120323213347508590/photo/1",
+              "media_key": "3_2120323205197922304",
+              "start": 128,
+              "url": "https://t.co/keJLmSXGLJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120323213347508590",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120323177473564673"
+          },
+          {
+            "media_key": "3_2120323185946058752"
+          },
+          {
+            "media_key": "3_2120323194645045249"
+          },
+          {
+            "media_key": "3_2120323205197922304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 165,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我再一次被加拿大对毒品的宽容震惊了\n今天来到了多伦多的博物馆参观迷幻药的展览，在这里，仍在销售的地下品牌被拿出来展览，也有迷幻艺术画的展出。最后有一面墙让观众写下自己的观后感，不出意外的成为了毒虫的留言板。\n\n我很荣幸能参观这个展览，在中国这是不可想象的 https://t.co/keJLmSXGLJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2120337941402992730",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1730,
+          "following_count": 358,
+          "like_count": 4784,
+          "listed_count": 1,
+          "media_count": 779,
+          "tweet_count": 5009
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

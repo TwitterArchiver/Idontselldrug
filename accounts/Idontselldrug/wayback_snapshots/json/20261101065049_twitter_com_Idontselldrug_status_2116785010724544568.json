@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116767648151117824",
+        "3_2116767648155369472"
+      ],
+      "media_source_tweet_id": [
+        "2116767653243072624",
+        "2116767653243072624"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2116785010724544568",
+    "created_at": "2026-11-01T06:50:49.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T07:50:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116785010724544568"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1228832425503084546",
+          "start": 3,
+          "username": "Aryx3D"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AyigYSpEDj",
+          "end": 67,
+          "expanded_url": "https://x.com/Aryx3D/status/2116767653243072624/photo/1",
+          "media_key": "3_2116767648151117824",
+          "start": 44,
+          "url": "https://t.co/AyigYSpEDj"
+        },
+        {
+          "display_url": "pic.x.com/AyigYSpEDj",
+          "end": 67,
+          "expanded_url": "https://x.com/Aryx3D/status/2116767653243072624/photo/1",
+          "media_key": "3_2116767648155369472",
+          "start": 44,
+          "url": "https://t.co/AyigYSpEDj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116785010724544568",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2116767648151117824"
+      },
+      {
+        "media_key": "3_2116767648155369472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116767653243072624",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Aryx3D: ?????????? other gems from this https://t.co/AyigYSpEDj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 99,
+        "media_key": "3_2116767648151117824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWBE9fwWIAARpWQ.jpg",
+        "width": 348
+      },
+      {
+        "height": 128,
+        "media_key": "3_2116767648155369472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWBE9fxXAAAW_R3.jpg",
+        "width": 542
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116767648151117824",
+            "3_2116767648155369472"
+          ],
+          "media_source_tweet_id": [
+            "2116767653243072624",
+            "2116767653243072624"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2116785010724544568",
+        "created_at": "2026-11-01T06:50:49.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T07:50:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116785010724544568"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1228832425503084546",
+              "start": 3,
+              "username": "Aryx3D"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AyigYSpEDj",
+              "end": 67,
+              "expanded_url": "https://x.com/Aryx3D/status/2116767653243072624/photo/1",
+              "media_key": "3_2116767648151117824",
+              "start": 44,
+              "url": "https://t.co/AyigYSpEDj"
+            },
+            {
+              "display_url": "pic.x.com/AyigYSpEDj",
+              "end": 67,
+              "expanded_url": "https://x.com/Aryx3D/status/2116767653243072624/photo/1",
+              "media_key": "3_2116767648155369472",
+              "start": 44,
+              "url": "https://t.co/AyigYSpEDj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116785010724544568",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2116767648151117824"
+          },
+          {
+            "media_key": "3_2116767648155369472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116767653243072624",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Aryx3D: ?????????? other gems from this https://t.co/AyigYSpEDj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116767648151117824",
+            "3_2116767648155369472"
+          ]
+        },
+        "author_id": "1228832425503084546",
+        "conversation_id": "2116691634884936175",
+        "created_at": "2026-11-01T05:41:50.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T06:41:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116767653243072624"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AyigYSpEDj",
+              "end": 55,
+              "expanded_url": "https://x.com/Aryx3D/status/2116767653243072624/photo/1",
+              "media_key": "3_2116767648151117824",
+              "start": 32,
+              "url": "https://t.co/AyigYSpEDj"
+            },
+            {
+              "display_url": "pic.x.com/AyigYSpEDj",
+              "end": 55,
+              "expanded_url": "https://x.com/Aryx3D/status/2116767653243072624/photo/1",
+              "media_key": "3_2116767648155369472",
+              "start": 32,
+              "url": "https://t.co/AyigYSpEDj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116767653243072624",
+        "in_reply_to_user_id": "1228832425503084546",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2116767648151117824"
+          },
+          {
+            "media_key": "3_2116767648155369472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 3153,
+          "like_count": 182,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116691634884936175",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "?????????? other gems from this https://t.co/AyigYSpEDj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2116785010724544568",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1726,
+          "following_count": 355,
+          "like_count": 4638,
+          "listed_count": 0,
+          "media_count": 759,
+          "tweet_count": 4893
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-16T00:04:22.000Z",
+        "description": "English autist and 3D artist | Big fan of military aviation - 🏴󠁧󠁢󠁥󠁮󠁧󠁿💛🇺🇦🇮🇷 | I also mod nuclear option :) - pfp by glorifiednugget",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "aryx3d.artstation.com",
+                "end": 23,
+                "expanded_url": "http://aryx3d.artstation.com",
+                "start": 0,
+                "url": "https://t.co/7NkOMdJujj"
+              }
+            ]
+          }
+        },
+        "id": "1228832425503084546",
+        "is_identity_verified": false,
+        "location": "🏴󠁧󠁢󠁥󠁮󠁧󠁿Newcastle",
+        "most_recent_tweet_id": "2116773811513172174",
+        "name": "Aryx3D",
+        "pinned_tweet_id": "2033211580259676308",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1228832425503084546/1792629729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109476880495640576/1PbcQm-X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10419,
+          "following_count": 1788,
+          "like_count": 341342,
+          "listed_count": 37,
+          "media_count": 4394,
+          "tweet_count": 15323
+        },
+        "url": "https://t.co/7NkOMdJujj",
+        "username": "Aryx3D",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

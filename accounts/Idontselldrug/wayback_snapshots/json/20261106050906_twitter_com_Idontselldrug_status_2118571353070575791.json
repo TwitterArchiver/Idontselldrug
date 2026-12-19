@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118377226819272704"
+      ],
+      "media_source_tweet_id": [
+        "2118377353676227065"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2118571353070575791",
+    "created_at": "2026-11-06T05:09:06.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T06:09:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118571353070575791"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1956064237715181568",
+          "start": 3,
+          "username": "wildfreakouts"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5YZ3EsoArn",
+          "end": 105,
+          "expanded_url": "https://x.com/wildfreakouts/status/2118377353676227065/video/1",
+          "media_key": "13_2118377226819272704",
+          "start": 82,
+          "url": "https://t.co/5YZ3EsoArn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118571353070575791",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2118377226819272704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 171
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118377353676227065",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wildfreakouts: Man finds an unusual spot to sit while waiting at the airport. https://t.co/5YZ3EsoArn"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 68847,
+        "height": 1280,
+        "media_key": "13_2118377226819272704",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118377226819272704/img/-VP1LtiKM0dJk5zN.jpg",
+        "public_metrics": {
+          "view_count": 400333
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118377226819272704/vid/avc1/320x568/tZo_CIrrEa-bCvon.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118377226819272704/vid/avc1/480x852/X-Q3b3pQNG_0Mx9i.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118377226819272704/vid/avc1/720x1280/aDqI_4VqoQftYCvx.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118377226819272704/pl/Ds0PJ3GSBBLJzi5L.m3u8?v=707"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118377226819272704"
+          ],
+          "media_source_tweet_id": [
+            "2118377353676227065"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2118571353070575791",
+        "created_at": "2026-11-06T05:09:06.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:09:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118571353070575791"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1956064237715181568",
+              "start": 3,
+              "username": "wildfreakouts"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5YZ3EsoArn",
+              "end": 105,
+              "expanded_url": "https://x.com/wildfreakouts/status/2118377353676227065/video/1",
+              "media_key": "13_2118377226819272704",
+              "start": 82,
+              "url": "https://t.co/5YZ3EsoArn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118571353070575791",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118377226819272704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 171
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118377353676227065",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wildfreakouts: Man finds an unusual spot to sit while waiting at the airport. https://t.co/5YZ3EsoArn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118377226819272704"
+          ]
+        },
+        "author_id": "1956064237715181568",
+        "conversation_id": "2118377353676227065",
+        "created_at": "2026-11-05T16:18:13.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T17:18:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118377353676227065"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5YZ3EsoArn",
+              "end": 86,
+              "expanded_url": "https://x.com/wildfreakouts/status/2118377353676227065/video/1",
+              "media_key": "13_2118377226819272704",
+              "start": 63,
+              "url": "https://t.co/5YZ3EsoArn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118377353676227065",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118377226819272704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1093,
+          "impression_count": 902072,
+          "like_count": 4415,
+          "quote_count": 23,
+          "reply_count": 128,
+          "retweet_count": 171
+        },
+        "reply_settings": "everyone",
+        "text": "Man finds an unusual spot to sit while waiting at the airport. https://t.co/5YZ3EsoArn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2118571353070575791",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1721,
+          "following_count": 357,
+          "like_count": 4713,
+          "listed_count": 0,
+          "media_count": 765,
+          "tweet_count": 4943
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T18:44:09.000Z",
+        "description": "Everybody has a plan until they get punched in the mouth. || Sponsored by @rainbetcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 85,
+                "start": 74,
+                "username": "rainbetcom"
+              }
+            ]
+          }
+        },
+        "id": "1956064237715181568",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2118474998449086656",
+        "name": "Pop Feed",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1956064237715181568/1757717051",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1966633920419545088/e9qWbr1i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164878,
+          "following_count": 2,
+          "like_count": 22,
+          "listed_count": 14,
+          "media_count": 2563,
+          "tweet_count": 2579
+        },
+        "url": "",
+        "username": "wildfreakouts",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

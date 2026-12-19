@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122827052210610176"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2122827142337802345",
+    "created_at": "2026-11-17T23:00:05.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T00:00:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122827142337802345"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/e2r1uPDViG",
+          "end": 46,
+          "expanded_url": "https://x.com/Idontselldrug/status/2122827142337802345/photo/1",
+          "media_key": "3_2122827052210610176",
+          "start": 23,
+          "url": "https://t.co/e2r1uPDViG"
+        },
+        {
+          "display_url": "x.com/Idontselldrug/…",
+          "end": 70,
+          "expanded_url": "https://twitter.com/Idontselldrug/status/2122794309158392304",
+          "start": 47,
+          "url": "https://t.co/0npJXpPCV7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122827142337802345",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122827052210610176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122794309158392304",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我又拿自己一个小号重新蹬了，VVV从头再来！ https://t.co/e2r1uPDViG https://t.co/0npJXpPCV7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 210,
+        "media_key": "3_2122827052210610176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXXL9O6aYAAHl4g.png",
+        "width": 493
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122827052210610176"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2122827142337802345",
+        "created_at": "2026-11-17T23:00:05.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T00:00:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122827142337802345"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e2r1uPDViG",
+              "end": 46,
+              "expanded_url": "https://x.com/Idontselldrug/status/2122827142337802345/photo/1",
+              "media_key": "3_2122827052210610176",
+              "start": 23,
+              "url": "https://t.co/e2r1uPDViG"
+            },
+            {
+              "display_url": "x.com/Idontselldrug/…",
+              "end": 70,
+              "expanded_url": "https://twitter.com/Idontselldrug/status/2122794309158392304",
+              "start": 47,
+              "url": "https://t.co/0npJXpPCV7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122827142337802345",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122827052210610176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122794309158392304",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我又拿自己一个小号重新蹬了，VVV从头再来！ https://t.co/e2r1uPDViG https://t.co/0npJXpPCV7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2122794309158392304",
+        "created_at": "2026-11-17T20:49:37.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T21:49:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122794309158392304"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Idontselldrug/…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/Idontselldrug/status/2122751389386637375",
+              "start": 4,
+              "url": "https://t.co/oBAoGnX6d5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122794309158392304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 261,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122751389386637375",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "封号了 https://t.co/oBAoGnX6d5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2122827142337802345",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1748,
+          "following_count": 358,
+          "like_count": 4874,
+          "listed_count": 1,
+          "media_count": 789,
+          "tweet_count": 5094
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

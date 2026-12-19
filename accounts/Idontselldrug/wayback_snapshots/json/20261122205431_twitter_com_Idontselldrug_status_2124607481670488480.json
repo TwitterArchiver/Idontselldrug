@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124528214332628992"
+      ],
+      "media_source_tweet_id": [
+        "2124528223664902642"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2124607481670488480",
+    "created_at": "2026-11-22T20:54:31.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T21:54:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124607481670488480"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1584883169442013185",
+          "start": 3,
+          "username": "renzandseven"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WRwclTtjFF",
+          "end": 72,
+          "expanded_url": "https://x.com/renzandseven/status/2124528223664902642/photo/1",
+          "media_key": "3_2124528214332628992",
+          "start": 49,
+          "url": "https://t.co/WRwclTtjFF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124607481670488480",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2124528214332628992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 392
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124528223664902642",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @renzandseven: nyc just hit peak capitalism 😻 https://t.co/WRwclTtjFF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124528214332628992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvXJ5qXYAAeker.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124528214332628992"
+          ],
+          "media_source_tweet_id": [
+            "2124528223664902642"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2124607481670488480",
+        "created_at": "2026-11-22T20:54:31.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T21:54:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124607481670488480"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1584883169442013185",
+              "start": 3,
+              "username": "renzandseven"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WRwclTtjFF",
+              "end": 72,
+              "expanded_url": "https://x.com/renzandseven/status/2124528223664902642/photo/1",
+              "media_key": "3_2124528214332628992",
+              "start": 49,
+              "url": "https://t.co/WRwclTtjFF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124607481670488480",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2124528214332628992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 392
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124528223664902642",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @renzandseven: nyc just hit peak capitalism 😻 https://t.co/WRwclTtjFF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124528214332628992"
+          ]
+        },
+        "author_id": "1584883169442013185",
+        "conversation_id": "2124528223664902642",
+        "created_at": "2026-11-22T15:39:35.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T16:39:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124528223664902642"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WRwclTtjFF",
+              "end": 54,
+              "expanded_url": "https://x.com/renzandseven/status/2124528223664902642/photo/1",
+              "media_key": "3_2124528214332628992",
+              "start": 31,
+              "url": "https://t.co/WRwclTtjFF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124528223664902642",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2124528214332628992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1057,
+          "impression_count": 808563,
+          "like_count": 12957,
+          "quote_count": 140,
+          "reply_count": 140,
+          "retweet_count": 392
+        },
+        "reply_settings": "everyone",
+        "text": "nyc just hit peak capitalism 😻 https://t.co/WRwclTtjFF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2124607481670488480",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 361,
+          "like_count": 4906,
+          "listed_count": 1,
+          "media_count": 792,
+          "tweet_count": 5160
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-25T12:22:55.000Z",
+        "description": "been there, done that! 〰️\ndancefloor fixture, okayish dj, occasional tryhard with Team Meltdown 🪩🔮",
+        "id": "1584883169442013185",
+        "is_identity_verified": false,
+        "location": "probably at nowadays",
+        "most_recent_tweet_id": "2124606940785389746",
+        "name": "renz, she who opens portals 💫",
+        "pinned_tweet_id": "2107805042648490133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1584883169442013185/1791940784",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2031104746799640576/sKP7qjZA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 821,
+          "following_count": 444,
+          "like_count": 20967,
+          "listed_count": 3,
+          "media_count": 5580,
+          "tweet_count": 20723
+        },
+        "url": "",
+        "username": "renzandseven",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

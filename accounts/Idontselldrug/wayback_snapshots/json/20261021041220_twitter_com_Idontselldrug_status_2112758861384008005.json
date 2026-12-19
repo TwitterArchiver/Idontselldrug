@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2112428459901194240"
+      ],
+      "media_source_tweet_id": [
+        "2112428476242502062"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112758861384008005",
+    "created_at": "2026-10-21T04:12:20.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T05:12:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112758861384008005"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1980251499209826304",
+          "start": 3,
+          "username": "laser_kiwi_ua"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bXm1iBQfSb",
+          "end": 80,
+          "expanded_url": "https://x.com/laser_kiwi_ua/status/2112428476242502062/photo/1",
+          "media_key": "16_2112428459901194240",
+          "start": 57,
+          "url": "https://t.co/bXm1iBQfSb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112758861384008005",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "16_2112428459901194240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3259
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112428476242502062",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @laser_kiwi_ua: famous moneys:\neuro\ndollar\nyen\nvbucks https://t.co/bXm1iBQfSb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 316,
+        "media_key": "16_2112428459901194240",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVDaff3WEAA6-R5.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVDaff3WEAA6-R5.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2112428459901194240"
+          ],
+          "media_source_tweet_id": [
+            "2112428476242502062"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112758861384008005",
+        "created_at": "2026-10-21T04:12:20.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T05:12:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112758861384008005"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1980251499209826304",
+              "start": 3,
+              "username": "laser_kiwi_ua"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bXm1iBQfSb",
+              "end": 80,
+              "expanded_url": "https://x.com/laser_kiwi_ua/status/2112428476242502062/photo/1",
+              "media_key": "16_2112428459901194240",
+              "start": 57,
+              "url": "https://t.co/bXm1iBQfSb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112758861384008005",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2112428459901194240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3259
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112428476242502062",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @laser_kiwi_ua: famous moneys:\neuro\ndollar\nyen\nvbucks https://t.co/bXm1iBQfSb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2112428459901194240"
+          ]
+        },
+        "author_id": "1980251499209826304",
+        "conversation_id": "2112428476242502062",
+        "created_at": "2026-10-20T06:19:30.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T07:19:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112428476242502062"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bXm1iBQfSb",
+              "end": 61,
+              "expanded_url": "https://x.com/laser_kiwi_ua/status/2112428476242502062/photo/1",
+              "media_key": "16_2112428459901194240",
+              "start": 38,
+              "url": "https://t.co/bXm1iBQfSb"
+            },
+            {
+              "display_url": "x.com/trueslazac/sta…",
+              "end": 85,
+              "expanded_url": "https://twitter.com/trueslazac/status/1988949327713374719",
+              "start": 62,
+              "url": "https://t.co/4EDOhX8ohY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112428476242502062",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2112428459901194240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3668,
+          "impression_count": 1161283,
+          "like_count": 103289,
+          "quote_count": 29,
+          "reply_count": 69,
+          "retweet_count": 3259
+        },
+        "referenced_tweets": [
+          {
+            "id": "1988949327713374719",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "famous moneys:\neuro\ndollar\nyen\nvbucks https://t.co/bXm1iBQfSb https://t.co/4EDOhX8ohY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2112758861384008005",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1690,
+          "following_count": 355,
+          "like_count": 4412,
+          "listed_count": 0,
+          "media_count": 732,
+          "tweet_count": 4730
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-20T12:35:31.000Z",
+        "description": "Слава Україні 💙💛 - Війни Ветеран ЗСУ 🪖 - Ківі Козак! 🇳🇿 - 21 🎂",
+        "id": "1980251499209826304",
+        "is_identity_verified": false,
+        "location": "Україна ",
+        "most_recent_tweet_id": "2112661201217806579",
+        "name": "Laser Kiwi Cossack 🐺🇺🇦🇳🇿",
+        "pinned_tweet_id": "2047003476568182936",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1980251499209826304/1760990137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980251669255307264/sVu-iOzA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4195,
+          "following_count": 1260,
+          "like_count": 41752,
+          "listed_count": 21,
+          "media_count": 278,
+          "tweet_count": 1648
+        },
+        "url": "",
+        "username": "laser_kiwi_ua",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

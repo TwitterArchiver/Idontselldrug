@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2119642081677418969",
+    "created_at": "2026-11-09T05:06:58.000Z",
+    "display_text_range": [
+      12,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T06:06:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119657978232176767"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1657055349982244865",
+          "start": 0,
+          "username": "Glagagapot"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119657978232176767",
+    "in_reply_to_user_id": "1657055349982244865",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119642081677418969",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Glagagapot 一股味，这个人之前来我space结果说话一股味没人想理他，他以为自己英语很好想踩头别人但是一开口我就想笑了 驻马店口音"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2119642081677418969",
+        "created_at": "2026-11-09T05:06:58.000Z",
+        "display_text_range": [
+          12,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:06:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119657978232176767"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1657055349982244865",
+              "start": 0,
+              "username": "Glagagapot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119657978232176767",
+        "in_reply_to_user_id": "1657055349982244865",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119642081677418969",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Glagagapot 一股味，这个人之前来我space结果说话一股味没人想理他，他以为自己英语很好想踩头别人但是一开口我就想笑了 驻马店口音"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1657055349982244865",
+        "conversation_id": "2119642081677418969",
+        "created_at": "2026-11-09T04:03:47.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T05:03:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119642081677418969"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lianyu_officia…",
+              "end": 77,
+              "expanded_url": "https://twitter.com/lianyu_official/status/2118296622975308176",
+              "start": 54,
+              "url": "https://t.co/E0bojFn7vq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119642081677418969",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 443,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118296622975308176",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "做题入脑所以默认评价学校的唯一标准就是录取难度，我只觉得这种人很可怜。呃不过这种人会到处踩头又觉得不无辜了 https://t.co/E0bojFn7vq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2119657978232176767",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1726,
+          "following_count": 358,
+          "like_count": 4755,
+          "listed_count": 0,
+          "media_count": 768,
+          "tweet_count": 4971
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-12T16:09:28.000Z",
+        "description": "嘎生物万岁主义者",
+        "id": "1657055349982244865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119654861210067213",
+        "name": "嘎嘎区",
+        "pinned_tweet_id": "2013048657990312418",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657055349982244865/1793204197",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108435039507951616/U_S4SFJv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2129,
+          "following_count": 1061,
+          "like_count": 95196,
+          "listed_count": 7,
+          "media_count": 2686,
+          "tweet_count": 31265
+        },
+        "url": "",
+        "username": "Glagagapot",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

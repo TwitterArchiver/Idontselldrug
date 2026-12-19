@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2129308258821443969",
+    "created_at": "2026-12-05T20:13:44.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T21:13:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129308258821443969"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "913241652600467456",
+          "start": 3,
+          "username": "ognreal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129308258821443969",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1514
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127585740695445959",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ognreal: É rapaziada, já decidi que vou renunciar ao amor para me dedicar 100% à minha verdadeira paixão: o abuso em excesso substância…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2129308258821443969",
+        "created_at": "2026-12-05T20:13:44.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T21:13:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129308258821443969"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "913241652600467456",
+              "start": 3,
+              "username": "ognreal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129308258821443969",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1514
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127585740695445959",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ognreal: É rapaziada, já decidi que vou renunciar ao amor para me dedicar 100% à minha verdadeira paixão: o abuso em excesso substância…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "913241652600467456",
+        "conversation_id": "2127585740695445959",
+        "created_at": "2026-12-01T02:09:03.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T03:09:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127585740695445959"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127585740695445959",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 159,
+          "impression_count": 72884,
+          "like_count": 5215,
+          "quote_count": 109,
+          "reply_count": 21,
+          "retweet_count": 1514
+        },
+        "reply_settings": "everyone",
+        "text": "É rapaziada, já decidi que vou renunciar ao amor para me dedicar 100% à minha verdadeira paixão: o abuso em excesso substâncias ilícitas"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2129308258821443969",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1804,
+          "following_count": 359,
+          "like_count": 5024,
+          "listed_count": 2,
+          "media_count": 802,
+          "tweet_count": 5237
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-28T03:19:11.000Z",
+        "description": "Parente do Jorge Ben, amigo do @yungLeall e primo do @Kanyewest @SCinternacional",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 31,
+                "username": "yungLeall"
+              },
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Kanyewest"
+              },
+              {
+                "end": 80,
+                "start": 64,
+                "username": "SCinternacional"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/pdn.guilherme",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/pdn.guilherme",
+                "start": 0,
+                "url": "https://t.co/k4SDbIW9zq"
+              }
+            ]
+          }
+        },
+        "id": "913241652600467456",
+        "is_identity_verified": false,
+        "location": "051 / 021",
+        "most_recent_tweet_id": "2129256088335995214",
+        "name": "Gn Ben Jor",
+        "pinned_tweet_id": "2106772918869143876",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/913241652600467456/1788181060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128309668854317056/TYmuGEt__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2984,
+          "following_count": 1459,
+          "like_count": 135993,
+          "listed_count": 0,
+          "media_count": 145,
+          "tweet_count": 25233
+        },
+        "url": "https://t.co/k4SDbIW9zq",
+        "username": "ognreal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

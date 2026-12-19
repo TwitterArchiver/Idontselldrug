@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116172774783741952"
+      ],
+      "media_source_tweet_id": [
+        "2116172899673665848"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2116247653776535685",
+    "created_at": "2026-10-30T19:15:33.000Z",
+    "display_text_range": [
+      0,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T20:15:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116247653776535685"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1554201989801730055",
+          "start": 3,
+          "username": "dac_hus"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9LxE1t1M17",
+          "end": 115,
+          "expanded_url": "https://x.com/dac_hus/status/2116172899673665848/photo/1",
+          "media_key": "3_2116172774783741952",
+          "start": 92,
+          "url": "https://t.co/9LxE1t1M17"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116247653776535685",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2116172774783741952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 107
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116172899673665848",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dac_hus: Took a Cybercab and elon is asking me if I want to tip $0.69, $4.20, or $14.88 https://t.co/9LxE1t1M17"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2116172774783741952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4n7TxWcAAekcS.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116172774783741952"
+          ],
+          "media_source_tweet_id": [
+            "2116172899673665848"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2116247653776535685",
+        "created_at": "2026-10-30T19:15:33.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T20:15:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116247653776535685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1554201989801730055",
+              "start": 3,
+              "username": "dac_hus"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9LxE1t1M17",
+              "end": 115,
+              "expanded_url": "https://x.com/dac_hus/status/2116172899673665848/photo/1",
+              "media_key": "3_2116172774783741952",
+              "start": 92,
+              "url": "https://t.co/9LxE1t1M17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116247653776535685",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2116172774783741952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116172899673665848",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dac_hus: Took a Cybercab and elon is asking me if I want to tip $0.69, $4.20, or $14.88 https://t.co/9LxE1t1M17"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116172774783741952"
+          ]
+        },
+        "author_id": "1554201989801730055",
+        "conversation_id": "2116172899673665848",
+        "created_at": "2026-10-30T14:18:30.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:18:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116172899673665848"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9LxE1t1M17",
+              "end": 102,
+              "expanded_url": "https://x.com/dac_hus/status/2116172899673665848/photo/1",
+              "media_key": "3_2116172774783741952",
+              "start": 79,
+              "url": "https://t.co/9LxE1t1M17"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116172899673665848",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2116172774783741952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 272,
+          "impression_count": 135378,
+          "like_count": 4651,
+          "quote_count": 12,
+          "reply_count": 56,
+          "retweet_count": 107
+        },
+        "reply_settings": "everyone",
+        "text": "Took a Cybercab and elon is asking me if I want to tip $0.69, $4.20, or $14.88 https://t.co/9LxE1t1M17"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2116247653776535685",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1718,
+          "following_count": 354,
+          "like_count": 4597,
+          "listed_count": 0,
+          "media_count": 752,
+          "tweet_count": 4866
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-01T20:26:52.000Z",
+        "description": "Hypergamy Scholar · Yin-Yang Balancer · Wu Wei · Herbalist (Amateur) · Shitposting",
+        "id": "1554201989801730055",
+        "is_identity_verified": false,
+        "location": "Chinatown",
+        "most_recent_tweet_id": "2116196859190649272",
+        "name": "Dachus ☯︎",
+        "pinned_tweet_id": "2104075168968560764",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1554201989801730055/1773163766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007206114870616064/MAD2XCG5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1175,
+          "following_count": 1039,
+          "like_count": 28631,
+          "listed_count": 17,
+          "media_count": 531,
+          "tweet_count": 1766
+        },
+        "url": "",
+        "username": "dac_hus",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

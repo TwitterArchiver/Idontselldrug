@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "1486451280109182976",
+          "name": "GDP - Gross Domestic Product"
+        }
+      }
+    ],
+    "conversation_id": "2131106334796070982",
+    "created_at": "2026-12-10T19:18:38.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T20:18:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131106334796070982"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1274424009753612292",
+          "start": 3,
+          "username": "NordickChad"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/0K",
+          "end": 142,
+          "start": 127,
+          "url": "https://t.co/0K"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131106334796070982",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2048
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131013167455105252",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NordickChad: &gt;Being unemployed, pirating everything and using ad block so you generate the least amount of GDP possible https://t.co/0K…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 32832,
+        "height": 720,
+        "media_key": "13_2131012772867555328",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131012772867555328/img/NzrKq_n5HCyJR3Ke.jpg",
+        "public_metrics": {
+          "view_count": 95893
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131012772867555328/vid/avc1/360x270/YiEcnExAUMK5o6vB.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131012772867555328/vid/avc1/480x360/orJCeI50xaHk4uZx.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131012772867555328/vid/avc1/960x720/PnLFOVLS0Nz0bXD1.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131012772867555328/pl/n44pQ1WnWEmZ-3pH.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1486451280109182976",
+              "name": "GDP - Gross Domestic Product"
+            }
+          }
+        ],
+        "conversation_id": "2131106334796070982",
+        "created_at": "2026-12-10T19:18:38.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T20:18:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131106334796070982"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1274424009753612292",
+              "start": 3,
+              "username": "NordickChad"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/0K",
+              "end": 142,
+              "start": 127,
+              "url": "https://t.co/0K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131106334796070982",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2048
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131013167455105252",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NordickChad: &gt;Being unemployed, pirating everything and using ad block so you generate the least amount of GDP possible https://t.co/0K…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131012772867555328"
+          ]
+        },
+        "author_id": "1274424009753612292",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1486451280109182976",
+              "name": "GDP - Gross Domestic Product"
+            }
+          }
+        ],
+        "conversation_id": "2131013167455105252",
+        "created_at": "2026-12-10T13:08:26.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:08:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131013167455105252"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0K6xOIrFQv",
+              "end": 133,
+              "expanded_url": "https://x.com/NordickChad/status/2131013167455105252/video/1",
+              "media_key": "13_2131012772867555328",
+              "start": 110,
+              "url": "https://t.co/0K6xOIrFQv"
+            },
+            {
+              "display_url": "x.com/ABorlandFan88/…",
+              "end": 157,
+              "expanded_url": "https://twitter.com/ABorlandFan88/status/2130874507254731186",
+              "start": 134,
+              "url": "https://t.co/9ARvoNr0Vy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131013167455105252",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2131012772867555328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2366,
+          "impression_count": 196165,
+          "like_count": 22002,
+          "quote_count": 30,
+          "reply_count": 33,
+          "retweet_count": 2048
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130874507254731186",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "&gt;Being unemployed, pirating everything and using ad block so you generate the least amount of GDP possible https://t.co/0K6xOIrFQv https://t.co/9ARvoNr0Vy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2131106334796070982",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1814,
+          "following_count": 360,
+          "like_count": 5060,
+          "listed_count": 2,
+          "media_count": 803,
+          "tweet_count": 5283
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-20T19:29:18.000Z",
+        "description": "",
+        "id": "1274424009753612292",
+        "is_identity_verified": false,
+        "location": "Hyperstition-Affiliated Media",
+        "most_recent_tweet_id": "2131103592685637687",
+        "name": "Literally Me 🎄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1274424009753612292/1609535721",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1642450678130802689/1wsI2P9M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6252,
+          "following_count": 2145,
+          "like_count": 211751,
+          "listed_count": 32,
+          "media_count": 7073,
+          "tweet_count": 34124
+        },
+        "url": "",
+        "username": "NordickChad",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

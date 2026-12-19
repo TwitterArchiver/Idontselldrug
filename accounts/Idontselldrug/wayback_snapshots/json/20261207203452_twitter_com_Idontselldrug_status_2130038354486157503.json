@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1726650967746129920",
+          "name": "Sam Altman"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1517463284449828869",
+          "name": "Peter Thiel"
+        }
+      }
+    ],
+    "conversation_id": "2130038354486157503",
+    "created_at": "2026-12-07T20:34:52.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T21:34:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130038354486157503"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2105308227642556416",
+          "start": 3,
+          "username": "RosaParksExpert"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130038354486157503",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 33
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129960328091902141",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RosaParksExpert: Crazy to think Sam Altman and Peter Thiel are going to rule the entirety of humanity and they’re gay homos that get oi…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1726650967746129920",
+              "name": "Sam Altman"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1517463284449828869",
+              "name": "Peter Thiel"
+            }
+          }
+        ],
+        "conversation_id": "2130038354486157503",
+        "created_at": "2026-12-07T20:34:52.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T21:34:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130038354486157503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2105308227642556416",
+              "start": 3,
+              "username": "RosaParksExpert"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130038354486157503",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 33
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129960328091902141",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RosaParksExpert: Crazy to think Sam Altman and Peter Thiel are going to rule the entirety of humanity and they’re gay homos that get oi…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105308227642556416",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1726650967746129920",
+              "name": "Sam Altman"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1517463284449828869",
+              "name": "Peter Thiel"
+            }
+          }
+        ],
+        "conversation_id": "2129960328091902141",
+        "created_at": "2026-12-07T15:24:49.000Z",
+        "display_text_range": [
+          0,
+          204
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T16:24:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129960328091902141"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/liquidtrading/…",
+              "end": 228,
+              "expanded_url": "https://twitter.com/liquidtrading/status/2129689164526539162",
+              "start": 205,
+              "url": "https://t.co/g9XdTCEF2o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129960328091902141",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 50,
+          "impression_count": 16023,
+          "like_count": 643,
+          "quote_count": 3,
+          "reply_count": 27,
+          "retweet_count": 33
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129689164526539162",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Crazy to think Sam Altman and Peter Thiel are going to rule the entirety of humanity and they’re gay homos that get oiled up and get their poop holes clapped until they shit all over the room. Every night https://t.co/g9XdTCEF2o"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2130038354486157503",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1807,
+          "following_count": 358,
+          "like_count": 5045,
+          "listed_count": 2,
+          "media_count": 803,
+          "tweet_count": 5263
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T14:46:44.000Z",
+        "description": "mentally disabled",
+        "id": "2105308227642556416",
+        "is_identity_verified": false,
+        "location": "Selma, AL",
+        "most_recent_tweet_id": "2130036491237687349",
+        "name": "Rosa Parks Expert",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105308227642556416/1795890278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126741980109488129/6V7zgIHS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1730,
+          "following_count": 257,
+          "like_count": 9492,
+          "listed_count": 4,
+          "media_count": 367,
+          "tweet_count": 2301
+        },
+        "url": "",
+        "username": "RosaParksExpert",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

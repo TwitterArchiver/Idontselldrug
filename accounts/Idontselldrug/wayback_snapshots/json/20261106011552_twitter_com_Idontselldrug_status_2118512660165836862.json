@@ -1,0 +1,199 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118512658219728896"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2118512660165836862",
+    "created_at": "2026-11-06T01:15:52.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T02:15:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118512660165836862"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/H5ESycz2oA",
+          "end": 74,
+          "expanded_url": "https://x.com/Idontselldrug/status/2118512660165836862/photo/1",
+          "media_key": "3_2118512658219728896",
+          "start": 51,
+          "url": "https://t.co/H5ESycz2oA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118512660165836862",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118512658219728896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我幻想我向我爹坦白我的drug use的时候他说哈哈，我早就开始视奸你的推特了，别担心，我早就知道了 https://t.co/H5ESycz2oA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1754,
+        "media_key": "3_2118512658219728896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWZ4Cc1bAAABrzl.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118512658219728896"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2118512660165836862",
+        "created_at": "2026-11-06T01:15:52.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T02:15:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118512660165836862"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/H5ESycz2oA",
+              "end": 74,
+              "expanded_url": "https://x.com/Idontselldrug/status/2118512660165836862/photo/1",
+              "media_key": "3_2118512658219728896",
+              "start": 51,
+              "url": "https://t.co/H5ESycz2oA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118512660165836862",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118512658219728896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我幻想我向我爹坦白我的drug use的时候他说哈哈，我早就开始视奸你的推特了，别担心，我早就知道了 https://t.co/H5ESycz2oA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2118512660165836862",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1723,
+          "following_count": 357,
+          "like_count": 4708,
+          "listed_count": 0,
+          "media_count": 764,
+          "tweet_count": 4938
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

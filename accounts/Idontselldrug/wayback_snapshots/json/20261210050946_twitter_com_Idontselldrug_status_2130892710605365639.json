@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2130892710605365639",
+    "created_at": "2026-12-10T05:09:46.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T06:09:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130892710605365639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2058147956633600000",
+          "start": 3,
+          "username": "velouragain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130892710605365639",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3942
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130631711725629638",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @velouragain: YOU'RE ABOUT TO PASS ALL YOUR EXAMS AND MAKE YOURSELF PROUD.\n\nSEND THIS TO YOURSELF RIGHT NOW."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2130892710605365639",
+        "created_at": "2026-12-10T05:09:46.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T06:09:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130892710605365639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2058147956633600000",
+              "start": 3,
+              "username": "velouragain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130892710605365639",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3942
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130631711725629638",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @velouragain: YOU'RE ABOUT TO PASS ALL YOUR EXAMS AND MAKE YOURSELF PROUD.\n\nSEND THIS TO YOURSELF RIGHT NOW."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058147956633600000",
+        "conversation_id": "2130631711725629638",
+        "created_at": "2026-12-09T11:52:39.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T12:52:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130631711725629638"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130631711725629638",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2144,
+          "impression_count": 477354,
+          "like_count": 47804,
+          "quote_count": 211,
+          "reply_count": 72,
+          "retweet_count": 3942
+        },
+        "reply_settings": "everyone",
+        "text": "YOU'RE ABOUT TO PASS ALL YOUR EXAMS AND MAKE YOURSELF PROUD.\n\nSEND THIS TO YOURSELF RIGHT NOW."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2130892710605365639",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1813,
+          "following_count": 360,
+          "like_count": 5058,
+          "listed_count": 2,
+          "media_count": 803,
+          "tweet_count": 5278
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-23T11:31:18.000Z",
+        "description": "quietly becoming.",
+        "id": "2058147956633600000",
+        "is_identity_verified": false,
+        "location": "Lagos nigeria",
+        "most_recent_tweet_id": "2130784829805625461",
+        "name": "💨",
+        "pinned_tweet_id": "2076676588914004007",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058147956633600000/1779537230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114220893870133248/73ourKNm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2293,
+          "following_count": 1187,
+          "like_count": 4379,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 21251
+        },
+        "url": "",
+        "username": "velouragain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

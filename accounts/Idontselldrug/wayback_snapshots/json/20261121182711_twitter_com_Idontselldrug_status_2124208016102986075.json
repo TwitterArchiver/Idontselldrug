@@ -1,0 +1,361 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123851180522553344"
+      ],
+      "media_source_tweet_id": [
+        "2123851210406994194"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "conversation_id": "2124208016102986075",
+    "created_at": "2026-11-21T18:27:11.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T19:27:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124208016102986075"
+    ],
+    "entities": {
+      "cashtags": [
+        {
+          "end": 19,
+          "start": 15,
+          "tag": "ANT"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "869079860018335744",
+          "start": 3,
+          "username": "its__0ver"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tYDq9rNxLb",
+          "end": 43,
+          "expanded_url": "https://x.com/its__0ver/status/2123851210406994194/video/1",
+          "media_key": "13_2123851180522553344",
+          "start": 20,
+          "url": "https://t.co/tYDq9rNxLb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124208016102986075",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2123851180522553344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 184
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123851210406994194",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @its__0ver: $ANT https://t.co/tYDq9rNxLb"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20811,
+        "height": 720,
+        "media_key": "13_2123851180522553344",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123851180522553344/img/pKrf4F-kdbAlW6qz.jpg",
+        "public_metrics": {
+          "view_count": 41729
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123851180522553344/vid/avc1/320x320/lw0IsYy_xTn8spHC.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123851180522553344/vid/avc1/540x540/FLoZEPb9Eei3hbkI.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123851180522553344/vid/avc1/720x720/ymSNOn5WEhSO5Y4l.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123851180522553344/pl/Av8GirMC_N63obnV.m3u8?v=2fc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123851180522553344"
+          ],
+          "media_source_tweet_id": [
+            "2123851210406994194"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "conversation_id": "2124208016102986075",
+        "created_at": "2026-11-21T18:27:11.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T19:27:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124208016102986075"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 19,
+              "start": 15,
+              "tag": "ANT"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "869079860018335744",
+              "start": 3,
+              "username": "its__0ver"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tYDq9rNxLb",
+              "end": 43,
+              "expanded_url": "https://x.com/its__0ver/status/2123851210406994194/video/1",
+              "media_key": "13_2123851180522553344",
+              "start": 20,
+              "url": "https://t.co/tYDq9rNxLb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124208016102986075",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2123851180522553344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 184
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123851210406994194",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @its__0ver: $ANT https://t.co/tYDq9rNxLb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123851180522553344"
+          ]
+        },
+        "author_id": "869079860018335744",
+        "conversation_id": "2123851210406994194",
+        "created_at": "2026-11-20T18:49:22.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:49:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123851210406994194"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "ANT"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tYDq9rNxLb",
+              "end": 28,
+              "expanded_url": "https://x.com/its__0ver/status/2123851210406994194/video/1",
+              "media_key": "13_2123851180522553344",
+              "start": 5,
+              "url": "https://t.co/tYDq9rNxLb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123851210406994194",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2123851180522553344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 593,
+          "impression_count": 105224,
+          "like_count": 3754,
+          "quote_count": 10,
+          "reply_count": 20,
+          "retweet_count": 184
+        },
+        "reply_settings": "everyone",
+        "text": "$ANT https://t.co/tYDq9rNxLb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2124208016102986075",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 360,
+          "like_count": 4886,
+          "listed_count": 1,
+          "media_count": 792,
+          "tweet_count": 5157
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-05-29T06:36:00.000Z",
+        "description": "",
+        "id": "869079860018335744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123909424796565997",
+        "name": "it’s over",
+        "pinned_tweet_id": "2114501268920320026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/869079860018335744/1789714850",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114077762898051072/dJYUGJpY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 629,
+          "following_count": 18,
+          "like_count": 255,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 145
+        },
+        "url": "",
+        "username": "its__0ver",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

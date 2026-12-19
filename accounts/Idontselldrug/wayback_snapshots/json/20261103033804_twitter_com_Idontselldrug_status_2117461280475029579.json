@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2117461280475029579",
+    "created_at": "2026-11-03T03:38:04.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T04:38:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117461280475029579"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 25,
+          "start": 17,
+          "tag": "Missing"
+        },
+        {
+          "end": 69,
+          "start": 55,
+          "tag": "SiksikaNation"
+        },
+        {
+          "end": 80,
+          "start": 71,
+          "tag": "Gleichen"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2535425082",
+          "start": 3,
+          "username": "RCMPAlberta"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117461280475029579",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 786
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117276398066848132",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RCMPAlberta: #Missing: Rayjay Strikeswithagun, 25, #SiksikaNation, #Gleichen. \n\nRayjay has a medical condition and there is concern for…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1700,
+        "media_key": "3_2117276395206299648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWITqeOXUAAgcqT.jpg",
+        "width": 2800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2117461280475029579",
+        "created_at": "2026-11-03T03:38:04.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T04:38:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117461280475029579"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 17,
+              "tag": "Missing"
+            },
+            {
+              "end": 69,
+              "start": 55,
+              "tag": "SiksikaNation"
+            },
+            {
+              "end": 80,
+              "start": 71,
+              "tag": "Gleichen"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2535425082",
+              "start": 3,
+              "username": "RCMPAlberta"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117461280475029579",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 786
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117276398066848132",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RCMPAlberta: #Missing: Rayjay Strikeswithagun, 25, #SiksikaNation, #Gleichen. \n\nRayjay has a medical condition and there is concern for…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117276395206299648"
+          ]
+        },
+        "author_id": "2535425082",
+        "conversation_id": "2117276398066848132",
+        "created_at": "2026-11-02T15:23:25.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:23:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117276398066848132"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 8,
+              "start": 0,
+              "tag": "Missing"
+            },
+            {
+              "end": 52,
+              "start": 38,
+              "tag": "SiksikaNation"
+            },
+            {
+              "end": 63,
+              "start": 54,
+              "tag": "Gleichen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/na616OWJ62",
+              "end": 161,
+              "expanded_url": "https://x.com/RCMPAlberta/status/2117276398066848132/photo/1",
+              "media_key": "3_2117276395206299648",
+              "start": 138,
+              "url": "https://t.co/na616OWJ62"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117276398066848132",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117276395206299648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3231,
+          "impression_count": 1620344,
+          "like_count": 12071,
+          "quote_count": 389,
+          "reply_count": 510,
+          "retweet_count": 786
+        },
+        "reply_settings": "everyone",
+        "text": "#Missing: Rayjay Strikeswithagun, 25, #SiksikaNation, #Gleichen. \n\nRayjay has a medical condition and there is concern for his wellbeing. https://t.co/na616OWJ62"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2117461280475029579",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1723,
+          "following_count": 354,
+          "like_count": 4669,
+          "listed_count": 0,
+          "media_count": 760,
+          "tweet_count": 4912
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-05-30T16:36:09.000Z",
+        "description": "This account is not monitored 24/7. Call your local Detachment to report a crime or 911 in an emergency. @GRCAlberta Terms of use: https://t.co/IqHiorKR0Y",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 116,
+                "start": 105,
+                "username": "GRCAlberta"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "rcmp.ca/social-media",
+                "end": 154,
+                "expanded_url": "http://rcmp.ca/social-media",
+                "start": 131,
+                "url": "https://t.co/IqHiorKR0Y"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rcmp.ca/en/alberta",
+                "end": 23,
+                "expanded_url": "https://rcmp.ca/en/alberta",
+                "start": 0,
+                "url": "https://t.co/xjTYy1S8Zf"
+              }
+            ]
+          }
+        },
+        "id": "2535425082",
+        "is_identity_verified": false,
+        "location": "Alberta, Canada",
+        "most_recent_tweet_id": "2117344112030494970",
+        "name": "RCMP Alberta",
+        "pinned_tweet_id": "1922658916770451597",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2535425082/1715004831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/598172360659767298/QyMI__b8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 117342,
+          "following_count": 258,
+          "like_count": 2716,
+          "listed_count": 451,
+          "media_count": 5601,
+          "tweet_count": 15370
+        },
+        "url": "https://t.co/xjTYy1S8Zf",
+        "username": "RCMPAlberta",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1986452594206838785",
+    "conversation_id": "2114255327801782760",
+    "created_at": "2026-10-25T07:18:45.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T08:18:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114255327801782760"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/HYJsfn9h/statu…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/HYJsfn9h/status/2114177767990604037",
+          "start": 34,
+          "url": "https://t.co/BPqkYfx0sQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114255327801782760",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114177767990604037",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "农民做梦就是皇帝用金锄头\n中国人做梦就是Claude员工不会被封号 https://t.co/BPqkYfx0sQ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1986452594206838785",
+        "conversation_id": "2114255327801782760",
+        "created_at": "2026-10-25T07:18:45.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:18:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114255327801782760"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/HYJsfn9h/statu…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/HYJsfn9h/status/2114177767990604037",
+              "start": 34,
+              "url": "https://t.co/BPqkYfx0sQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114255327801782760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114177767990604037",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "农民做梦就是皇帝用金锄头\n中国人做梦就是Claude员工不会被封号 https://t.co/BPqkYfx0sQ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104620424139272192",
+        "conversation_id": "2114177767990604037",
+        "created_at": "2026-10-25T02:10:34.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T03:10:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114177767990604037"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114177767990604037",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 45028,
+          "like_count": 310,
+          "quote_count": 1,
+          "reply_count": 63,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "很难想象Anthropic的员工过的什么神仙日子:\n\n永不封号的Claude，还可以无限蹬，1000tok/s的速度，甚至可能用的是fable6/7..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2114255327801782760",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1708,
+          "following_count": 353,
+          "like_count": 4506,
+          "listed_count": 0,
+          "media_count": 742,
+          "tweet_count": 4790
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T17:15:14.000Z",
+        "description": "AI研究员🤓\n\n有关必回😚",
+        "id": "2104620424139272192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114255323930447994",
+        "name": "H YJ",
+        "pinned_tweet_id": "2110273116979237351",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106047628261650433/63ZW_p6G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6320,
+          "following_count": 5257,
+          "like_count": 14240,
+          "listed_count": 1,
+          "media_count": 104,
+          "tweet_count": 10881
+        },
+        "url": "",
+        "username": "HYJsfn9h",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

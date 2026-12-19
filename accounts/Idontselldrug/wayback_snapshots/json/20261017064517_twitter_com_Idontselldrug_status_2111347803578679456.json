@@ -1,0 +1,456 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111187801597210624"
+      ],
+      "media_source_tweet_id": [
+        "2111187843229921303"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "News",
+          "id": "1046545033657081857",
+          "name": "News"
+        }
+      }
+    ],
+    "conversation_id": "2111347803578679456",
+    "created_at": "2026-10-17T06:45:17.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T07:45:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111347803578679456"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1935812256006123520",
+          "start": 3,
+          "username": "VanguardofEthos"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oIekzIEHsA",
+          "end": 44,
+          "expanded_url": "https://x.com/VanguardofEthos/status/2111187843229921303/video/1",
+          "media_key": "13_2111187801597210624",
+          "start": 21,
+          "url": "https://t.co/oIekzIEHsA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111347803578679456",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2111187801597210624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 440
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111187843229921303",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @VanguardofEthos: https://t.co/oIekzIEHsA"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15162,
+        "height": 634,
+        "media_key": "13_2111187801597210624",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111187801597210624/img/OUAiz3YqD3iLraa-.jpg",
+        "public_metrics": {
+          "view_count": 20124
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111187801597210624/vid/avc1/360x270/cq2RefXjSa04AFAh.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111187801597210624/vid/avc1/480x360/xG1-IqjMO36VrghR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111187801597210624/vid/avc1/846x634/3kSnjiYw48k7eQkZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111187801597210624/pl/hjmiur4eIYJI40F0.m3u8?v=bf0"
+          }
+        ],
+        "width": 846
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111187801597210624"
+          ],
+          "media_source_tweet_id": [
+            "2111187843229921303"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2111347803578679456",
+        "created_at": "2026-10-17T06:45:17.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T07:45:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111347803578679456"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1935812256006123520",
+              "start": 3,
+              "username": "VanguardofEthos"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oIekzIEHsA",
+              "end": 44,
+              "expanded_url": "https://x.com/VanguardofEthos/status/2111187843229921303/video/1",
+              "media_key": "13_2111187801597210624",
+              "start": 21,
+              "url": "https://t.co/oIekzIEHsA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111347803578679456",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2111187801597210624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 440
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111187843229921303",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @VanguardofEthos: https://t.co/oIekzIEHsA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111187801597210624"
+          ]
+        },
+        "author_id": "1935812256006123520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2111187843229921303",
+        "created_at": "2026-10-16T20:09:40.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T21:09:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111187843229921303"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oIekzIEHsA",
+              "end": 23,
+              "expanded_url": "https://x.com/VanguardofEthos/status/2111187843229921303/video/1",
+              "media_key": "13_2111187801597210624",
+              "start": 0,
+              "url": "https://t.co/oIekzIEHsA"
+            },
+            {
+              "display_url": "x.com/keilling271k/s…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/keilling271k/status/2111050586263064816",
+              "start": 24,
+              "url": "https://t.co/pwr1dtzE8p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111187843229921303",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2111187801597210624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 693,
+          "impression_count": 34300,
+          "like_count": 4833,
+          "quote_count": 6,
+          "reply_count": 23,
+          "retweet_count": 440
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111050586263064816",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/oIekzIEHsA https://t.co/pwr1dtzE8p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2111347803578679456",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1695,
+          "following_count": 357,
+          "like_count": 4380,
+          "listed_count": 0,
+          "media_count": 725,
+          "tweet_count": 4704
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-19T21:30:02.000Z",
+        "description": "By God we'll have our home again. ⚡︎ Statistics Enthusiast ⚡︎ Pattern Noticer ⚡︎ Counter-communist ⚡︎ Theonomic Actualist ⚡︎",
+        "id": "1935812256006123520",
+        "is_identity_verified": false,
+        "location": "Florida, USA",
+        "most_recent_tweet_id": "2111318412219531361",
+        "name": "𝐕𝐚𝐧𝐠𝐮𝐚𝐫𝐝 𝐨𝐟 𝐄𝐭𝐡𝐨𝐬",
+        "pinned_tweet_id": "2096389050051494253",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935812256006123520/1777929236",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051175639806361600/d772JerX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1145,
+          "following_count": 696,
+          "like_count": 3248,
+          "listed_count": 1,
+          "media_count": 387,
+          "tweet_count": 2232
+        },
+        "url": "",
+        "username": "VanguardofEthos",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,735 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122724126884278272"
+      ],
+      "media_source_tweet_id": [
+        "2122724151584534896"
+      ]
+    },
+    "author_id": "1986452594206838785",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1516097382118682624",
+          "name": "J. D. Vance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1579862252601036800",
+          "name": "J.D. Vance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "id": "1579862252601036800",
+          "name": "J.D. Vance"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1516097382118682624",
+          "name": "J. D. Vance"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518653065976369153",
+          "name": "United States political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1579862252601036800",
+          "name": "J.D. Vance"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2123239689650061795",
+    "created_at": "2026-11-19T02:19:24.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T03:19:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123239689650061795"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2035564025954889728",
+          "start": 3,
+          "username": "JucheAffirmer"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IbKEhXQ0A0",
+          "end": 63,
+          "expanded_url": "https://x.com/JucheAffirmer/status/2122724151584534896/video/1",
+          "media_key": "13_2122724126884278272",
+          "start": 40,
+          "url": "https://t.co/IbKEhXQ0A0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123239689650061795",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2122724126884278272"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4112
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122724151584534896",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JucheAffirmer: thank GOD i found it https://t.co/IbKEhXQ0A0"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11261,
+        "height": 320,
+        "media_key": "13_2122724126884278272",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122724126884278272/img/p4eadMce4DLlNOKm.jpg",
+        "public_metrics": {
+          "view_count": 815820
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122724126884278272/vid/avc1/320x320/hJ3gvlGuTuFiRnKS.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122724126884278272/pl/iQ3eMs5HFqMywDwE.m3u8?tag=14&v=cd6"
+          }
+        ],
+        "width": 320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122724126884278272"
+          ],
+          "media_source_tweet_id": [
+            "2122724151584534896"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1516097382118682624",
+              "name": "J. D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1579862252601036800",
+              "name": "J.D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1579862252601036800",
+              "name": "J.D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1516097382118682624",
+              "name": "J. D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518653065976369153",
+              "name": "United States political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1579862252601036800",
+              "name": "J.D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2123239689650061795",
+        "created_at": "2026-11-19T02:19:24.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:19:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123239689650061795"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2035564025954889728",
+              "start": 3,
+              "username": "JucheAffirmer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IbKEhXQ0A0",
+              "end": 63,
+              "expanded_url": "https://x.com/JucheAffirmer/status/2122724151584534896/video/1",
+              "media_key": "13_2122724126884278272",
+              "start": 40,
+              "url": "https://t.co/IbKEhXQ0A0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123239689650061795",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2122724126884278272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4112
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122724151584534896",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JucheAffirmer: thank GOD i found it https://t.co/IbKEhXQ0A0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122724126884278272"
+          ]
+        },
+        "author_id": "2035564025954889728",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1516097382118682624",
+              "name": "J. D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1579862252601036800",
+              "name": "J.D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1579862252601036800",
+              "name": "J.D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1516097382118682624",
+              "name": "J. D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518653065976369153",
+              "name": "United States political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1579862252601036800",
+              "name": "J.D. Vance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2122724151584534896",
+        "created_at": "2026-11-17T16:10:50.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T17:10:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122724151584534896"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IbKEhXQ0A0",
+              "end": 44,
+              "expanded_url": "https://x.com/JucheAffirmer/status/2122724151584534896/video/1",
+              "media_key": "13_2122724126884278272",
+              "start": 21,
+              "url": "https://t.co/IbKEhXQ0A0"
+            },
+            {
+              "display_url": "x.com/JucheAffirmer/…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/JucheAffirmer/status/2122722670643228778",
+              "start": 45,
+              "url": "https://t.co/fQbZpLluIn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122724151584534896",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2122724126884278272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26757,
+          "impression_count": 1918233,
+          "like_count": 77825,
+          "quote_count": 74,
+          "reply_count": 143,
+          "retweet_count": 4112
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122722670643228778",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "thank GOD i found it https://t.co/IbKEhXQ0A0 https://t.co/fQbZpLluIn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CA",
+              "full_name": "Edmonton, Alberta, Canada",
+              "geo": {
+                "coordinates": [
+                  -113.46871,
+                  53.55014
+                ],
+                "type": "Point"
+              },
+              "locality": "Edmonton",
+              "region": "Alberta"
+            }
+          ]
+        },
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2123239689650061795",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 359,
+          "like_count": 4899,
+          "listed_count": 1,
+          "media_count": 791,
+          "tweet_count": 5117
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-22T03:47:43.000Z",
+        "description": "Founding member of #TeamBorzoi. Greta Thunberg's strongest soldier, may Allah smile upon her. America delenda est.",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 30,
+                "start": 19,
+                "tag": "TeamBorzoi"
+              }
+            ]
+          }
+        },
+        "id": "2035564025954889728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123155449839038792",
+        "name": "Greta Thunberg Respecter 40K 🇸🇪🇵🇸🚀🇰🇵",
+        "pinned_tweet_id": "2118040190308737493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035564025954889728/1774151568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035565507739295744/TZ359wNV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10861,
+          "following_count": 361,
+          "like_count": 2432,
+          "listed_count": 81,
+          "media_count": 1634,
+          "tweet_count": 6189
+        },
+        "url": "",
+        "username": "JucheAffirmer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
